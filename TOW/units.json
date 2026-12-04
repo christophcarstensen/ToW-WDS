@@ -12964,19 +12964,6 @@
     ]
   },
   {
-    "Id": "68357cb76d966c2c14b4ad4a",
-    "Name": "Exalted Champion",
-    "Type": "Unit",
-    "Attributes": {
-      "type": "Heavy Chariot"
-    },
-    "BasicProfileIds": [
-      "68357cb76d966c2c14b4ad56"
-    ],
-    "DefaultFront": 1,
-    "Formation": 0
-  },
-  {
     "Id": "68357cb96d966c2c14b4f3f5",
     "Name": "Exalted Sorcerer",
     "Type": "Unit",
