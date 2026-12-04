@@ -12907,19 +12907,6 @@
     }
   },
   {
-    "Id": "68357cb46d966c2c14b416b0",
-    "Name": "Aspiring Champion",
-    "Type": "Unit",
-    "Attributes": {
-      "type": "Heavy Chariot"
-    },
-    "BasicProfileIds": [
-      "68357cb46d966c2c14b416b7"
-    ],
-    "DefaultFront": 1,
-    "Formation": 0
-  },
-  {
     "Id": "68357cb56d966c2c14b4519f",
     "Name": "Chaos Lord",
     "Type": "Unit",
@@ -14585,5 +14572,18 @@
     "BasicProfileIds": [
       "68357cf36d966c2c14bdb434"
     ]
+  },
+  {
+    "Id": "units_1796375409006",
+    "Name": "Aspiring Champion on Daemonic Mount",
+    "Type": "Unit",
+    "DefaultFront": 1,
+    "Formation": 0,
+    "BasicProfileIds": [
+      "profiles_1796375558312"
+    ],
+    "Attributes": {
+      "type": "Monstrous Cavalry"
+    }
   }
 ]
