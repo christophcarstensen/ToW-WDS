@@ -38845,51 +38845,6 @@
     ]
   },
   {
-    "Id": "68357cb46d966c2c14b416b7",
-    "Name": "Aspiring Champion",
-    "Type": "Profile",
-    "BaseId": "10",
-    "Children": [
-      {
-        "Id": "statline_780"
-      },
-      {
-        "Id": "883e-e1b1-4fe9-5912"
-      },
-      {
-        "Id": "68ed-9275-f95a-a3f5"
-      },
-      {
-        "Id": "785a-2886-af42-dce9"
-      },
-      {
-        "Id": "1650-86f-8212-566d"
-      },
-      {
-        "Id": "5c2-e9dd-2715-a0c0",
-        "Info": "(D6+1)"
-      },
-      {
-        "Id": "fcf3-41f3-60c8-7deb"
-      },
-      {
-        "Id": "23c4-bd19-2422-ad08"
-      },
-      {
-        "Id": "6d4a-7733-d725-a267"
-      },
-      {
-        "Id": "c56e-8d1b-bb4-de99"
-      },
-      {
-        "Id": "e099-1ebb-9e85-34c8"
-      },
-      {
-        "Id": "98f8-9d8-94cd-3379"
-      }
-    ]
-  },
-  {
     "Id": "68357cb56d966c2c14b451a7",
     "Name": "Chaos Lord",
     "Type": "Profile",
@@ -38987,51 +38942,6 @@
       {
         "Id": "72db-24bb-7493-d753",
         "Info": "(D3+1)"
-      }
-    ]
-  },
-  {
-    "Id": "68357cb76d966c2c14b4ad56",
-    "Name": "Exalted Champion",
-    "Type": "Profile",
-    "BaseId": "10",
-    "Children": [
-      {
-        "Id": "statline_794"
-      },
-      {
-        "Id": "883e-e1b1-4fe9-5912"
-      },
-      {
-        "Id": "68ed-9275-f95a-a3f5"
-      },
-      {
-        "Id": "785a-2886-af42-dce9"
-      },
-      {
-        "Id": "1650-86f-8212-566d"
-      },
-      {
-        "Id": "5c2-e9dd-2715-a0c0",
-        "Info": "(D6+1)"
-      },
-      {
-        "Id": "fcf3-41f3-60c8-7deb"
-      },
-      {
-        "Id": "23c4-bd19-2422-ad08"
-      },
-      {
-        "Id": "6d4a-7733-d725-a267"
-      },
-      {
-        "Id": "c56e-8d1b-bb4-de99"
-      },
-      {
-        "Id": "e099-1ebb-9e85-34c8"
-      },
-      {
-        "Id": "98f8-9d8-94cd-3379"
       }
     ]
   },
@@ -44674,6 +44584,70 @@
       },
       {
         "Id": "9e92-303-8d40-895c"
+      }
+    ]
+  },
+  {
+    "Id": "profiles_1796375558312",
+    "Name": "Aspiring Champion on Daemonic Mount",
+    "Type": "Profile",
+    "BaseId": "14",
+    "Children": [
+      {
+        "Id": "statline_780",
+        "Info": ""
+      },
+      {
+        "Id": "statline_791",
+        "Info": ""
+      },
+      {
+        "Id": "2af0-975f-bb14-8b8f",
+        "Info": "(1, Daemonic Mount Only)"
+      },
+      {
+        "Id": "5318-b7f2-609d-d783",
+        "Info": "(5+)"
+      },
+      {
+        "Id": "fe92-e9d9-91b4-e794",
+        "Info": ""
+      },
+      {
+        "Id": "5ec9-a98-d8c5-e18b",
+        "Info": ""
+      },
+      {
+        "Id": "e85-bc3d-e4db-88b",
+        "Info": ""
+      },
+      {
+        "Id": "23c4-bd19-2422-ad08",
+        "Info": ""
+      },
+      {
+        "Id": "27f5-cf1a-a64b-445c",
+        "Info": ""
+      },
+      {
+        "Id": "595-bbd0-34c7-e601",
+        "Info": ""
+      },
+      {
+        "Id": "2125-6aa2-f782-42bf",
+        "Info": ""
+      },
+      {
+        "Id": "dc91-48b3-3696-217",
+        "Info": ""
+      },
+      {
+        "Id": "72db-24bb-7493-d753",
+        "Info": "(1)"
+      },
+      {
+        "Id": "5186-798d-69d-6545",
+        "Info": ""
       }
     ]
   }
