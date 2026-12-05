@@ -1593,15 +1593,47 @@
     "Warriors of Chaos - Hordes of Chaos": {
       "Named Characters": [],
       "Characters": [
+        "68357ca56d966c2c14b209b1",
+        "68357b176d966c2c1460f416",
+        "68357afd6d966c2c145c384b",
+        "68357ca76d966c2c14b25c5b",
         "units_1791130143896",
         "units_1791476100952",
-        "units_1791476869617"
+        "units_1791476869617",
+        "68357ca96d966c2c14b2c4b9",
+        "68357aff6d966c2c145c8e67",
+        "68357ca46d966c2c14b1d3c3",
+        "68357ca76d966c2c14b25c5b",
+        "68357b006d966c2c145cae10",
+        "68357afe6d966c2c145c5446",
+        "68357aff6d966c2c145c8599"
       ],
       "Core": [
-        "units_1791480631666"
+        "68357cab6d966c2c14b328ed",
+        "units_1791480631666",
+        "68357cac6d966c2c14b3338d",
+        "68357b016d966c2c145cfb0c",
+        "68357b036d966c2c145d557d",
+        "68357b016d966c2c145cf8a3",
+        "68357caf6d966c2c14b39dd6",
+        "68357b036d966c2c145d5f91"
       ],
-      "Special": [],
-      "Rare": [],
+      "Special": [
+        "68357cad6d966c2c14b35cf0",
+        "68357cab6d966c2c14b30129",
+        "68357cbd6d966c2c14b5a9b5",
+        "68357cae6d966c2c14b375ee"
+      ],
+      "Rare": [
+        "68357b076d966c2c145e12cd",
+        "68357b076d966c2c145e0b7f",
+        "68357b066d966c2c145dd423",
+        "68357b056d966c2c145dbb5d",
+        "68357cae6d966c2c14b373f8",
+        "68357b076d966c2c145e0917",
+        "68357b076d966c2c145e1066",
+        "68357b076d966c2c145e1b93"
+      ],
       "Mercenaries": []
     },
     "Warriors of Chaos - Wolves of the Sea": {
