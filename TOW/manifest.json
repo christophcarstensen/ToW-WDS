@@ -1,24 +1,24 @@
 {
-  "version": 131,
+  "version": 132,
   "files": [
-    "objectives.json",
     "icons.json",
-    "dummylist.json",
-    "cards.json",
-    "tokens.json",
-    "statlines.json",
     "deployments.json",
+    "gameconfig.json",
     "terrains.json",
-    "maps.json",
+    "dummylist.json",
+    "hierarchy.json",
+    "cards.json",
     "options.json",
-    "equipment.json",
     "modifiedprofile.json",
     "bases.json",
+    "maps.json",
     "profiles.json",
     "modifiedunit.json",
-    "hierarchy.json",
-    "gameconfig.json",
+    "tokens.json",
+    "objectives.json",
+    "statlines.json",
+    "units.json",
     "rules.json",
-    "units.json"
+    "equipment.json"
   ]
 }
