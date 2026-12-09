@@ -3242,5 +3242,10 @@
     "Name": "Butcher's Cauldron",
     "Type": 0,
     "ItemsToAdd": []
+  },
+  {
+    "Id": "options_1796842070590",
+    "Name": "Giant Slayer",
+    "Type": 0
   }
 ]
