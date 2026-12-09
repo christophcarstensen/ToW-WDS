@@ -44650,5 +44650,17 @@
         "Info": ""
       }
     ]
+  },
+  {
+    "Id": "profiles_1796841659850",
+    "Name": "Giant Slayer",
+    "Type": "Profile",
+    "BaseId": "4",
+    "Children": [
+      {
+        "Id": "statlines_1796841702150",
+        "Info": ""
+      }
+    ]
   }
 ]
