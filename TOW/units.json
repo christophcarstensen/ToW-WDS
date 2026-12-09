@@ -73,7 +73,8 @@
       "type": "Regular Infantry"
     },
     "BasicProfileIds": [
-      "68357b3d6d966c2c146691ff"
+      "68357b3d6d966c2c146691ff",
+      "profiles_1796841659850"
     ],
     "DefaultFront": 5,
     "Formation": 0
