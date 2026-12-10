@@ -13155,5 +13155,101 @@
     "Name": "Deathcheater",
     "Type": "Rule",
     "Description": "Once per game, you may make your opponent re-roll a single roll To Wound made against this character."
+  },
+  {
+    "Id": "rules_1796862686606",
+    "Name": "Acts Of Gallantry",
+    "Type": "Rule",
+    "Description": "Whilst a Grail Reliquae within a Questing Host is within 12\" of a model that has the Questing Vow and is not fleeing, its unit gains the Immune to Psychology and Unbreakable special rules."
+  },
+  {
+    "Id": "rules_1796862716108",
+    "Name": "Holy Weapons",
+    "Type": "Rule",
+    "Description": "Non-magical great weapons wielded by models with the Questing Vow replace Armour Bane (1) with Armour Bane (2) and have the Magical Attacks special rule."
+  },
+  {
+    "Id": "rules_1796862749468",
+    "Name": "Pledge Of Conquest",
+    "Type": "Rule",
+    "Description": "Should the character that swore this noble pledge be within your opponent's deployment zone at the end of the battle, you win a bonus of 50 Victory Points."
+  },
+  {
+    "Id": "rules_1796862771825",
+    "Name": "Pledge Of The Duel",
+    "Type": "Rule",
+    "Description": "0-1 per army. If the character that swore this noble pledge slays the enemy General during a challenge, you win a bonus of 100 Victory Points."
+  },
+  {
+    "Id": "rules_1796862786293",
+    "Name": "Questing Heroes",
+    "Type": "Rule",
+    "Description": "Any character in a Questing Host that has a Chivalrous Vow may swear a Noble Pledge of Honour (see page 37), and any unit that has a Chivalrous Vow may swear a Knightly Pledge of Honour (see page 38). In addition, should any unit that has lost the Blessings of the Lady subsequently complete its Pledge of Honour, it immediately regains the Blessing of the Lady."
+  },
+  {
+    "Id": "rules_1796862849343",
+    "Name": "Warriors Of Faith",
+    "Type": "Rule",
+    "Description": "Whilst they have the Blessing of the Lady, models that have the Questing Vow have a 5+ Ward save against any wounds suffered, regardless of the Strength of the attack that caused it."
+  },
+  {
+    "Id": "rules_1796862909682",
+    "Name": "Pledge Of The Hunter",
+    "Type": "Rule",
+    "Description": "0-1 per army. The character that swore this noble pledge gains the Monster Slayer special rule. However, they cannot purchase a magic weapon and, should they fail to slay any models whose troop type is 'monster' during the battle, your opponent wins a bonus of 150 Victory Points."
+  },
+  {
+    "Id": "rules_1796863014539",
+    "Name": "Pledge Of The Mage-slayer",
+    "Type": "Rule",
+    "Description": "If the character that swore this noble pledge slays an enemy Wizard in combat, you win a bonus of 50 Victory Points."
+  },
+  {
+    "Id": "rules_1796863024109",
+    "Name": "Pledge Of Victory",
+    "Type": "Rule",
+    "Description": "0-1 per army. The character that swore this noble pledge gains the Killing Blow special rule. However, should they fail to slay the enemy Battle Standard Bearer during the battle, your opponent wins a bonus of 100 Victory Points."
+  },
+  {
+    "Id": "rules_1796863036134",
+    "Name": "Pledge Of Wrath",
+    "Type": "Rule",
+    "Description": "Should the character that swore this noble pledge destroy an enemy unit in combat, or run down an enemy unit during a pursuit, they gain a +1 modifier to their Attacks characteristic and increase their Command range by 3\" for the remainder of the game."
+  },
+  {
+    "Id": "rules_1796863180246",
+    "Name": "Pledge Of The Beast-slayer",
+    "Type": "Rule",
+    "Description": "0-1 per Army. If the unit that swore this knightly pledge destroys an enemy unit in combat whose troop type is 'monstrous infantry', 'monstrous cavalry', 'monstrous creature' or 'behemoth' during the battle, you win a bonus 50 Victory Points."
+  },
+  {
+    "Id": "rules_1796863190949",
+    "Name": "Pledge Of Liberation",
+    "Type": "Rule",
+    "Description": "Should the unit that swore this knightly pledge be entirely within your opponent's deployment zone at the end of the battle, you win a bonus of 100 Victory Points."
+  },
+  {
+    "Id": "rules_1796863196688",
+    "Name": "Pledge Of Honourable Warfare",
+    "Type": "Rule",
+    "Description": "0-1 per Army. The unit that swore this knightly pledge gains the Furious Charge special rule. However, should it fail to win a round of combat against an enemy unit equipped with missile weapons during the battle, your opponent wins a bonus of 100 Victory Points."
+  },
+  {
+    "Id": "rules_1796863214350",
+    "Name": "Pledge Of Protection",
+    "Type": "Rule",
+    "Description": "0-1 per Army. If the unit that swore this knightly pledge is controlling an objective (such as a treasure trove, a baggage train, a special feature, a battlefield quarter, etc.) at the end of the battle, you win a bonus of 50 Victory Points."
+  },
+  {
+    "Id": "rules_1796863222446",
+    "Name": "Pledge Of Swift Rebuttal",
+    "Type": "Rule",
+    "Description": "Questing Knights only. The unit that swore this knightly pledge gains the Counter Charge special rule. However, your opponent wins a bonus of 50 Victory Points for each failed charge the unit makes during the battle."
+  },
+  {
+    "Id": "rules_1796863235299",
+    "Name": "Pledge Of Annihilation",
+    "Type": "Rule",
+    "Description": "0-1 per Army. The unit that swore this pledge has a +1 modifier to its Weapon Skill characteristic. In addition, should the unit destroy an enemy unit in combat, or run down an enemy unit during a pursuit, it gains the Hatred (all enemies) special rule for the remainder of the game. However, if the unit that swore this pledge is able to declare a charge during the Declare Charges & Charge Reactions sub-phase of its turn, it must do so."
   }
 ]
