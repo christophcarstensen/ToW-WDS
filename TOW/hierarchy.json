@@ -839,6 +839,37 @@
         "6866ef12f0f4ee4feb048404"
       ]
     },
+    "Kingdom of Bretonnia - Questing Host": {
+      "Named Characters": [],
+      "Characters": [
+        "68357b826d966c2c1471382d",
+        "68357b856d966c2c1471f02f",
+        "68357b916d966c2c1473e5b4",
+        "68357b856d966c2c1471c30f",
+        "68357b836d966c2c147168fa",
+        "68357b866d966c2c147224e8"
+      ],
+      "Core": [
+        "68357b8a6d966c2c1472db4e",
+        "68357b876d966c2c14724a61",
+        "68357b886d966c2c1472816d",
+        "68357b886d966c2c14727595",
+        "68357b896d966c2c1472ad31",
+        "68357b8b6d966c2c1473077a"
+      ],
+      "Special": [
+        "68357b8a6d966c2c1472db4e",
+        "68357b8a6d966c2c1472bbfa",
+        "68357b8a6d966c2c1472c84a",
+        "68357b876d966c2c14723751",
+        "68357b896d966c2c1472b90d"
+      ],
+      "Rare": [
+        "68357b8c6d966c2c1473160e",
+        "68357b986d966c2c1475260f"
+      ],
+      "Mercenaries": []
+    },
     "Lizardmen": {
       "Characters": [
         "68357bb56d966c2c147d18fc",
