@@ -17,7 +17,6 @@
   ],
   "UseTurnController": true,
   "ResultCalculatorAlgorithm": 2,
-  "GameStateViewSections": [ 0, 1, 2 ],
   "CounterLabel": "Banners Lost",
   "PointCounting": "Graduated",
   "ShowAttribHeader": false,
@@ -78,21 +77,53 @@
     "Base Color",
     "Align center to center",
     "Delete",
-    "Draw Card Stack",
     "Duplicate",
-    "Flip Card",
     "Line of Sight",
     "Random Direction",
     "Reform",
     "Reorder",
-    "Reset Card Stack",
-    "Return Card",
     "Rotate 90",
-    "Shuffle Card Stack",
     "Add wounds",
     "Remove wounds",
     "Concentric lines",
     "Pivot decal",
     "Magnet"
-  ]
+  ],
+  "ExtraLines": {
+    "Quadrants": true,
+    "QuadrantsName": "Quadrants",
+    "MiddleCircles": [
+      { "Name": "9\" circle", "Values": [9] }
+    ],
+    "Grid": [
+      { "Name": "1\" grid", "Values": [1] }
+    ]
+  },
+  "Scoreboard": {
+    "Enabled": true,
+    "Columns": [
+      { "Label": "Combat score" }
+    ],
+    "Rows": [
+      { "Label": "Wounds" },
+      { "Label": "Overkill" },
+      { "Label": "Ranks" },
+      { "Label": "Banners" },
+      { "Label": "Flank/Rear" },
+      { "Label": "Close Order" },
+      { "Label": "High ground" },
+      { "Label": "Other" }
+    ],
+    "PlayerColors": "Army",
+    "Reset": true
+  },
+  "RandomTerrainGenerator": "Alternative",
+  "MarkShowsTrails": true,
+  "ChessClockDefaultMinutes": 90,
+  "WoundCount": "Up",
+  "PassTimerOnTurnPass": true,
+  "VisibilityBlockUnits": true,
+  "VisibilityBlockAllies": true,
+  "VisibilityBlockTerrainBases": true,
+  "ExtraPointsToOpponent": true
 }
