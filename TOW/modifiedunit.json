@@ -11525,7 +11525,7 @@
   {
     "OptionId": "champion_seneschal",
     "UnitId": "68357c9e6d966c2c14b130f3",
-    "NewProfileId": "68357c9e6d966c2c14b13b50"
+    "NewProfileId": "68357c9b6d966c2c14b0cda3"
   },
   {
     "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
@@ -11533,7 +11533,8 @@
   },
   {
     "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c9e6d966c2c14b130f3"
+    "UnitId": "68357c9e6d966c2c14b130f3",
+    "NewUnitId": "christophcarstensen/ToW-WDS"
   },
   {
     "OptionId": "champion_vargoyle",
@@ -11616,10 +11617,6 @@
   {
     "OptionId": "f6d593d4-c172-453b-bcb2-eedae8551644",
     "UnitId": "68357c9b6d966c2c14b0be86"
-  },
-  {
-    "OptionId": "ef603558-cec4-4813-b699-73c9560fd7c4",
-    "UnitId": "68357c9e6d966c2c14b130f3"
   },
   {
     "OptionId": "e23d4df3-30e9-4e44-b330-89571fe54ac9",
