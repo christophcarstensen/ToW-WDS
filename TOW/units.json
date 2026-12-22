@@ -7,7 +7,8 @@
       "type": "Regular Infantry"
     },
     "BasicProfileIds": [
-      "68357c0d6d966c2c148a58c2"
+      "68357c0d6d966c2c148a58c2",
+      "68357b9a6d966c2c1475ac72"
     ],
     "DefaultFront": 5,
     "Formation": 0
@@ -128,7 +129,10 @@
     "Formation": 0,
     "BasicProfileIds": [
       "profiles_1779482409515"
-    ]
+    ],
+    "Attributes": {
+      "type": "Regular Infantry"
+    }
   },
   {
     "Id": "units_1779484117169",
@@ -709,8 +713,8 @@
       "type": "Monstrous Infantry"
     },
     "BasicProfileIds": [
-      "68357b066d966c2c145dd431",
-      "68357b066d966c2c145de6c9"
+      "68357b026d966c2c145d1e2d",
+      "68357b026d966c2c145d30c8"
     ],
     "DefaultFront": 3,
     "Formation": 0
@@ -732,7 +736,9 @@
     "Id": "68357b076d966c2c145e0917",
     "Name": "Chaos Giants",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357b076d966c2c145e091a"
     ],
@@ -769,7 +775,9 @@
     "Id": "68357b076d966c2c145e1066",
     "Name": "Cygor",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357b076d966c2c145e1069"
     ],
@@ -793,7 +801,9 @@
     "Id": "68357b076d966c2c145e1b93",
     "Name": "Ghorgon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357b076d966c2c145e1b96"
     ],
@@ -804,7 +814,9 @@
     "Id": "68357b086d966c2c145e1df5",
     "Name": "Gigantic Spawn of Chaos",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357b086d966c2c145e1dfd"
     ],
@@ -841,7 +853,9 @@
     "Id": "68357b086d966c2c145e35b8",
     "Name": "Bonegrinder Giant",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357b086d966c2c145e35c0"
     ],
@@ -1100,7 +1114,7 @@
     },
     "BasicProfileIds": [
       "6847dd5c7e64980f6761588f",
-      "6847dd5b7e64980f67613d37",
+      "6847dd5c7e64980f6761635b",
       "6847dd5f7e64980f67618b42"
     ],
     "DefaultFront": 5,
@@ -1294,7 +1308,9 @@
     "Id": "68357b0c6d966c2c145ebb27_lammasu",
     "Name": "Daemonsmith Sorcerer on Lammasu",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Monstrous Creature"
+    },
     "BasicProfileIds": [
       "25f74603-cbf6-4be2-bfbb-bb8c8d70aa5a"
     ],
@@ -1319,7 +1335,9 @@
     "Id": "68357b0c6d966c2c145ebb27_great_taurus",
     "Name": "Daemonsmith Sorcerer on Great Taurus",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "1fc2e7a8-281c-48f9-8147-1f797876a8a8"
     ],
@@ -1357,7 +1375,9 @@
     "Id": "68357b0d6d966c2c145ef091_giant_wolf",
     "Name": "Hobgoblin Khan on Giant Wolf",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Light Cavalry"
+    },
     "BasicProfileIds": [
       "87e83384-fefd-4487-a1cd-0c0dcba35ce4"
     ],
@@ -1421,7 +1441,9 @@
     "Id": "68357b0f6d966c2c145f83fc_lammasu",
     "Name": "Sorcerer-Prophet on Lammasu",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Monstrous Creature"
+    },
     "BasicProfileIds": [
       "fd7d00c1-1425-4b8d-9215-8d951bb52a97"
     ],
@@ -1446,7 +1468,9 @@
     "Id": "68357b0f6d966c2c145f83fc_bale_taurus",
     "Name": "Sorcerer-Prophet on Bale Taurus",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "09db1cfb-84e6-4b6b-96b5-d42f7fc2d20b"
     ],
@@ -1471,7 +1495,9 @@
     "Id": "68357b0f6d966c2c145f83fc_great_taurus",
     "Name": "Sorcerer-Prophet on Great Taurus",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "bd8c9717-4f5a-441c-965b-1c6d0b8dd2c7"
     ],
@@ -1496,7 +1522,9 @@
     "Id": "68357b0f6d966c2c145f83fc_giant_wolf",
     "Name": "Sorcerer-Prophet on Giant Wolf",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Light Cavalry"
+    },
     "BasicProfileIds": [
       "6f6cd88c-3963-4af5-814d-31b5c57ed625"
     ],
@@ -1684,7 +1712,9 @@
     "Id": "68357b156d966c2c1460a628",
     "Name": "Hellcannon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357b156d966c2c1460a633"
     ],
@@ -1761,7 +1791,9 @@
     "Id": "68357b176d966c2c1460f0ab",
     "Name": "Bloodthirster",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357b176d966c2c1460f0b0"
     ],
@@ -1803,7 +1835,9 @@
     "Id": "68357b176d966c2c1460f7a4",
     "Name": "Great Unclean One",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357b176d966c2c1460f7a9"
     ],
@@ -2088,7 +2122,9 @@
     "Id": "68357b196d966c2c14611bc5_disc_of_tzeentch",
     "Name": "Herald of Tzeentch on Disc Of Tzeentch",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Light Cavalry"
+    },
     "BasicProfileIds": [
       "6f03878b-97f7-435d-907b-4f80b0fedc60"
     ],
@@ -2179,7 +2215,9 @@
     "Id": "68357b196d966c2c14612c8a",
     "Name": "Keeper of Secrets",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357b196d966c2c14612c8f"
     ],
@@ -2208,7 +2246,9 @@
     "Id": "68357b196d966c2c1461300c",
     "Name": "Lord of Change",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357b196d966c2c14613011"
     ],
@@ -2540,7 +2580,9 @@
     "Id": "68357b226d966c2c1462469b",
     "Name": "Soul Grinder",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357b226d966c2c146246a2"
     ],
@@ -2590,7 +2632,9 @@
     "Id": "68357b246d966c2c1462856e_black_dragon",
     "Name": "Dark Elf Dreadlord on Black Dragon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "046723fb-d378-4720-a071-0460354a88fd"
     ],
@@ -2944,7 +2988,9 @@
     "Id": "68357b2d6d966c2c14644a50_black_dragon",
     "Name": "Supreme Sorceress on Black Dragon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "2e0232db-8583-49a4-94e7-30837074b160"
     ],
@@ -3180,7 +3226,9 @@
     "Id": "68357b346d966c2c14659aa7",
     "Name": "Kharibdyss",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357b346d966c2c14659aab"
     ],
@@ -3218,7 +3266,9 @@
     "Id": "68357b356d966c2c1465ae12",
     "Name": "War Hydra",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357b356d966c2c1465ae16"
     ],
@@ -4033,7 +4083,10 @@
       "6866ef0af0f4ee4feb03553e"
     ],
     "DefaultFront": 1,
-    "Formation": 0
+    "Formation": 0,
+    "Attributes": {
+      "type": "Heavy Infantry"
+    }
   },
   {
     "Id": "6866ef0af0f4ee4feb035535_miao_ying,_dragon_form",
@@ -4043,7 +4096,10 @@
       "6866ef0af0f4ee4feb03553f"
     ],
     "DefaultFront": 1,
-    "Formation": 0
+    "Formation": 0,
+    "Attributes": {
+      "type": "Behemoth"
+    }
   },
   {
     "Id": "6866ef0bf0f4ee4feb035736",
@@ -4209,7 +4265,10 @@
       "6866ef0ff0f4ee4feb042982"
     ],
     "DefaultFront": 1,
-    "Formation": 0
+    "Formation": 0,
+    "Attributes": {
+      "type": "Behemoth"
+    }
   },
   {
     "Id": "6866ef0ff0f4ee4feb042b69",
@@ -4284,7 +4343,10 @@
     "Formation": 0,
     "BasicProfileIds": [
       "profiles_1779483163199"
-    ]
+    ],
+    "Attributes": {
+      "type": "Regular Infantry"
+    }
   },
   {
     "Id": "units_1779484202273",
@@ -4558,7 +4620,9 @@
     "Id": "68357b526d966c2c14695d6d_sun_dragon",
     "Name": "Archmage on Sun Dragon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "c12836cc-b825-4d78-8ad9-27c0acdb5863"
     ],
@@ -4583,7 +4647,9 @@
     "Id": "68357b526d966c2c14695d6d_moon_dragon",
     "Name": "Archmage on Moon Dragon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "1b03ea8c-90be-49e3-ae6e-607ccfe77fc0"
     ],
@@ -4608,7 +4674,9 @@
     "Id": "68357b526d966c2c14695d6d_star_dragon",
     "Name": "Archmage on Star Dragon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "25c904ee-81e4-46de-94b1-8d9535e95c6d"
     ],
@@ -4633,7 +4701,9 @@
     "Id": "68357b556d966c2c1469d811",
     "Name": "Dragon Mage",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357b556d966c2c1469d819"
     ],
@@ -4887,7 +4957,9 @@
     "Id": "68357b566d966c2c1469eaba_sun_dragon",
     "Name": "Mage on Sun Dragon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "43dc971e-2a76-4800-89b4-937fede21d0d"
     ],
@@ -5042,7 +5114,9 @@
     "Id": "68357b586d966c2c146a4d49_sun_dragon",
     "Name": "Noble on Sun Dragon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "3685cfbf-52fe-4774-929f-cddbb14dd2ca"
     ],
@@ -5092,7 +5166,9 @@
     "Id": "68357b5a6d966c2c146ad010_moon_dragon",
     "Name": "Prince on Moon Dragon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "ec9094c4-1b9d-4ce5-af6c-b518a6989855"
     ],
@@ -5103,7 +5179,9 @@
     "Id": "68357b5a6d966c2c146ad010_star_dragon",
     "Name": "Prince on Star Dragon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "8d3cfaea-563e-46d5-add4-878f9c8db6ec"
     ],
@@ -5205,7 +5283,9 @@
     "Id": "68357b5a6d966c2c146ad010_sun_dragon",
     "Name": "Prince on Sun Dragon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "7050e799-d51d-4525-a1f5-1b3181f21849"
     ],
@@ -5340,7 +5420,9 @@
     "Id": "68357b606d966c2c146c0227",
     "Name": "Dragon Princes",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Heavy Cavalry"
+    },
     "BasicProfileIds": [
       "68357b606d966c2c146c022f",
       "68357b606d966c2c146c0cad"
@@ -5499,7 +5581,9 @@
     "Id": "68357b656d966c2c146cce88",
     "Name": "Merwyrms",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357b656d966c2c146cce8d"
     ],
@@ -6080,7 +6164,9 @@
     "Id": "68357b856d966c2c1471f02f_warhorse",
     "Name": "Prophetess on Warhorse",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Light Cavalry"
+    },
     "BasicProfileIds": [
       "307e2852-1f7b-494e-b167-2e5c0f49034f"
     ],
@@ -6185,7 +6271,9 @@
     "Id": "68357b876d966c2c14723751",
     "Name": "Knights Errant",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Heavy Cavalry"
+    },
     "BasicProfileIds": [
       "68357b876d966c2c14723757",
       "68357b876d966c2c14723c35"
@@ -6224,7 +6312,9 @@
     "Id": "68357b886d966c2c1472816d",
     "Name": "Mounted Knights of the Realm",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Heavy Cavalry"
+    },
     "BasicProfileIds": [
       "68357b886d966c2c14728172"
     ],
@@ -6262,7 +6352,9 @@
     "Id": "68357b8a6d966c2c1472bbfa",
     "Name": "Mounted Yeomen",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Light Cavalry"
+    },
     "BasicProfileIds": [
       "68357b8a6d966c2c1472bbfd",
       "68357b8a6d966c2c1472bf2a"
@@ -6288,7 +6380,9 @@
     "Id": "68357b8a6d966c2c1472db4e",
     "Name": "Questing Knights",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Heavy Cavalry"
+    },
     "BasicProfileIds": [
       "68357b8a6d966c2c1472db51",
       "68357b8b6d966c2c1472e66e"
@@ -6327,7 +6421,9 @@
     "Id": "68357b8c6d966c2c1473160e",
     "Name": "Grail Knights",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Heavy Cavalry"
+    },
     "BasicProfileIds": [
       "68357b8c6d966c2c14731611",
       "68357b8c6d966c2c14732146"
@@ -6553,7 +6649,9 @@
     "Id": "68357ba56d966c2c14785dd4",
     "Name": "Knights Errant",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Heavy Cavalry"
+    },
     "BasicProfileIds": [
       "68357ba56d966c2c14785ddc",
       "68357ba56d966c2c14786f3a"
@@ -6579,7 +6677,9 @@
     "Id": "68357ba76d966c2c14790008",
     "Name": "Mounted Knights of the Realm",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Heavy Cavalry"
+    },
     "BasicProfileIds": [
       "68357ba76d966c2c1479000b"
     ],
@@ -6617,7 +6717,9 @@
     "Id": "68357bab6d966c2c147a6b5a",
     "Name": "Questing Knights",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Heavy Cavalry"
+    },
     "BasicProfileIds": [
       "68357bab6d966c2c147a6b5d",
       "68357bac6d966c2c147a82f8"
@@ -6629,7 +6731,9 @@
     "Id": "68357bad6d966c2c147ad8dc",
     "Name": "Grail Knights",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Heavy Cavalry"
+    },
     "BasicProfileIds": [
       "68357bad6d966c2c147ad8df",
       "68357bad6d966c2c147af092"
@@ -6641,7 +6745,9 @@
     "Id": "68357bae6d966c2c147b3740",
     "Name": "Mounted Yeomen",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Light Cavalry"
+    },
     "BasicProfileIds": [
       "68357bae6d966c2c147b3743",
       "68357bae6d966c2c147b46ee"
@@ -6707,7 +6813,9 @@
     "Id": "68357bb56d966c2c147d18fc_carnosaur",
     "Name": "Saurus Oldblood on Carnosaur",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "7f01329f-ef3a-4632-a91c-28815e4604e2"
     ],
@@ -6744,7 +6852,9 @@
     "Id": "68357bb56d966c2c147d18fc_stegadon",
     "Name": "Saurus Oldblood on Stegadon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "66bc7c0c-e5d1-475d-9186-c5818aef8867"
     ],
@@ -6755,7 +6865,9 @@
     "Id": "68357bb56d966c2c147d18fc_ancient_stegadon",
     "Name": "Saurus Oldblood on Ancient Stegadon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "0f391e89-71bf-4633-afc4-a132fb7df132"
     ],
@@ -6792,7 +6904,9 @@
     "Id": "68357bb66d966c2c147d5c4b_carnosaur",
     "Name": "Saurus Scar-Veteran on Carnosaur",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "d4905b25-191b-4035-be9f-dd51f4c00242"
     ],
@@ -6829,7 +6943,9 @@
     "Id": "68357bb66d966c2c147d5c4b_stegadon",
     "Name": "Saurus Scar-Veteran on Stegadon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "e5a8eff5-ff69-46cf-8bc6-c7ef7661bebe"
     ],
@@ -6840,7 +6956,9 @@
     "Id": "68357bb66d966c2c147d5c4b_ancient_stegadon",
     "Name": "Saurus Scar-Veteran on Ancient Stegadon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "84a47c78-8f4d-4a58-9d2e-df08d681a55b"
     ],
@@ -6877,7 +6995,9 @@
     "Id": "68357bb86d966c2c147daaf3_carnosaur",
     "Name": "Skink Chief on Carnosaur",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "b68720e7-1517-4b39-8cfe-89d2ae1b0328"
     ],
@@ -6914,7 +7034,9 @@
     "Id": "68357bb86d966c2c147daaf3_stegadon",
     "Name": "Skink Chief on Stegadon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "43b4fd9f-cedb-4569-8fc5-891f9bc06409"
     ],
@@ -6925,7 +7047,9 @@
     "Id": "68357bb86d966c2c147daaf3_ancient_stegadon",
     "Name": "Skink Chief on Ancient Stegadon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "c918018e-3803-4628-90de-0dc00a6f87b0"
     ],
@@ -6982,7 +7106,9 @@
     "Id": "68357bb96d966c2c147df98d_carnosaur",
     "Name": "Skink Priest on Carnosaur",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "beebab6c-bd02-4d75-a04a-2d18aed7df88"
     ],
@@ -7049,7 +7175,9 @@
     "Id": "68357bb96d966c2c147df98d_stegadon",
     "Name": "Skink Priest on Stegadon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "95d50dcf-1037-45f8-9a5b-e66f0ef082b5"
     ],
@@ -7070,7 +7198,9 @@
     "Id": "68357bb96d966c2c147df98d_ancient_stegadon",
     "Name": "Skink Priest on Ancient Stegadon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "4e65e162-9954-48ee-9441-6d316b712082"
     ],
@@ -7252,7 +7382,9 @@
     "Id": "68357bbf6d966c2c147f1c35",
     "Name": "Ancient Stegadon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357bbf6d966c2c147f1c3e"
     ],
@@ -7289,7 +7421,9 @@
     "Id": "68357bc06d966c2c147f24ff",
     "Name": "Stegadon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357bc06d966c2c147f2508"
     ],
@@ -7336,7 +7470,9 @@
     "Id": "68357bc36d966c2c147f624e_stonehorn",
     "Name": "Bruiser on Stonehorn",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "d0f81a26-4301-4061-af5e-f2162e5bdf9b"
     ],
@@ -7347,7 +7483,9 @@
     "Id": "68357bc36d966c2c147f624e_thundertusk",
     "Name": "Bruiser on Thundertusk",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "8c1b3fef-d7cc-4d1a-bd94-f116d805bdfa"
     ],
@@ -7407,7 +7545,9 @@
     "Id": "68357bc46d966c2c147f95a8_stonehorn",
     "Name": "Hunter on Stonehorn",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "d3fa6748-b574-44a0-8c97-d34d1272b758"
     ],
@@ -7418,7 +7558,9 @@
     "Id": "68357bc46d966c2c147f95a8_thundertusk",
     "Name": "Hunter on Thundertusk",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "12528209-0cf2-4abc-b509-0b013900d9bd"
     ],
@@ -7465,7 +7607,9 @@
     "Id": "68357bc56d966c2c147fba49_stonehorn",
     "Name": "Tyrant on Stonehorn",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "aaa3786d-6184-47a6-b1c9-d0a23ca07c30"
     ],
@@ -7476,7 +7620,9 @@
     "Id": "68357bc56d966c2c147fba49_thundertusk",
     "Name": "Tyrant on Thundertusk",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "1d553ffd-b0e9-4f1c-85b5-21ad5bc506a6"
     ],
@@ -7638,7 +7784,9 @@
     "Id": "68357bc96d966c2c14806f58",
     "Name": "Giants",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357bc96d966c2c14806f5b"
     ],
@@ -7662,7 +7810,9 @@
     "Id": "68357bca6d966c2c148073e4",
     "Name": "Stonehorn Riders",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357bca6d966c2c148073ec"
     ],
@@ -7673,7 +7823,9 @@
     "Id": "68357bca6d966c2c14807648",
     "Name": "Thundertusk Riders",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357bca6d966c2c14807650"
     ],
@@ -7689,7 +7841,7 @@
     },
     "BasicProfileIds": [
       "68357bca6d966c2c148078cf",
-      "68357bc76d966c2c14800928"
+      "6866ef11f0f4ee4feb046734"
     ],
     "DefaultFront": 3,
     "Formation": 0
@@ -7702,7 +7854,10 @@
       "68357bcc6d966c2c1480aad8"
     ],
     "DefaultFront": 1,
-    "Formation": 0
+    "Formation": 0,
+    "Attributes": {
+      "type": "Light Cavalry"
+    }
   },
   {
     "Id": "68357bcc6d966c2c1480adb4",
@@ -7712,7 +7867,10 @@
       "68357bcc6d966c2c1480adb8"
     ],
     "DefaultFront": 1,
-    "Formation": 0
+    "Formation": 0,
+    "Attributes": {
+      "type": "Regular Infantry"
+    }
   },
   {
     "Id": "68357bcf6d966c2c14810c82",
@@ -7899,7 +8057,10 @@
         "Id": "mork's curse/lore of mork",
         "Type": "Card"
       }
-    ]
+    ],
+    "Attributes": {
+      "type": "Behemoth"
+    }
   },
   {
     "Id": "68357bd06d966c2c148157b6_giant_wolf",
@@ -8317,7 +8478,10 @@
       "68357bd76d966c2c1482a810c"
     ],
     "DefaultFront": 5,
-    "Formation": 0
+    "Formation": 0,
+    "Attributes": {
+      "type": "Light Cavalry"
+    }
   },
   {
     "Id": "68357bd86d966c2c1482b415",
@@ -8342,7 +8506,10 @@
       "profiles_1780074718396"
     ],
     "DefaultFront": 5,
-    "Formation": 0
+    "Formation": 0,
+    "Attributes": {
+      "type": "Regular Infantry"
+    }
   },
   {
     "Id": "68357bd86d966c2c1482c257",
@@ -8432,7 +8599,10 @@
       "68357bdb6d966c2c148339c7c"
     ],
     "DefaultFront": 5,
-    "Formation": 0
+    "Formation": 0,
+    "Attributes": {
+      "type": "Heavy Cavalry"
+    }
   },
   {
     "Id": "68357bdb6d966c2c14835e84",
@@ -8494,7 +8664,10 @@
       "68357bdc6d966c2c1483699b"
     ],
     "DefaultFront": 1,
-    "Formation": 0
+    "Formation": 0,
+    "Attributes": {
+      "type": "Behemoth"
+    }
   },
   {
     "Id": "68357bdc6d966c2c14836c6e",
@@ -8517,7 +8690,10 @@
       "68357bdd6d966c2c14836f3b"
     ],
     "DefaultFront": 1,
-    "Formation": 0
+    "Formation": 0,
+    "Attributes": {
+      "type": "Behemoth"
+    }
   },
   {
     "Id": "68357bdd6d966c2c148371e6",
@@ -8540,7 +8716,10 @@
       "68357bdd6d966c2c148374b8"
     ],
     "DefaultFront": 1,
-    "Formation": 0
+    "Formation": 0,
+    "Attributes": {
+      "type": "Behemoth"
+    }
   },
   {
     "Id": "68357bdd6d966c2c14837763",
@@ -8550,7 +8729,10 @@
       "68357bdd6d966c2c1483776d"
     ],
     "DefaultFront": 1,
-    "Formation": 0
+    "Formation": 0,
+    "Attributes": {
+      "type": "Behemoth"
+    }
   },
   {
     "Id": "68357be06d966c2c1483ba69_war_boar",
@@ -8863,7 +9045,9 @@
     "Id": "68357bea6d966c2c14853ac4",
     "Name": "Orc Boar Boy Mobs",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Heavy Cavalry"
+    },
     "BasicProfileIds": [
       "68357bea6d966c2c14853ac7",
       "68357bdb6d966c2c148339c7c"
@@ -8901,7 +9085,9 @@
     "Id": "68357bf66d966c2c1486f737",
     "Name": "Orc Boar Boy Mobs",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Heavy Cavalry"
+    },
     "BasicProfileIds": [
       "68357bf66d966c2c1486f73f"
     ],
@@ -9427,7 +9613,9 @@
     "Id": "68357bff6d966c2c14883078",
     "Name": "Hell Pit Abomination",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357bff6d966c2c14883080"
     ],
@@ -9509,7 +9697,7 @@
       "68357bfa6d966c2c14875deb"
     ],
     "Attributes": {
-      "Type": "Regular Infantry"
+      "type": "Regular Infantry"
     }
   },
   {
@@ -9763,7 +9951,9 @@
     "Id": "68357c056d966c2c14890320_imperial_griffon",
     "Name": "General of the Empire on Imperial Griffon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "95417ebe-d4ee-4d39-9a63-885daed27f0e"
     ],
@@ -10307,7 +10497,9 @@
     "Id": "68357c0c6d966c2c148a2de3_imperial_griffon",
     "Name": "Wizard Lord on Imperial Griffon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "7f1ba7a0-c703-4a5b-9340-f785d8b1b569"
     ],
@@ -10592,7 +10784,8 @@
       "type": "Regular Infantry"
     },
     "BasicProfileIds": [
-      "68357c1d6d966c2c148d004d"
+      "68357c1d6d966c2c148d004d",
+      "68357c1d6d966c2c148d004dc"
     ],
     "DefaultFront": 5,
     "Formation": 0
@@ -10654,7 +10847,9 @@
     "Id": "68357c426d966c2c14978849",
     "Name": "Nekaph",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Regular Infantry"
+    },
     "BasicProfileIds": [
       "68357c426d966c2c1497884d"
     ],
@@ -10678,7 +10873,9 @@
     "Id": "68357c436d966c2c1497c661",
     "Name": "Settra the Imperishable",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Heavy Chariot"
+    },
     "BasicProfileIds": [
       "68357c436d966c2c1497c667"
     ],
@@ -10757,7 +10954,9 @@
     "Id": "68357c446d966c2c149804cd_necrolith_bone_dragon",
     "Name": "High Priest on Necrolith Bone Dragon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "d4a3aa9c-420e-4025-ae34-3356914279c3"
     ],
@@ -10966,7 +11165,9 @@
     "Id": "68357c486d966c2c149963a8_necrolith_bone_dragon",
     "Name": "Tomb King on Necrolith Bone Dragon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "8975afd7-61b1-42b6-913f-a668e22db93f"
     ],
@@ -10977,7 +11178,9 @@
     "Id": "68357c486d966c2c149963a8_khemrian_warsphinx",
     "Name": "Tomb King on Khemrian Warsphinx",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "66457e07-ca13-499d-b683-727cbcf57a72"
     ],
@@ -11176,7 +11379,9 @@
     "Id": "68357c556d966c2c149e6989",
     "Name": "Khemrian Warsphinx",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357c556d966c2c149e6991"
     ],
@@ -11254,7 +11459,9 @@
     "Id": "68357c5b6d966c2c14a05bf5",
     "Name": "Necrolith Colossus",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357c5b6d966c2c14a05bf8"
     ],
@@ -11265,7 +11472,9 @@
     "Id": "68357c5c6d966c2c14a07af9",
     "Name": "Necrosphinx",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357c5c6d966c2c14a07afc"
     ],
@@ -11590,7 +11799,10 @@
         "Id": "hellish vigour/lore of undeath",
         "Type": "Card"
       }
-    ]
+    ],
+    "Attributes": {
+      "type": "Behemoth"
+    }
   },
   {
     "Id": "68357c926d966c2c14af3d91",
@@ -11708,7 +11920,10 @@
         "Id": "hellish vigour/lore of undeath",
         "Type": "Card"
       }
-    ]
+    ],
+    "Attributes": {
+      "type": "Behemoth"
+    }
   },
   {
     "Id": "68357c926d966c2c14af3ff2_nightmare",
@@ -12082,7 +12297,10 @@
       "68357ca06d966c2c14b19530"
     ],
     "DefaultFront": 1,
-    "Formation": 0
+    "Formation": 0,
+    "Attributes": {
+      "type": "Behemoth"
+    }
   },
   {
     "Id": "68357ca06d966c2c14b19798",
@@ -12271,7 +12489,9 @@
     "Id": "68357ca56d966c2c14b209b1_chaos_dragon",
     "Name": "Chaos Lord on Chaos Dragon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "8e24b58e-ddf3-4103-b0ef-c2fbd0f67a56"
     ],
@@ -12417,7 +12637,9 @@
     "Id": "68357ca76d966c2c14b25c5b_chaos_dragon",
     "Name": "Exalted Champion on Chaos Dragon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "8e24b58e-ddf3-4103-b0ef-c2fbd0f67b52"
     ],
@@ -12707,7 +12929,9 @@
     "Id": "68357ca96d966c2c14b2c4b9_chaos_dragon",
     "Name": "Sorcerer Lord on Chaos Dragon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "708205ae-6fdb-4337-a387-e42ff5096d84"
     ],
@@ -12791,7 +13015,9 @@
     "Id": "68357cad6d966c2c14b35cf0",
     "Name": "Marauder Horsemen",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Light Cavalry"
+    },
     "BasicProfileIds": [
       "68357cad6d966c2c14b35cf3",
       "68357cad6d966c2c14b35f3b"
@@ -12870,7 +13096,9 @@
     "Id": "68357cb16d966c2c14b3e64d",
     "Name": "Warpfire Dragons",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357cb16d966c2c14b3e651"
     ],
@@ -13065,7 +13293,7 @@
       "profiles_1791130294444"
     ],
     "Attributes": {
-      "Unit Type": "Regular Infantry"
+      "type": "Regular Infantry"
     }
   },
   {
@@ -13085,7 +13313,9 @@
     "Id": "68357cc36d966c2c14b66920",
     "Name": "Galrauch, the Great Drake",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357cc36d966c2c14b66924"
     ],
@@ -13350,7 +13580,9 @@
     "Id": "68357cd56d966c2c14b8d031_forest_dragon",
     "Name": "Glade Lord on Forest Dragon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "855bf2df-f417-406d-be69-bb31b9d2e491"
     ],
@@ -13657,7 +13889,9 @@
     "Id": "68357cd96d966c2c14b97a6c",
     "Name": "Treemen Ancients",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357cd96d966c2c14b97a74"
     ],
@@ -13849,7 +14083,9 @@
     "Id": "68357ce06d966c2c14bb075a",
     "Name": "Treemen",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357ce06d966c2c14bb075d"
     ],
@@ -14044,7 +14280,9 @@
     "Id": "68357ce66d966c2c14bb8d0f_forest_dragon",
     "Name": "Glade Lord on Forest Dragon",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "d2fa06d3-45d5-4245-a693-85421a721098"
     ],
@@ -14351,7 +14589,9 @@
     "Id": "68357ce96d966c2c14bc34a4",
     "Name": "Treemen Ancients",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357ce96d966c2c14bc34ac"
     ],
@@ -14500,7 +14740,9 @@
     "Id": "68357cef6d966c2c14bd504d",
     "Name": "Treemen",
     "Type": "Unit",
-    "Attributes": {},
+    "Attributes": {
+      "type": "Behemoth"
+    },
     "BasicProfileIds": [
       "68357cef6d966c2c14bd5050"
     ],
@@ -14573,7 +14815,10 @@
     "Formation": 0,
     "BasicProfileIds": [
       "68357cf36d966c2c14bdb434"
-    ]
+    ],
+    "Attributes": {
+      "type": "War Beast"
+    }
   },
   {
     "Id": "units_1796375409006",

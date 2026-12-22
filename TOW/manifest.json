@@ -1,5 +1,5 @@
 {
-  "version": 142,
+  "version": 143,
   "files": [
     "deployments.json",
     "options.json",
@@ -20,7 +20,6 @@
     "statlines.json",
     "modifiedprofile.json",
     "dummylist.json",
-    "profiles.json",
-    "Kingdom of Bretonnia - Questing Host/rules.json"
+    "profiles.json"
   ]
 }

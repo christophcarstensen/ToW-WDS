@@ -40,19 +40,6 @@
     "NewUnitId": "68357b006d966c2c145cae10_razorgor_chariot"
   },
   {
-    "OptionId": "champion_gougehorn",
-    "UnitId": "68357b016d966c2c145cceeb",
-    "NewProfileId": "68357b016d966c2c145cd967"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b016d966c2c145cceeb"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b016d966c2c145cceeb"
-  },
-  {
     "OptionId": "champion_truehorn",
     "UnitId": "68357b016d966c2c145cfb0c",
     "NewProfileId": "68357b026d966c2c145d03da"
@@ -66,7 +53,7 @@
     "UnitId": "68357b016d966c2c145cfb0c"
   },
   {
-    "OptionId": "champion_champion",
+    "OptionId": "4126da1c-ab6d-4098-bb01-785a753380af",
     "UnitId": "68357b026d966c2c145d1e1c",
     "NewProfileId": "68357b026d966c2c145d30c8"
   },
@@ -118,7 +105,7 @@
     "UnitId": "68357b046d966c2c145d893d"
   },
   {
-    "OptionId": "champion_champion",
+    "OptionId": "4126da1c-ab6d-4098-bb01-785a753380af",
     "UnitId": "68357b046d966c2c145dac75",
     "NewProfileId": "68357b056d966c2c145daf04"
   },
@@ -136,9 +123,9 @@
     "NewProfileId": "68357b056d966c2c145dc435"
   },
   {
-    "OptionId": "champion_champion",
+    "OptionId": "4126da1c-ab6d-4098-bb01-785a753380af",
     "UnitId": "68357b066d966c2c145dd423",
-    "NewProfileId": "68357b066d966c2c145de6c9"
+    "NewProfileId": "68357b026d966c2c145d30c8"
   },
   {
     "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
@@ -147,19 +134,6 @@
   {
     "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
     "UnitId": "68357b066d966c2c145dd423"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357b086d966c2c145e22d1",
-    "NewProfileId": "68357b086d966c2c145e28e5"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b086d966c2c145e22d1"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b086d966c2c145e22d1"
   },
   {
     "OptionId": "d21c1fc9-976b-410f-b2d6-634c0beab7b1",
@@ -176,10 +150,6 @@
   {
     "OptionId": "95f3ea05-ee26-4fb3-8b1f-8bf9f1782a83",
     "UnitId": "68357afd6d966c2c145c384b"
-  },
-  {
-    "OptionId": "13a0b9de-9000-47c5-9859-2b2bedecb40c",
-    "UnitId": "68357b016d966c2c145cceeb"
   },
   {
     "OptionId": "4778d3c0-c9b5-4b8d-b03b-79289451ed62",
@@ -378,26 +348,6 @@
     "UnitId": "68357b006d966c2c145cae10_razorgor_chariot"
   },
   {
-    "OptionId": "b051c0d2-0380-4eaf-a51e-a4a428162f37",
-    "UnitId": "6847dd3c7e64980f675f1b87",
-    "NewUnitId": "6847dd3c7e64980f675f1b87_tuskgor_chariot"
-  },
-  {
-    "OptionId": "c8164f8e-53f5-4778-875e-b8b542e1bf04",
-    "UnitId": "6847dd3c7e64980f675f1b87",
-    "NewUnitId": "6847dd3c7e64980f675f1b87_razorgor_chariot"
-  },
-  {
-    "OptionId": "b051c0d2-0380-4eaf-a51e-a4a428162f37",
-    "UnitId": "6847dd407e64980f675f5631",
-    "NewUnitId": "6847dd407e64980f675f5631_tuskgor_chariot"
-  },
-  {
-    "OptionId": "c8164f8e-53f5-4778-875e-b8b542e1bf04",
-    "UnitId": "6847dd407e64980f675f5631",
-    "NewUnitId": "6847dd407e64980f675f5631_razorgor_chariot"
-  },
-  {
     "OptionId": "champion_truehorn",
     "UnitId": "6847dd427e64980f675f7845",
     "NewProfileId": "6847dd427e64980f675f80c0"
@@ -411,97 +361,17 @@
     "UnitId": "6847dd427e64980f675f7845"
   },
   {
-    "OptionId": "champion_champion",
-    "UnitId": "6847dd437e64980f675f9be2",
+    "OptionId": "4126da1c-ab6d-4098-bb01-785a753380af",
+    "UnitId": "6847dd487e64980f67600bc6",
     "NewProfileId": "6847dd447e64980f675fae9f"
   },
   {
     "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "6847dd437e64980f675f9be2"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "6847dd437e64980f675f9be2"
-  },
-  {
-    "OptionId": "champion_halfhorn",
-    "UnitId": "6847dd457e64980f675fcd98",
-    "NewProfileId": "6847dd457e64980f675fcf94"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "6847dd457e64980f675fcd98"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "6847dd457e64980f675fcd98"
-  },
-  {
-    "OptionId": "champion_gorehoof",
-    "UnitId": "6847dd467e64980f675fd560",
-    "NewProfileId": "6847dd467e64980f675fdde3"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "6847dd467e64980f675fd560"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "6847dd467e64980f675fd560"
-  },
-  {
-    "OptionId": "champion_shartak",
-    "UnitId": "6847dd477e64980f675ff73c",
-    "NewProfileId": "6847dd477e64980f675fffc5"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "6847dd487e64980f67600bc6",
-    "NewProfileId": "6847dd497e64980f67601e6f"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
     "UnitId": "6847dd487e64980f67600bc6"
   },
   {
     "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
     "UnitId": "6847dd487e64980f67600bc6"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "6847dd4a7e64980f676040f5",
-    "NewProfileId": "6847dd4b7e64980f676042f0"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "6847dd4a7e64980f676040f5"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "6847dd4a7e64980f676040f5"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "6847dd4c7e64980f6760530d",
-    "NewProfileId": "6847dd4c7e64980f676058b3"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "6847dd4c7e64980f6760530d"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "6847dd4c7e64980f6760530d"
-  },
-  {
-    "OptionId": "b051c0d2-0380-4eaf-a51e-a4a428162f37",
-    "UnitId": "6847dd527e64980f67608219",
-    "NewUnitId": "6847dd527e64980f67608219_tuskgor_chariot"
-  },
-  {
-    "OptionId": "c8164f8e-53f5-4778-875e-b8b542e1bf04",
-    "UnitId": "6847dd527e64980f67608219",
-    "NewUnitId": "6847dd527e64980f67608219_razorgor_chariot"
   },
   {
     "OptionId": "b051c0d2-0380-4eaf-a51e-a4a428162f37",
@@ -522,29 +392,6 @@
     "OptionId": "c8164f8e-53f5-4778-875e-b8b542e1bf04",
     "UnitId": "6847dd557e64980f6760c99a",
     "NewUnitId": "6847dd557e64980f6760c99a_razorgor_chariot"
-  },
-  {
-    "OptionId": "b051c0d2-0380-4eaf-a51e-a4a428162f37",
-    "UnitId": "6847dd577e64980f6760eaa2",
-    "NewUnitId": "6847dd577e64980f6760eaa2_tuskgor_chariot"
-  },
-  {
-    "OptionId": "c8164f8e-53f5-4778-875e-b8b542e1bf04",
-    "UnitId": "6847dd577e64980f6760eaa2",
-    "NewUnitId": "6847dd577e64980f6760eaa2_razorgor_chariot"
-  },
-  {
-    "OptionId": "champion_gorehoof",
-    "UnitId": "6847dd597e64980f67610ceb",
-    "NewProfileId": "6847dd597e64980f67611622"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "6847dd597e64980f67610ceb"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "6847dd597e64980f67610ceb"
   },
   {
     "OptionId": "champion_truehorn",
@@ -573,50 +420,6 @@
     "UnitId": "6847dd5c7e64980f6761588a"
   },
   {
-    "OptionId": "champion_halfhorn",
-    "UnitId": "6847dd5f7e64980f67618b3e",
-    "NewProfileId": "6847dd5f7e64980f67618de8"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "6847dd5f7e64980f67618b3e"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "6847dd5f7e64980f67618b3e"
-  },
-  {
-    "OptionId": "champion_gougehorn",
-    "UnitId": "6847dd5f7e64980f676195be",
-    "NewProfileId": "6847dd607e64980f6761a099"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "6847dd5f7e64980f676195be"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "6847dd5f7e64980f676195be"
-  },
-  {
-    "OptionId": "champion_gorehoof",
-    "UnitId": "6847dd617e64980f6761c0fe",
-    "NewProfileId": "6847dd617e64980f6761ca2f"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "6847dd617e64980f6761c0fe"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "6847dd617e64980f6761c0fe"
-  },
-  {
-    "OptionId": "champion_shartak",
-    "UnitId": "6847dd627e64980f6761e81e",
-    "NewProfileId": "6847dd637e64980f6761f14d"
-  },
-  {
     "OptionId": "champion_splicehorn",
     "UnitId": "6847dd657e64980f67620744",
     "NewProfileId": "6847dd657e64980f676209dd"
@@ -630,24 +433,7 @@
     "UnitId": "6847dd657e64980f67620744"
   },
   {
-    "OptionId": "champion_champion",
-    "UnitId": "6847dd687e64980f676224a4",
-    "NewProfileId": "6847dd687e64980f67622af8"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "6847dd687e64980f676224a4"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "6847dd687e64980f676224a4"
-  },
-  {
     "OptionId": "d21c1fc9-976b-410f-b2d6-634c0beab7b1",
-    "UnitId": "6847dd657e64980f67620744"
-  },
-  {
-    "OptionId": "32fdc071-654e-48ee-b641-af618f3d632c",
     "UnitId": "6847dd657e64980f67620744"
   },
   {
@@ -721,7 +507,7 @@
     "NewUnitId": "68357b0f6d966c2c145f83fc_giant_wolf"
   },
   {
-    "OptionId": "champion_champion",
+    "OptionId": "4126da1c-ab6d-4098-bb01-785a753380af",
     "UnitId": "68357b106d966c2c145fb96b",
     "NewProfileId": "68357b116d966c2c145fcc4d"
   },
@@ -813,33 +599,12 @@
     "UnitId": "68357b156d966c2c1460a910"
   },
   {
-    "OptionId": "champion_champion",
-    "UnitId": "68357b156d966c2c1460b530",
-    "NewProfileId": "68357b156d966c2c1460bbb8"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b156d966c2c1460b530"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b156d966c2c1460b530"
-  },
-  {
     "OptionId": "afefa7ed-4149-4da8-b130-d7f65df6e8bc",
     "UnitId": "68357b126d966c2c14602403"
   },
   {
-    "OptionId": "f86f1520-43b5-404d-a751-6cd1942150f7",
-    "UnitId": "68357b116d966c2c145fed07"
-  },
-  {
     "OptionId": "94723b06-b32e-489b-9117-ec222f52d4a6",
     "UnitId": "68357b0c6d966c2c145ebb27"
-  },
-  {
-    "OptionId": "f86f1520-43b5-404d-a751-6cd1942150f7",
-    "UnitId": "68357b156d966c2c1460a910"
   },
   {
     "OptionId": "94723b06-b32e-489b-9117-ec222f52d4a6",
@@ -860,14 +625,6 @@
   {
     "OptionId": "95f3ea05-ee26-4fb3-8b1f-8bf9f1782a83",
     "UnitId": "68357b0e6d966c2c145f1fc5"
-  },
-  {
-    "OptionId": "95a50159-a85b-4c29-9e4a-8e4a5bea3273",
-    "UnitId": "68357b116d966c2c145ff8a7"
-  },
-  {
-    "OptionId": "33e6024c-c8ad-481b-ad0d-b69031ed0131",
-    "UnitId": "68357b136d966c2c146054bb"
   },
   {
     "OptionId": "ae8bbb00-1fb2-42d1-aab3-421220accc55",
@@ -903,14 +660,6 @@
     "OptionId": "95f3ea05-ee26-4fb3-8b1f-8bf9f1782a83",
     "UnitId": "68357b0e6d966c2c145f4ddd",
     "NewUnitId": ""
-  },
-  {
-    "OptionId": "4af40f4d-164b-4428-8916-79d7b5227781",
-    "UnitId": "68357b136d966c2c146082ac"
-  },
-  {
-    "OptionId": "9dba1e89-8935-4bb3-83d2-5a34b0bb3798",
-    "UnitId": "68357b146d966c2c146097ab"
   },
   {
     "OptionId": "702ce6c7-810d-48f2-b766-1053dac682e2",
@@ -959,91 +708,8 @@
   },
   {
     "OptionId": "champion_bloodreaper",
-    "UnitId": "68357b1a6d966c2c14613399",
-    "NewProfileId": "68357b1a6d966c2c146136ff"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b1a6d966c2c14613399"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b1a6d966c2c14613399"
-  },
-  {
-    "OptionId": "champion_ectoplasmic_horror",
-    "UnitId": "68357b1a6d966c2c14614101",
-    "NewProfileId": "68357b1a6d966c2c14614431"
-  },
-  {
-    "OptionId": "champion_alluress",
-    "UnitId": "68357b1a6d966c2c14614d91",
-    "NewProfileId": "68357b1b6d966c2c146150f1"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b1a6d966c2c14614d91"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b1a6d966c2c14614d91"
-  },
-  {
-    "OptionId": "champion_iridescent_horror",
-    "UnitId": "68357b1b6d966c2c14616128",
-    "NewProfileId": "68357b1b6d966c2c1461648e"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b1b6d966c2c14616128"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b1b6d966c2c14616128"
-  },
-  {
-    "OptionId": "champion_plagueridden",
-    "UnitId": "68357b1b6d966c2c14616e90",
-    "NewProfileId": "68357b1b6d966c2c146171f0"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b1b6d966c2c14616e90"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b1b6d966c2c14616e90"
-  },
-  {
-    "OptionId": "champion_heartseeker",
-    "UnitId": "68357b1c6d966c2c14617be4",
-    "NewProfileId": "68357b1c6d966c2c14617f4d"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b1c6d966c2c14617be4"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b1c6d966c2c14617be4"
-  },
-  {
-    "OptionId": "champion_bloodreaper",
-    "UnitId": "68357b1c6d966c2c14618c7d",
-    "NewProfileId": "68357b1c6d966c2c14618ff4"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b1c6d966c2c14618c7d"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b1c6d966c2c14618c7d"
-  },
-  {
-    "OptionId": "champion_bloodreaper",
     "UnitId": "68357b1c6d966c2c14619a25",
-    "NewProfileId": "68357b1d6d966c2c14619d89"
+    "NewProfileId": "68357b1a6d966c2c146136ff"
   },
   {
     "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
@@ -1056,12 +722,12 @@
   {
     "OptionId": "champion_ectoplasmic_horror",
     "UnitId": "68357b1d6d966c2c1461a789",
-    "NewProfileId": "68357b1d6d966c2c1461aab7"
+    "NewProfileId": "68357b1a6d966c2c14614431"
   },
   {
     "OptionId": "champion_alluress",
     "UnitId": "68357b1d6d966c2c1461b0ea",
-    "NewProfileId": "68357b1d6d966c2c1461b448"
+    "NewProfileId": "68357b1b6d966c2c146150f1"
   },
   {
     "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
@@ -1070,21 +736,11 @@
   {
     "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
     "UnitId": "68357b1d6d966c2c1461b0ea"
-  },
-  {
-    "OptionId": "c323a527-a286-4c14-acdf-e32275d70f65",
-    "UnitId": "68357b1e6d966c2c1461c15a",
-    "NewProfileId": "68357b1e6d966c2c1461c4e2"
-  },
-  {
-    "OptionId": "c323a527-a286-4c14-acdf-e32275d70f65e",
-    "UnitId": "68357b1e6d966c2c1461c15a",
-    "NewProfileId": "68357b1e6d966c2c1461c4e2e"
   },
   {
     "OptionId": "champion_iridescent_horror",
     "UnitId": "68357b1e6d966c2c1461d1c1",
-    "NewProfileId": "68357b1f6d966c2c1461d525"
+    "NewProfileId": "68357b1b6d966c2c1461648e"
   },
   {
     "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
@@ -1093,24 +749,11 @@
   {
     "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
     "UnitId": "68357b1e6d966c2c1461d1c1"
-  },
-  {
-    "OptionId": "champion_plagueridden",
-    "UnitId": "68357b1f6d966c2c1461df25",
-    "NewProfileId": "68357b1f6d966c2c1461e29d"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b1f6d966c2c1461df25"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b1f6d966c2c1461df25"
   },
   {
     "OptionId": "champion_plagueridden",
     "UnitId": "68357b1f6d966c2c1461ecd1",
-    "NewProfileId": "68357b1f6d966c2c1461f02f"
+    "NewProfileId": "68357b1b6d966c2c146171f0"
   },
   {
     "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
@@ -1123,7 +766,7 @@
   {
     "OptionId": "champion_heartseeker",
     "UnitId": "68357b206d966c2c1462006a",
-    "NewProfileId": "68357b206d966c2c146203d1"
+    "NewProfileId": "68357b1c6d966c2c14617f4d"
   },
   {
     "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
@@ -1136,7 +779,7 @@
   {
     "OptionId": "champion_bloodreaper",
     "UnitId": "68357b206d966c2c146210fe",
-    "NewProfileId": "68357b206d966c2c14621473"
+    "NewProfileId": "68357b1c6d966c2c14618ff4"
   },
   {
     "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
@@ -1154,7 +797,7 @@
   {
     "OptionId": "champion_plagueridden",
     "UnitId": "68357b216d966c2c14622f7f",
-    "NewProfileId": "68357b216d966c2c146232f3"
+    "NewProfileId": "68357b1f6d966c2c1461e29d"
   },
   {
     "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
@@ -1163,35 +806,6 @@
   {
     "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
     "UnitId": "68357b216d966c2c14622f7f"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357b226d966c2c146249e2",
-    "NewProfileId": "68357b236d966c2c146250b2"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b226d966c2c146249e2"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b226d966c2c146249e2"
-  },
-  {
-    "OptionId": "05f8efc0-9bf3-4b50-8fee-562922f01314",
-    "UnitId": "68357b1a6d966c2c14613399"
-  },
-  {
-    "OptionId": "999b1734-d847-4362-b34a-e068d64e9a9a",
-    "UnitId": "68357b1a6d966c2c14614101"
-  },
-  {
-    "OptionId": "098eed89-f3ed-403c-a2e1-a5661761ed1d",
-    "UnitId": "68357b1a6d966c2c14614d91"
-  },
-  {
-    "OptionId": "7508eb7c-088f-486a-b1b4-60d0fc41efa6",
-    "UnitId": "68357b1e6d966c2c1461c15a"
   },
   {
     "OptionId": "9192ca6c-20cb-4203-b49c-1bfca43fe817",
@@ -1220,14 +834,6 @@
   {
     "OptionId": "d4c15bc1-a5bc-447a-a4ac-b9b6492197d4",
     "UnitId": "68357b196d966c2c14611bc5"
-  },
-  {
-    "OptionId": "5364a70d-5ba5-4622-b9bf-9299286177a2",
-    "UnitId": "68357b1b6d966c2c14616128"
-  },
-  {
-    "OptionId": "cd2005ba-4a3a-40a6-9bc5-38059506eed8",
-    "UnitId": "68357b1c6d966c2c14617be4"
   },
   {
     "OptionId": "9192ca6c-20cb-4203-b49c-1bfca43fe817",
@@ -1450,19 +1056,6 @@
     "UnitId": "68357b306d966c2c1464c994"
   },
   {
-    "OptionId": "champion_hag",
-    "UnitId": "68357b306d966c2c1464d2ec",
-    "NewProfileId": "68357b306d966c2c1464d6c0"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b306d966c2c1464d2ec"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b306d966c2c1464d2ec"
-  },
-  {
     "OptionId": "champion_tower_master",
     "UnitId": "68357b306d966c2c1464e20c",
     "NewProfileId": "68357b316d966c2c1464ec18"
@@ -1536,19 +1129,6 @@
   {
     "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
     "UnitId": "68357b356d966c2c14659efe"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357b356d966c2c1465b042",
-    "NewProfileId": "68357b356d966c2c1465b610"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b356d966c2c1465b042"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b356d966c2c1465b042"
   },
   {
     "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
@@ -1862,19 +1442,6 @@
     "UnitId": "68357b396d966c2c14660bfb"
   },
   {
-    "OptionId": "champion_elder",
-    "UnitId": "68357b3a6d966c2c14661967",
-    "NewProfileId": "68357b3a6d966c2c14661d16"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b3a6d966c2c14661967"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b3a6d966c2c14661967"
-  },
-  {
     "OptionId": "champion_veteran",
     "UnitId": "68357b3a6d966c2c146627cf",
     "NewProfileId": "68357b3a6d966c2c14662b03"
@@ -1886,19 +1453,6 @@
   {
     "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
     "UnitId": "68357b3a6d966c2c146627cf"
-  },
-  {
-    "OptionId": "champion_ol_deadeye",
-    "UnitId": "68357b3a6d966c2c1466345b",
-    "NewProfileId": "68357b3a6d966c2c146637ba"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b3a6d966c2c1466345b"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b3a6d966c2c1466345b"
   },
   {
     "OptionId": "champion_veteran",
@@ -1942,7 +1496,7 @@
   {
     "OptionId": "champion_elder",
     "UnitId": "68357b3c6d966c2c146676d5",
-    "NewProfileId": "68357b3c6d966c2c14667a7e"
+    "NewProfileId": "68357b3a6d966c2c14661d16"
   },
   {
     "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
@@ -1989,7 +1543,7 @@
   {
     "OptionId": "champion_ol_deadeye",
     "UnitId": "68357b3e6d966c2c1466b184",
-    "NewProfileId": "68357b3e6d966c2c1466b4e1"
+    "NewProfileId": "68357b3a6d966c2c146637ba"
   },
   {
     "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
@@ -2000,28 +1554,7 @@
     "UnitId": "68357b3e6d966c2c1466b184"
   },
   {
-    "OptionId": "champion_champion",
-    "UnitId": "68357b3f6d966c2c1466beb8",
-    "NewProfileId": "68357b3f6d966c2c1466c568"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b3f6d966c2c1466beb8"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b3f6d966c2c1466beb8"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b3f6d966c2c1466da68"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b3f6d966c2c1466da68"
-  },
-  {
-    "OptionId": "champion_champion",
+    "OptionId": "4126da1c-ab6d-4098-bb01-785a753380af",
     "UnitId": "68357b406d966c2c1466e84c",
     "NewProfileId": "68357b406d966c2c1466eba1"
   },
@@ -2042,22 +1575,6 @@
     "OptionId": "48951f3b-44a6-466c-ad94-borri",
     "UnitId": "68357b406d966c2c1466eeb6",
     "NewProfileId": "68357b406d966c2c1466eec7"
-  },
-  {
-    "OptionId": "d21c1fc9-976b-410f-b2d6-634c0beab7b1",
-    "UnitId": "68357b386d966c2c1465eb5c"
-  },
-  {
-    "OptionId": "13a0b9de-9000-47c5-9859-2b2bedecb40c",
-    "UnitId": "68357b386d966c2c1465eb5c"
-  },
-  {
-    "OptionId": "d21c1fc9-976b-410f-b2d6-634c0beab7b1",
-    "UnitId": "68357b386d966c2c1465eee0"
-  },
-  {
-    "OptionId": "13a0b9de-9000-47c5-9859-2b2bedecb40c",
-    "UnitId": "68357b386d966c2c1465eee0"
   },
   {
     "OptionId": "13a0b9de-9000-47c5-9859-2b2bedecb40c",
@@ -2109,35 +1626,11 @@
   },
   {
     "OptionId": "13a0b9de-9000-47c5-9859-2b2bedecb40c",
-    "UnitId": "68357b3a6d966c2c14661967"
-  },
-  {
-    "OptionId": "95f3ea05-ee26-4fb3-8b1f-8bf9f1782a83",
-    "UnitId": "68357b3a6d966c2c14661967"
-  },
-  {
-    "OptionId": "13a0b9de-9000-47c5-9859-2b2bedecb40c",
     "UnitId": "68357b3a6d966c2c146627cf"
   },
   {
     "OptionId": "95f3ea05-ee26-4fb3-8b1f-8bf9f1782a83",
     "UnitId": "68357b3a6d966c2c146627cf"
-  },
-  {
-    "OptionId": "7c4c58bc-4917-4d9a-82e4-f459c265cf8a",
-    "UnitId": "68357b3a6d966c2c1466345b"
-  },
-  {
-    "OptionId": "13a0b9de-9000-47c5-9859-2b2bedecb40c",
-    "UnitId": "68357b3a6d966c2c1466345b"
-  },
-  {
-    "OptionId": "95f3ea05-ee26-4fb3-8b1f-8bf9f1782a83",
-    "UnitId": "68357b3a6d966c2c1466345b"
-  },
-  {
-    "OptionId": "40fe9873-115b-40f8-a7cd-c1ea0862f30a",
-    "UnitId": "68357b3a6d966c2c1466345b"
   },
   {
     "OptionId": "13a0b9de-9000-47c5-9859-2b2bedecb40c",
@@ -2236,50 +1729,6 @@
     "UnitId": "68357b396d966c2c14660473_shieldbearers"
   },
   {
-    "OptionId": "dcf32d8f-5a9f-46a7-86bb-00bf446f7260",
-    "UnitId": "68357b426d966c2c146723ef",
-    "NewUnitId": "68357b426d966c2c146723ef_shieldbearers"
-  },
-  {
-    "OptionId": "champion_veteran",
-    "UnitId": "68357b426d966c2c14673582",
-    "NewProfileId": "68357b436d966c2c14673b41"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b426d966c2c14673582"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b426d966c2c14673582"
-  },
-  {
-    "OptionId": "champion_ol_deadeye",
-    "UnitId": "68357b436d966c2c14674c36",
-    "NewProfileId": "68357b436d966c2c146751ef"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b436d966c2c14674c36"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b436d966c2c14674c36"
-  },
-  {
-    "OptionId": "champion_veteran",
-    "UnitId": "68357b436d966c2c14676826",
-    "NewProfileId": "68357b446d966c2c14676db6"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b436d966c2c14676826"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b436d966c2c14676826"
-  },
-  {
     "OptionId": "champion_prospector",
     "UnitId": "68357b456d966c2c1467940e",
     "NewProfileId": "68357b456d966c2c146799aa"
@@ -2294,49 +1743,11 @@
   },
   {
     "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b466d966c2c1467bfa8"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b466d966c2c1467bfa8"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357b466d966c2c1467c530",
-    "NewProfileId": "68357b466d966c2c1467ce32"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b466d966c2c1467c530"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b466d966c2c1467c530"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
     "UnitId": "68357b486d966c2c1467f9eb"
   },
   {
     "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
     "UnitId": "68357b486d966c2c1467f9eb"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b486d966c2c14681117"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b486d966c2c14681117"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357b486d966c2c14682843",
-    "NewProfileId": "68357b496d966c2c14682dea"
-  },
-  {
-    "OptionId": "95f3ea05-ee26-4fb3-8b1f-8bf9f1782a83",
-    "UnitId": "68357b416d966c2c14670115"
   },
   {
     "OptionId": "dcf32d8f-5a9f-46a7-86bb-00bf446f7260",
@@ -2440,40 +1851,6 @@
     "UnitId": "68357b4f6d966c2c1468e8f4"
   },
   {
-    "OptionId": "champion_champion",
-    "UnitId": "68357b4f6d966c2c1468f908",
-    "NewProfileId": "68357b4f6d966c2c14690070"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b4f6d966c2c1468f908"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b4f6d966c2c1468f908"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b506d966c2c146920f3"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b506d966c2c146920f3"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b516d966c2c146931b7"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b516d966c2c146931b7"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357b516d966c2c1469427b",
-    "NewProfileId": "68357b516d966c2c14694688"
-  },
-  {
     "OptionId": "champion_shrine_keeper",
     "UnitId": "unit_1764969775401",
     "NewProfileId": "profile_1764962888457"
@@ -2570,19 +1947,6 @@
     "NewProfileId": "6866ef0cf0f4ee4feb03a889"
   },
   {
-    "OptionId": "champion_champion",
-    "UnitId": "6866ef11f0f4ee4feb04616a",
-    "NewProfileId": "6866ef11f0f4ee4feb046734"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "6866ef11f0f4ee4feb04616a"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "6866ef11f0f4ee4feb04616a"
-  },
-  {
     "OptionId": "ae8bbb00-1fb2-42d1-aab3-421220accc55",
     "UnitId": "6866ef0bf0f4ee4feb035736"
   },
@@ -2621,7 +1985,7 @@
   },
   {
     "UnitId": "units_1779471148992",
-    "OptionId": "options_1779471192897",
+    "OptionId": "champion_marksman",
     "NewProfileId": "profiles_1780076005870"
   },
   {
@@ -2640,19 +2004,6 @@
     "UnitId": "units_1779483303323",
     "OptionId": "a1e61223-e7ca-480c-9715-c5bd1b334c89",
     "NewUnitId": "units_1779484202273"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "6866ef12f0f4ee4feb0476be"
-  },
-  {
-    "OptionId": "f513e352-e949-4c79-9452-55345fb38785",
-    "UnitId": "6866ef12f0f4ee4feb0476be"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "6866ef12f0f4ee4feb047ff2",
-    "NewProfileId": "6866ef12f0f4ee4feb04821b"
   },
   {
     "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
@@ -2943,11 +2294,6 @@
     "UnitId": "68357b5f6d966c2c146bc759"
   },
   {
-    "OptionId": "champion_high_sister",
-    "UnitId": "68357b606d966c2c146bf0dd",
-    "NewProfileId": "68357b606d966c2c146bf98f"
-  },
-  {
     "OptionId": "champion_drakemaster",
     "UnitId": "68357b606d966c2c146c0227",
     "NewProfileId": "68357b606d966c2c146c0cad"
@@ -3007,41 +2353,7 @@
   {
     "OptionId": "champion_high_sister",
     "UnitId": "68357b656d966c2c146cd0f4",
-    "NewProfileId": "68357b656d966c2c146cd9a2"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357b666d966c2c146ce499",
-    "NewProfileId": "68357b666d966c2c146ceaab"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b666d966c2c146ce499"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b666d966c2c146ce499"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b676d966c2c146cfc95"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b676d966c2c146cfc95"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357b676d966c2c146d0801",
-    "NewProfileId": "68357b676d966c2c146d0ab8"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b676d966c2c146d0d2f"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b676d966c2c146d0d2f"
+    "NewProfileId": "68357b606d966c2c146bf98f"
   },
   {
     "OptionId": "475e8272-19cb-4e0b-8548-db4b97201bf4",
@@ -3066,10 +2378,6 @@
   {
     "OptionId": "95f3ea05-ee26-4fb3-8b1f-8bf9f1782a83",
     "UnitId": "68357b5f6d966c2c146ba419"
-  },
-  {
-    "OptionId": "a1725a5c-3a5b-4616-9593-44c1a64f8821",
-    "UnitId": "68357b616d966c2c146c2e48"
   },
   {
     "OptionId": "475e8272-19cb-4e0b-8548-db4b97201bf4",
@@ -4065,178 +3373,8 @@
   },
   {
     "OptionId": "a64c0b10-30d5-4b2d-8189-4024dd488e32",
-    "UnitId": "68357b686d966c2c146d1569",
-    "NewUnitId": "68357b686d966c2c146d1569_chieftains_chariot"
-  },
-  {
-    "OptionId": "cd058bd7-5f27-462e-b673-6a05530d3929",
-    "UnitId": "68357b686d966c2c146d1952",
-    "NewUnitId": "68357b686d966c2c146d1952_great_eagle"
-  },
-  {
-    "OptionId": "45db52a7-e15c-4976-9674-858207010f7d",
-    "UnitId": "68357b686d966c2c146d1952",
-    "NewUnitId": "68357b686d966c2c146d1952_lothern_skycutter"
-  },
-  {
-    "OptionId": "d7a49b6e-fcea-45d4-a4fb-a3587f46c98a",
-    "UnitId": "68357b686d966c2c146d1952",
-    "NewUnitId": "68357b686d966c2c146d1952_lion_chariot"
-  },
-  {
-    "OptionId": "5e09fcbc-0e3e-4544-8201-e7a5dd7803d7",
-    "UnitId": "68357b686d966c2c146d1952",
-    "NewUnitId": "68357b686d966c2c146d1952_flamespyre_phoenix"
-  },
-  {
-    "OptionId": "cfec9d36-99c7-48fd-bad9-5da94698d307",
-    "UnitId": "68357b686d966c2c146d1952",
-    "NewUnitId": "68357b686d966c2c146d1952_frostheart_phoenix"
-  },
-  {
-    "OptionId": "93e278ba-44ed-4a71-8d8b-1c2373d65fd6",
-    "UnitId": "68357b686d966c2c146d1952",
-    "NewUnitId": "68357b686d966c2c146d1952_elven_steed"
-  },
-  {
-    "OptionId": "829c1e13-bb3d-46a1-89a0-f7c1cf7618f0",
-    "UnitId": "68357b686d966c2c146d1952",
-    "NewUnitId": "68357b686d966c2c146d1952_barded_elven_steed"
-  },
-  {
-    "OptionId": "04ba7bfb-2142-4c79-85b9-852ae3b8131b",
-    "UnitId": "68357b686d966c2c146d1952",
-    "NewUnitId": "68357b686d966c2c146d1952_sun_dragon"
-  },
-  {
-    "OptionId": "05ff90e7-a713-4e1c-b28e-a4afb9e2c0f9",
-    "UnitId": "68357b686d966c2c146d1952",
-    "NewUnitId": "68357b686d966c2c146d1952_moon_dragon"
-  },
-  {
-    "OptionId": "2b70285c-af0b-41b7-b8d7-119945d40dce",
-    "UnitId": "68357b686d966c2c146d1952",
-    "NewUnitId": "68357b686d966c2c146d1952_star_dragon"
-  },
-  {
-    "OptionId": "a64c0b10-30d5-4b2d-8189-4024dd488e32",
     "UnitId": "68357b6a6d966c2c146d8d16",
     "NewUnitId": "68357b6a6d966c2c146d8d16_chieftains_chariot"
-  },
-  {
-    "OptionId": "cd058bd7-5f27-462e-b673-6a05530d3929",
-    "UnitId": "68357b6b6d966c2c146da0ab",
-    "NewUnitId": "68357b6b6d966c2c146da0ab_great_eagle"
-  },
-  {
-    "OptionId": "16db5e05-2525-451d-a88b-ee40b912272e",
-    "UnitId": "68357b6b6d966c2c146da0ab",
-    "NewUnitId": "68357b6b6d966c2c146da0ab_tiranoc_chariot"
-  },
-  {
-    "OptionId": "d7a49b6e-fcea-45d4-a4fb-a3587f46c98a",
-    "UnitId": "68357b6b6d966c2c146da0ab",
-    "NewUnitId": "68357b6b6d966c2c146da0ab_lion_chariot"
-  },
-  {
-    "OptionId": "45db52a7-e15c-4976-9674-858207010f7d",
-    "UnitId": "68357b6b6d966c2c146da0ab",
-    "NewUnitId": "68357b6b6d966c2c146da0ab_lothern_skycutter"
-  },
-  {
-    "OptionId": "5e09fcbc-0e3e-4544-8201-e7a5dd7803d7",
-    "UnitId": "68357b6b6d966c2c146da0ab",
-    "NewUnitId": "68357b6b6d966c2c146da0ab_flamespyre_phoenix"
-  },
-  {
-    "OptionId": "cfec9d36-99c7-48fd-bad9-5da94698d307",
-    "UnitId": "68357b6b6d966c2c146da0ab",
-    "NewUnitId": "68357b6b6d966c2c146da0ab_frostheart_phoenix"
-  },
-  {
-    "OptionId": "93e278ba-44ed-4a71-8d8b-1c2373d65fd6",
-    "UnitId": "68357b6b6d966c2c146da0ab",
-    "NewUnitId": "68357b6b6d966c2c146da0ab_elven_steed"
-  },
-  {
-    "OptionId": "829c1e13-bb3d-46a1-89a0-f7c1cf7618f0",
-    "UnitId": "68357b6b6d966c2c146da0ab",
-    "NewUnitId": "68357b6b6d966c2c146da0ab_barded_elven_steed"
-  },
-  {
-    "OptionId": "ce6d96a2-26e1-4965-8b76-2a9962a15fb9",
-    "UnitId": "68357b6b6d966c2c146da0ab",
-    "NewUnitId": "68357b6b6d966c2c146da0ab_griffon"
-  },
-  {
-    "OptionId": "04ba7bfb-2142-4c79-85b9-852ae3b8131b",
-    "UnitId": "68357b6b6d966c2c146da0ab",
-    "NewUnitId": "68357b6b6d966c2c146da0ab_sun_dragon"
-  },
-  {
-    "OptionId": "ce6d96a2-26e1-4965-8b76-2a9962a15fb9",
-    "UnitId": "68357b6d6d966c2c146e1c92",
-    "NewUnitId": "68357b6d6d966c2c146e1c92_griffon"
-  },
-  {
-    "OptionId": "93e278ba-44ed-4a71-8d8b-1c2373d65fd6",
-    "UnitId": "68357b6d6d966c2c146e1c92",
-    "NewUnitId": "68357b6d6d966c2c146e1c92_elven_steed"
-  },
-  {
-    "OptionId": "05ff90e7-a713-4e1c-b28e-a4afb9e2c0f9",
-    "UnitId": "68357b6d6d966c2c146e1c92",
-    "NewUnitId": "68357b6d6d966c2c146e1c92_moon_dragon"
-  },
-  {
-    "OptionId": "2b70285c-af0b-41b7-b8d7-119945d40dce",
-    "UnitId": "68357b6d6d966c2c146e1c92",
-    "NewUnitId": "68357b6d6d966c2c146e1c92_star_dragon"
-  },
-  {
-    "OptionId": "d7a49b6e-fcea-45d4-a4fb-a3587f46c98a",
-    "UnitId": "68357b6d6d966c2c146e1c92",
-    "NewUnitId": "68357b6d6d966c2c146e1c92_lion_chariot"
-  },
-  {
-    "OptionId": "16db5e05-2525-451d-a88b-ee40b912272e",
-    "UnitId": "68357b6d6d966c2c146e1c92",
-    "NewUnitId": "68357b6d6d966c2c146e1c92_tiranoc_chariot"
-  },
-  {
-    "OptionId": "cd058bd7-5f27-462e-b673-6a05530d3929",
-    "UnitId": "68357b6d6d966c2c146e1c92",
-    "NewUnitId": "68357b6d6d966c2c146e1c92_great_eagle"
-  },
-  {
-    "OptionId": "829c1e13-bb3d-46a1-89a0-f7c1cf7618f0",
-    "UnitId": "68357b6d6d966c2c146e1c92",
-    "NewUnitId": "68357b6d6d966c2c146e1c92_barded_elven_steed"
-  },
-  {
-    "OptionId": "5e09fcbc-0e3e-4544-8201-e7a5dd7803d7",
-    "UnitId": "68357b6d6d966c2c146e1c92",
-    "NewUnitId": "68357b6d6d966c2c146e1c92_flamespyre_phoenix"
-  },
-  {
-    "OptionId": "cfec9d36-99c7-48fd-bad9-5da94698d307",
-    "UnitId": "68357b6d6d966c2c146e1c92",
-    "NewUnitId": "68357b6d6d966c2c146e1c92_frostheart_phoenix"
-  },
-  {
-    "OptionId": "45db52a7-e15c-4976-9674-858207010f7d",
-    "UnitId": "68357b6d6d966c2c146e1c92",
-    "NewUnitId": "68357b6d6d966c2c146e1c92_lothern_skycutter"
-  },
-  {
-    "OptionId": "04ba7bfb-2142-4c79-85b9-852ae3b8131b",
-    "UnitId": "68357b6d6d966c2c146e1c92",
-    "NewUnitId": "68357b6d6d966c2c146e1c92_sun_dragon"
-  },
-  {
-    "OptionId": "d02ce3b2-d6c9-491a-a2fe-fd7dd00d2c62",
-    "UnitId": "68357b706d966c2c146e9c4d",
-    "NewUnitId": "68357b706d966c2c146e9c4d_unicorn"
   },
   {
     "OptionId": "champion_chracian_captain",
@@ -4252,58 +3390,6 @@
     "UnitId": "68357b706d966c2c146eaef7"
   },
   {
-    "OptionId": "champion_sentinel",
-    "UnitId": "68357b706d966c2c146eb69f",
-    "NewProfileId": "68357b706d966c2c146eb8ad"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b706d966c2c146eb69f"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b706d966c2c146eb69f"
-  },
-  {
-    "OptionId": "champion_sentinel",
-    "UnitId": "68357b716d966c2c146ebe9b",
-    "NewProfileId": "68357b716d966c2c146ec0af"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b716d966c2c146ebe9b"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b716d966c2c146ebe9b"
-  },
-  {
-    "OptionId": "champion_guardian",
-    "UnitId": "68357b716d966c2c146ec69f",
-    "NewProfileId": "68357b716d966c2c146ed05e"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b716d966c2c146ec69f"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b716d966c2c146ec69f"
-  },
-  {
-    "OptionId": "champion_guardian",
-    "UnitId": "68357b726d966c2c146ef0f3",
-    "NewProfileId": "68357b726d966c2c146efaa8"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b726d966c2c146ef0f3"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b726d966c2c146ef0f3"
-  },
-  {
     "OptionId": "champion_lion_guard_captain",
     "UnitId": "68357b736d966c2c146f1b33",
     "NewProfileId": "68357b736d966c2c146f24e6"
@@ -4317,190 +3403,52 @@
     "UnitId": "68357b736d966c2c146f1b33"
   },
   {
-    "OptionId": "champion_shadow_walker",
-    "UnitId": "68357b746d966c2c146f41b7",
-    "NewProfileId": "68357b746d966c2c146f49df"
-  },
-  {
-    "OptionId": "champion_high_sister",
-    "UnitId": "68357b746d966c2c146f51e7",
-    "NewProfileId": "68357b746d966c2c146f5a03"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357b746d966c2c146f61ff",
-    "NewProfileId": "68357b746d966c2c146f6775"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b746d966c2c146f61ff"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b746d966c2c146f61ff"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b756d966c2c146f7653"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b756d966c2c146f7653"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357b756d966c2c146f7f4f",
-    "NewProfileId": "68357b766d966c2c146f816a"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b766d966c2c146f8345"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b766d966c2c146f8345"
-  },
-  {
     "OptionId": "ae8bbb00-1fb2-42d1-aab3-421220accc55",
     "UnitId": "68357b6a6d966c2c146d8d16"
-  },
-  {
-    "OptionId": "bed025bf-e9ea-406b-8007-c8321f777943",
-    "UnitId": "68357b6b6d966c2c146da0ab"
   },
   {
     "OptionId": "ae8bbb00-1fb2-42d1-aab3-421220accc55",
     "UnitId": "68357b6a6d966c2c146d8d16_chieftains_chariot"
   },
   {
-    "OptionId": "bed025bf-e9ea-406b-8007-c8321f777943",
+    "OptionId": "a1725a5c-3a5b-4616-9593-44c1a64f8821",
     "UnitId": "68357b6b6d966c2c146da0ab_great_eagle"
   },
   {
-    "OptionId": "bed025bf-e9ea-406b-8007-c8321f777943",
+    "OptionId": "a1725a5c-3a5b-4616-9593-44c1a64f8821",
     "UnitId": "68357b6b6d966c2c146da0ab_tiranoc_chariot"
   },
   {
-    "OptionId": "bed025bf-e9ea-406b-8007-c8321f777943",
+    "OptionId": "a1725a5c-3a5b-4616-9593-44c1a64f8821",
     "UnitId": "68357b6b6d966c2c146da0ab_lion_chariot"
   },
   {
-    "OptionId": "bed025bf-e9ea-406b-8007-c8321f777943",
+    "OptionId": "a1725a5c-3a5b-4616-9593-44c1a64f8821",
     "UnitId": "68357b6b6d966c2c146da0ab_lothern_skycutter"
   },
   {
-    "OptionId": "bed025bf-e9ea-406b-8007-c8321f777943",
+    "OptionId": "a1725a5c-3a5b-4616-9593-44c1a64f8821",
     "UnitId": "68357b6b6d966c2c146da0ab_flamespyre_phoenix"
   },
   {
-    "OptionId": "bed025bf-e9ea-406b-8007-c8321f777943",
+    "OptionId": "a1725a5c-3a5b-4616-9593-44c1a64f8821",
     "UnitId": "68357b6b6d966c2c146da0ab_frostheart_phoenix"
   },
   {
-    "OptionId": "bed025bf-e9ea-406b-8007-c8321f777943",
+    "OptionId": "a1725a5c-3a5b-4616-9593-44c1a64f8821",
     "UnitId": "68357b6b6d966c2c146da0ab_elven_steed"
   },
   {
-    "OptionId": "bed025bf-e9ea-406b-8007-c8321f777943",
+    "OptionId": "a1725a5c-3a5b-4616-9593-44c1a64f8821",
     "UnitId": "68357b6b6d966c2c146da0ab_barded_elven_steed"
   },
   {
-    "OptionId": "bed025bf-e9ea-406b-8007-c8321f777943",
+    "OptionId": "a1725a5c-3a5b-4616-9593-44c1a64f8821",
     "UnitId": "68357b6b6d966c2c146da0ab_griffon"
   },
   {
-    "OptionId": "bed025bf-e9ea-406b-8007-c8321f777943",
+    "OptionId": "a1725a5c-3a5b-4616-9593-44c1a64f8821",
     "UnitId": "68357b6b6d966c2c146da0ab_sun_dragon"
-  },
-  {
-    "OptionId": "cd058bd7-5f27-462e-b673-6a05530d3929",
-    "UnitId": "68357b776d966c2c146f951a",
-    "NewUnitId": "68357b776d966c2c146f951a_great_eagle"
-  },
-  {
-    "OptionId": "45db52a7-e15c-4976-9674-858207010f7d",
-    "UnitId": "68357b776d966c2c146f951a",
-    "NewUnitId": "68357b776d966c2c146f951a_lothern_skycutter"
-  },
-  {
-    "OptionId": "d7a49b6e-fcea-45d4-a4fb-a3587f46c98a",
-    "UnitId": "68357b776d966c2c146f951a",
-    "NewUnitId": "68357b776d966c2c146f951a_lion_chariot"
-  },
-  {
-    "OptionId": "5e09fcbc-0e3e-4544-8201-e7a5dd7803d7",
-    "UnitId": "68357b776d966c2c146f951a",
-    "NewUnitId": "68357b776d966c2c146f951a_flamespyre_phoenix"
-  },
-  {
-    "OptionId": "cfec9d36-99c7-48fd-bad9-5da94698d307",
-    "UnitId": "68357b776d966c2c146f951a",
-    "NewUnitId": "68357b776d966c2c146f951a_frostheart_phoenix"
-  },
-  {
-    "OptionId": "93e278ba-44ed-4a71-8d8b-1c2373d65fd6",
-    "UnitId": "68357b776d966c2c146f951a",
-    "NewUnitId": "68357b776d966c2c146f951a_elven_steed"
-  },
-  {
-    "OptionId": "829c1e13-bb3d-46a1-89a0-f7c1cf7618f0",
-    "UnitId": "68357b776d966c2c146f951a",
-    "NewUnitId": "68357b776d966c2c146f951a_barded_elven_steed"
-  },
-  {
-    "OptionId": "04ba7bfb-2142-4c79-85b9-852ae3b8131b",
-    "UnitId": "68357b776d966c2c146f951a",
-    "NewUnitId": "68357b776d966c2c146f951a_sun_dragon"
-  },
-  {
-    "OptionId": "cd058bd7-5f27-462e-b673-6a05530d3929",
-    "UnitId": "68357b796d966c2c146ff104",
-    "NewUnitId": "68357b796d966c2c146ff104_great_eagle"
-  },
-  {
-    "OptionId": "16db5e05-2525-451d-a88b-ee40b912272e",
-    "UnitId": "68357b796d966c2c146ff104",
-    "NewUnitId": "68357b796d966c2c146ff104_tiranoc_chariot"
-  },
-  {
-    "OptionId": "d7a49b6e-fcea-45d4-a4fb-a3587f46c98a",
-    "UnitId": "68357b796d966c2c146ff104",
-    "NewUnitId": "68357b796d966c2c146ff104_lion_chariot"
-  },
-  {
-    "OptionId": "45db52a7-e15c-4976-9674-858207010f7d",
-    "UnitId": "68357b796d966c2c146ff104",
-    "NewUnitId": "68357b796d966c2c146ff104_lothern_skycutter"
-  },
-  {
-    "OptionId": "5e09fcbc-0e3e-4544-8201-e7a5dd7803d7",
-    "UnitId": "68357b796d966c2c146ff104",
-    "NewUnitId": "68357b796d966c2c146ff104_flamespyre_phoenix"
-  },
-  {
-    "OptionId": "cfec9d36-99c7-48fd-bad9-5da94698d307",
-    "UnitId": "68357b796d966c2c146ff104",
-    "NewUnitId": "68357b796d966c2c146ff104_frostheart_phoenix"
-  },
-  {
-    "OptionId": "93e278ba-44ed-4a71-8d8b-1c2373d65fd6",
-    "UnitId": "68357b796d966c2c146ff104",
-    "NewUnitId": "68357b796d966c2c146ff104_elven_steed"
-  },
-  {
-    "OptionId": "829c1e13-bb3d-46a1-89a0-f7c1cf7618f0",
-    "UnitId": "68357b796d966c2c146ff104",
-    "NewUnitId": "68357b796d966c2c146ff104_barded_elven_steed"
-  },
-  {
-    "OptionId": "ce6d96a2-26e1-4965-8b76-2a9962a15fb9",
-    "UnitId": "68357b796d966c2c146ff104",
-    "NewUnitId": "68357b796d966c2c146ff104_griffon"
-  },
-  {
-    "OptionId": "04ba7bfb-2142-4c79-85b9-852ae3b8131b",
-    "UnitId": "68357b796d966c2c146ff104",
-    "NewUnitId": "68357b796d966c2c146ff104_sun_dragon"
   },
   {
     "OptionId": "ce6d96a2-26e1-4965-8b76-2a9962a15fb9",
@@ -4518,11 +3466,6 @@
     "NewUnitId": "68357b7b6d966c2c14706bac_lothern_skycutter"
   },
   {
-    "OptionId": "d02ce3b2-d6c9-491a-a2fe-fd7dd00d2c62",
-    "UnitId": "68357b7c6d966c2c1470937a",
-    "NewUnitId": "68357b7c6d966c2c1470937a_unicorn"
-  },
-  {
     "OptionId": "champion_sea_master",
     "UnitId": "68357b7c6d966c2c1470a5d6",
     "NewProfileId": "68357b7c6d966c2c1470adec"
@@ -4534,11 +3477,6 @@
   {
     "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
     "UnitId": "68357b7c6d966c2c1470a5d6"
-  },
-  {
-    "OptionId": "champion_shadow_walker",
-    "UnitId": "68357b7d6d966c2c1470c5fe",
-    "NewProfileId": "68357b7d6d966c2c1470ce04"
   },
   {
     "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
@@ -4557,53 +3495,6 @@
     "OptionId": "93ce35b5-1fc8-42e9-8865-031df6798005b",
     "UnitId": "68357b7d6d966c2c1470d5ea",
     "NewProfileId": "68357b7d6d966c2c1470d5eda"
-  },
-  {
-    "OptionId": "champion_harbinger",
-    "UnitId": "68357b7e6d966c2c1470e259",
-    "NewProfileId": "68357b7e6d966c2c1470ea83"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b7e6d966c2c1470e259"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b7e6d966c2c1470e259"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357b7f6d966c2c147107cd",
-    "NewProfileId": "68357b7f6d966c2c14710d21"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b7f6d966c2c147107cd"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b7f6d966c2c147107cd"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b806d966c2c14711b55"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b806d966c2c14711b55"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357b806d966c2c147123c9",
-    "NewProfileId": "68357b806d966c2c147125c2"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b806d966c2c1471277b"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b806d966c2c1471277b"
   },
   {
     "OptionId": "ae8bbb00-1fb2-42d1-aab3-421220accc55",
@@ -4825,8 +3716,7 @@
   {
     "OptionId": "95fb1a63-83a1-455b-9866-grail-reliquae",
     "UnitId": "68357b896d966c2c1472b90d",
-    "NewProfileId": "68357b886d966c2c147278a2ygrail",
-    "NewUnitId": "christophcarstensen/ToW-WDS"
+    "NewProfileId": "68357b886d966c2c147278a2ygrail"
   },
   {
     "OptionId": "champion_warden",
@@ -4894,40 +3784,6 @@
     "UnitId": "68357b8c6d966c2c1473160e"
   },
   {
-    "OptionId": "champion_champion",
-    "UnitId": "68357b8c6d966c2c1473427a",
-    "NewProfileId": "68357b8d6d966c2c14734906"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b8c6d966c2c1473427a"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b8c6d966c2c1473427a"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b8d6d966c2c14735d52"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b8d6d966c2c14735d52"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357b8e6d966c2c14736aa6",
-    "NewProfileId": "68357b8e6d966c2c14736dd7"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b8e6d966c2c147370c8"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b8e6d966c2c147370c8"
-  },
-  {
     "OptionId": "13a0b9de-9000-47c5-9859-2b2bedecb40c",
     "UnitId": "68357b826d966c2c1471382d"
   },
@@ -4962,10 +3818,6 @@
   {
     "OptionId": "13a0b9de-9000-47c5-9859-2b2bedecb40c",
     "UnitId": "68357b876d966c2c14724a61"
-  },
-  {
-    "OptionId": "99a252a8-d289-46ce-9c51-ef5037dcb64b",
-    "UnitId": "68357b886d966c2c14727595"
   },
   {
     "OptionId": "95f3ea05-ee26-4fb3-8b1f-8bf9f1782a83",
@@ -5216,77 +4068,9 @@
     "UnitId": "68357b866d966c2c147224e8_warhorse"
   },
   {
-    "OptionId": "5ff213c2-91c3-479a-aa57-e7b547ea6a8e",
-    "UnitId": "68357b8f6d966c2c14738377",
-    "NewUnitId": "68357b8f6d966c2c14738377_bretonnian_warhorse"
-  },
-  {
-    "OptionId": "a71de30e-e225-4b82-bae3-696f8fa1af55",
-    "UnitId": "68357b8f6d966c2c14738377",
-    "NewUnitId": "68357b8f6d966c2c14738377_royal_pegasus"
-  },
-  {
-    "OptionId": "97ef8980-9346-451d-afc9-1120a22c3899",
-    "UnitId": "68357b8f6d966c2c14738377",
-    "NewUnitId": "68357b8f6d966c2c14738377_barded_pegasus"
-  },
-  {
-    "OptionId": "4c435321-215e-4b96-92b5-358564da85b7",
-    "UnitId": "68357b8f6d966c2c14738377",
-    "NewUnitId": "68357b8f6d966c2c14738377_hippogryph"
-  },
-  {
-    "OptionId": "5ff213c2-91c3-479a-aa57-e7b547ea6a8e",
-    "UnitId": "68357b906d966c2c1473b872",
-    "NewUnitId": "68357b906d966c2c1473b872_bretonnian_warhorse"
-  },
-  {
-    "OptionId": "cdc8a310-1e18-4032-93bd-fdba1d26becd",
-    "UnitId": "68357b906d966c2c1473b872",
-    "NewUnitId": "68357b906d966c2c1473b872_warhorse"
-  },
-  {
-    "OptionId": "d02ce3b2-d6c9-491a-a2fe-fd7dd00d2c62",
-    "UnitId": "68357b906d966c2c1473b872",
-    "NewUnitId": "68357b906d966c2c1473b872_unicorn"
-  },
-  {
     "OptionId": "cdc8a310-1e18-4032-93bd-fdba1d26becd",
     "UnitId": "68357b916d966c2c1473e5b4",
     "NewUnitId": "68357b916d966c2c1473e5b4_warhorse"
-  },
-  {
-    "OptionId": "5ff213c2-91c3-479a-aa57-e7b547ea6a8e",
-    "UnitId": "68357b916d966c2c1473fc4d",
-    "NewUnitId": "68357b916d966c2c1473fc4d_bretonnian_warhorse"
-  },
-  {
-    "OptionId": "a71de30e-e225-4b82-bae3-696f8fa1af55",
-    "UnitId": "68357b916d966c2c1473fc4d",
-    "NewUnitId": "68357b916d966c2c1473fc4d_royal_pegasus"
-  },
-  {
-    "OptionId": "97ef8980-9346-451d-afc9-1120a22c3899",
-    "UnitId": "68357b916d966c2c1473fc4d",
-    "NewUnitId": "68357b916d966c2c1473fc4d_barded_pegasus"
-  },
-  {
-    "OptionId": "cdc8a310-1e18-4032-93bd-fdba1d26becd",
-    "UnitId": "68357b926d966c2c14742ccd",
-    "NewUnitId": "68357b926d966c2c14742ccd_warhorse"
-  },
-  {
-    "OptionId": "champion_gallant",
-    "UnitId": "68357b936d966c2c147440e6",
-    "NewProfileId": "68357b936d966c2c147446a6"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b936d966c2c147440e6"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b936d966c2c147440e6"
   },
   {
     "OptionId": "champion_first_knight",
@@ -5320,45 +4104,6 @@
     "UnitId": "68357b946d966c2c147485f2"
   },
   {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b946d966c2c14749522"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b946d966c2c14749522"
-  },
-  {
-    "OptionId": "champion_first_knight",
-    "UnitId": "68357b946d966c2c14749522",
-    "NewProfileId": "68357ba76d966c2c1479000bc"
-  },
-  {
-    "OptionId": "champion_warden",
-    "UnitId": "68357b956d966c2c1474c446",
-    "NewProfileId": "68357b956d966c2c1474c84e"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b956d966c2c1474c446"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b956d966c2c1474c446"
-  },
-  {
-    "OptionId": "champion_villein",
-    "UnitId": "68357b956d966c2c1474d3f6",
-    "NewProfileId": "68357b966d966c2c1474d7dc"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b956d966c2c1474d3f6"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b956d966c2c1474d3f6"
-  },
-  {
     "OptionId": "champion_warden",
     "UnitId": "68357b966d966c2c1474e332",
     "NewProfileId": "68357b966d966c2c1474e8b7"
@@ -5379,36 +4124,10 @@
   {
     "OptionId": "95fb1a63-83a1-455b-9866-grail-reliquae",
     "UnitId": "68357b966d966c2c1474f912",
-    "NewProfileId": "68357b886d966c2c147278a00grail"
+    "NewProfileId": "68357b886d966c2c147278a2ygrail"
   },
   {
-    "OptionId": "champion_first_knight",
-    "UnitId": "68357b976d966c2c1474fcd7",
-    "NewProfileId": "68357b976d966c2c1475028d"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b976d966c2c1474fcd7"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b976d966c2c1474fcd7"
-  },
-  {
-    "OptionId": "champion_esquire",
-    "UnitId": "68357b976d966c2c1475133b",
-    "NewProfileId": "68357b976d966c2c1475170a"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b976d966c2c1475133b"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b976d966c2c1475133b"
-  },
-  {
-    "OptionId": "champion_champion",
+    "OptionId": "4126da1c-ab6d-4098-bb01-785a753380af",
     "UnitId": "68357b986d966c2c1475260f",
     "NewProfileId": "68357b986d966c2c147536b2"
   },
@@ -5421,32 +4140,6 @@
     "UnitId": "68357b986d966c2c1475260f"
   },
   {
-    "OptionId": "champion_paragon",
-    "UnitId": "68357b996d966c2c1475592f",
-    "NewProfileId": "68357b996d966c2c14756527"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b996d966c2c1475592f"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b996d966c2c1475592f"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357b996d966c2c147588bb",
-    "NewProfileId": "68357b996d966c2c1475901f"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b996d966c2c147588bb"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b996d966c2c147588bb"
-  },
-  {
     "OptionId": "champion_marksman",
     "UnitId": "68357b9a6d966c2c1475a8a3",
     "NewProfileId": "68357b9a6d966c2c1475ac72"
@@ -5455,31 +4148,6 @@
     "OptionId": "champion_militia_leader",
     "UnitId": "68357b9b6d966c2c1475b02b",
     "NewProfileId": "68357b9b6d966c2c1475b3f6"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b9b6d966c2c1475b7a7"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b9b6d966c2c1475b7a7"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357b9b6d966c2c1475c85b",
-    "NewProfileId": "68357b9b6d966c2c1475cc64"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357b9c6d966c2c1475d02d"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357b9c6d966c2c1475d02d"
-  },
-  {
-    "OptionId": "ae8bbb00-1fb2-42d1-aab3-421220accc55",
-    "UnitId": "68357b916d966c2c1473fc4d"
   },
   {
     "OptionId": "ae8bbb00-1fb2-42d1-aab3-421220accc55",
@@ -5515,41 +4183,6 @@
   },
   {
     "OptionId": "5ff213c2-91c3-479a-aa57-e7b547ea6a8e",
-    "UnitId": "68357b9f6d966c2c1476863a",
-    "NewUnitId": "68357b9f6d966c2c1476863a_bretonnian_warhorse"
-  },
-  {
-    "OptionId": "cdc8a310-1e18-4032-93bd-fdba1d26becd",
-    "UnitId": "68357b9f6d966c2c1476863a",
-    "NewUnitId": "68357b9f6d966c2c1476863a_warhorse"
-  },
-  {
-    "OptionId": "d02ce3b2-d6c9-491a-a2fe-fd7dd00d2c62",
-    "UnitId": "68357b9f6d966c2c1476863a",
-    "NewUnitId": "68357b9f6d966c2c1476863a_unicorn"
-  },
-  {
-    "OptionId": "5ff213c2-91c3-479a-aa57-e7b547ea6a8e",
-    "UnitId": "68357ba06d966c2c1476e210",
-    "NewUnitId": "68357ba06d966c2c1476e210_bretonnian_warhorse"
-  },
-  {
-    "OptionId": "a71de30e-e225-4b82-bae3-696f8fa1af55",
-    "UnitId": "68357ba06d966c2c1476e210",
-    "NewUnitId": "68357ba06d966c2c1476e210_royal_pegasus"
-  },
-  {
-    "OptionId": "97ef8980-9346-451d-afc9-1120a22c3899",
-    "UnitId": "68357ba06d966c2c1476e210",
-    "NewUnitId": "68357ba06d966c2c1476e210_barded_pegasus"
-  },
-  {
-    "OptionId": "4c435321-215e-4b96-92b5-358564da85b7",
-    "UnitId": "68357ba06d966c2c1476e210",
-    "NewUnitId": "68357ba06d966c2c1476e210_hippogryph"
-  },
-  {
-    "OptionId": "5ff213c2-91c3-479a-aa57-e7b547ea6a8e",
     "UnitId": "68357ba16d966c2c147750bd",
     "NewUnitId": "68357ba16d966c2c147750bd_bretonnian_warhorse"
   },
@@ -5562,36 +4195,6 @@
     "OptionId": "97ef8980-9346-451d-afc9-1120a22c3899",
     "UnitId": "68357ba16d966c2c147750bd",
     "NewUnitId": "68357ba16d966c2c147750bd_barded_pegasus"
-  },
-  {
-    "OptionId": "5ff213c2-91c3-479a-aa57-e7b547ea6a8e",
-    "UnitId": "68357ba36d966c2c1477afd9",
-    "NewUnitId": "68357ba36d966c2c1477afd9_bretonnian_warhorse"
-  },
-  {
-    "OptionId": "cdc8a310-1e18-4032-93bd-fdba1d26becd",
-    "UnitId": "68357ba36d966c2c1477afd9",
-    "NewUnitId": "68357ba36d966c2c1477afd9_warhorse"
-  },
-  {
-    "OptionId": "a71de30e-e225-4b82-bae3-696f8fa1af55",
-    "UnitId": "68357ba36d966c2c1477afd9",
-    "NewUnitId": "68357ba36d966c2c1477afd9_royal_pegasus"
-  },
-  {
-    "OptionId": "d02ce3b2-d6c9-491a-a2fe-fd7dd00d2c62",
-    "UnitId": "68357ba36d966c2c1477afd9",
-    "NewUnitId": "68357ba36d966c2c1477afd9_unicorn"
-  },
-  {
-    "OptionId": "cdc8a310-1e18-4032-93bd-fdba1d26becd",
-    "UnitId": "68357ba46d966c2c14782308",
-    "NewUnitId": "68357ba46d966c2c14782308_warhorse"
-  },
-  {
-    "OptionId": "95fb1a63-83a1-455b-9866-grail-reliquae",
-    "UnitId": "68357ba56d966c2c14784e6d",
-    "NewProfileId": "68357b886d966c2c147278a2ygrail"
   },
   {
     "OptionId": "champion_gallant",
@@ -5633,53 +4236,9 @@
     "UnitId": "68357ba76d966c2c14790008"
   },
   {
-    "OptionId": "champion_esquire",
-    "UnitId": "68357ba86d966c2c14795dbc",
-    "NewProfileId": "68357ba86d966c2c14796d31"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357ba86d966c2c14795dbc"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357ba86d966c2c14795dbc"
-  },
-  {
     "OptionId": "95fb1a63-83a1-455b-9866-grail-reliquae",
     "UnitId": "68357ba96d966c2c14799b64",
     "NewProfileId": "68357b886d966c2c147278a2ygrail"
-  },
-  {
-    "OptionId": "champion_yeoman",
-    "UnitId": "68357ba96d966c2c1479aaca",
-    "NewProfileId": "68357b886d966c2c147278a2y"
-  },
-  {
-    "OptionId": "62a7fb4c-e2aa-45ee-86fa-46ca607c0eaf",
-    "UnitId": "68357ba96d966c2c1479aaca",
-    "NewProfileId": "68357ba96d966c2c1479ba51"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357ba96d966c2c1479aaca"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357ba96d966c2c1479aaca"
-  },
-  {
-    "OptionId": "champion_villein",
-    "UnitId": "68357baa6d966c2c1479e892",
-    "NewProfileId": "68357baa6d966c2c1479f81a"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357baa6d966c2c1479e892"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357baa6d966c2c1479e892"
   },
   {
     "OptionId": "champion_first_knight",
@@ -5734,19 +4293,6 @@
     "UnitId": "68357bae6d966c2c147b3740"
   },
   {
-    "OptionId": "champion_champion",
-    "UnitId": "68357baf6d966c2c147b7588",
-    "NewProfileId": "68357baf6d966c2c147b8892"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357baf6d966c2c147b7588"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357baf6d966c2c147b7588"
-  },
-  {
     "OptionId": "champion_preceptor",
     "UnitId": "68357bb06d966c2c147bdb54",
     "NewProfileId": "68357bb16d966c2c147bf2f1"
@@ -5760,19 +4306,6 @@
     "UnitId": "68357bb06d966c2c147bdb54"
   },
   {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357bb26d966c2c147c3974"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357bb26d966c2c147c3974"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357bb26d966c2c147c78c0",
-    "NewProfileId": "68357bb36d966c2c147c886f"
-  },
-  {
     "OptionId": "champion_inner_circle_preceptor",
     "UnitId": "68357bb36d966c2c147c97de",
     "NewProfileId": "68357bb36d966c2c147caf65"
@@ -5784,14 +4317,6 @@
   {
     "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
     "UnitId": "68357bb36d966c2c147c97de"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357bb46d966c2c147cf5c6"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357bb46d966c2c147cf5c6"
   },
   {
     "OptionId": "ae8bbb00-1fb2-42d1-aab3-421220accc55",
@@ -5949,21 +4474,8 @@
   },
   {
     "OptionId": "champion_revered_guardian",
-    "UnitId": "68357bbc6d966c2c147e7e74",
-    "NewProfileId": "68357bbc6d966c2c147e8938"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357bbc6d966c2c147e7e74"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357bbc6d966c2c147e7e74"
-  },
-  {
-    "OptionId": "champion_revered_guardian",
     "UnitId": "68357bbd6d966c2c147ea94d",
-    "NewProfileId": "68357bbd6d966c2c147eb411"
+    "NewProfileId": "68357bbc6d966c2c147e8938"
   },
   {
     "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
@@ -6005,40 +4517,6 @@
     "OptionId": "champion_sky_leader",
     "UnitId": "68357bbf6d966c2c147f1659",
     "NewProfileId": "68357bbf6d966c2c147f1955"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357bc16d966c2c147f2ae4",
-    "NewProfileId": "68357bc16d966c2c147f3166"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357bc16d966c2c147f2ae4"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357bc16d966c2c147f2ae4"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357bc16d966c2c147f4580"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357bc16d966c2c147f4580"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357bc26d966c2c147f52ac",
-    "NewProfileId": "68357bc26d966c2c147f55d3"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357bc26d966c2c147f58ba"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357bc26d966c2c147f58ba"
   },
   {
     "OptionId": "4778d3c0-c9b5-4b8d-b03b-79289451ed62",
@@ -6216,7 +4694,7 @@
     "UnitId": "68357bc76d966c2c1480174d"
   },
   {
-    "OptionId": "champion_champion",
+    "OptionId": "4126da1c-ab6d-4098-bb01-785a753380af",
     "UnitId": "68357bc86d966c2c14801e49",
     "NewProfileId": "68357bc86d966c2c14802d98"
   },
@@ -6247,9 +4725,9 @@
     "NewProfileId": "68357bc96d966c2c14806d1b"
   },
   {
-    "OptionId": "champion_champion",
+    "OptionId": "champion_crusher",
     "UnitId": "68357bca6d966c2c148078b1",
-    "NewProfileId": "68357bca6d966c2c14807ea1"
+    "NewProfileId": "6866ef11f0f4ee4feb046734"
   },
   {
     "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
@@ -6258,62 +4736,6 @@
   {
     "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
     "UnitId": "68357bca6d966c2c148078b1"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357bcb6d966c2c14809226"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357bcb6d966c2c14809226"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357bcb6d966c2c14809d0a",
-    "NewProfileId": "68357bcb6d966c2c14809f9f"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357bcc6d966c2c1480a1f4"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357bcc6d966c2c1480a1f4"
-  },
-  {
-    "OptionId": "71d06308-95a6-4050-b0d4-2a3a6c1918a2",
-    "UnitId": "68357bcd6d966c2c1480b080",
-    "NewUnitId": "68357bcd6d966c2c1480b080_war_boar"
-  },
-  {
-    "OptionId": "9bd6d500-0015-4eb7-8a49-d241b3d16728",
-    "UnitId": "68357bcd6d966c2c1480b080",
-    "NewUnitId": "68357bcd6d966c2c1480b080_orc_boar_chariot"
-  },
-  {
-    "OptionId": "534f1d85-c617-4902-ab96-80488622755f",
-    "UnitId": "68357bcd6d966c2c1480b080",
-    "NewUnitId": "68357bcd6d966c2c1480b080_black_orc_chariot"
-  },
-  {
-    "OptionId": "71d06308-95a6-4050-b0d4-2a3a6c1918a2",
-    "UnitId": "68357bce6d966c2c1480dcd6",
-    "NewUnitId": "68357bce6d966c2c1480dcd6_war_boar"
-  },
-  {
-    "OptionId": "9bd6d500-0015-4eb7-8a49-d241b3d16728",
-    "UnitId": "68357bce6d966c2c1480dcd6",
-    "NewUnitId": "68357bce6d966c2c1480dcd6_orc_boar_chariot"
-  },
-  {
-    "OptionId": "cc1e5745-af28-4cf3-b7b2-2f0fae7fbdce",
-    "UnitId": "68357bce6d966c2c1480dcd6",
-    "NewUnitId": "68357bce6d966c2c1480dcd6_wyvern"
-  },
-  {
-    "OptionId": "534f1d85-c617-4902-ab96-80488622755f",
-    "UnitId": "68357bce6d966c2c1480dcd6",
-    "NewUnitId": "68357bce6d966c2c1480dcd6_black_orc_chariot"
   },
   {
     "OptionId": "c051ed8e-fda0-46c6-bf2f-32bc7bb34528",
@@ -6421,19 +4843,6 @@
     "NewUnitId": "68357bd56d966c2c14823eb7_wyvern"
   },
   {
-    "OptionId": "champion_champion",
-    "UnitId": "68357bd66d966c2c14825ded",
-    "NewProfileId": "68357bd66d966c2c148270ab"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357bd66d966c2c14825ded"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357bd66d966c2c14825ded"
-  },
-  {
     "OptionId": "champion_boss",
     "UnitId": "68357bd76d966c2c148290f1",
     "NewProfileId": "68357bd76d966c2c148290f4c"
@@ -6504,19 +4913,6 @@
     "UnitId": "68357bd86d966c2c1482c257"
   },
   {
-    "OptionId": "champion_champion",
-    "UnitId": "68357bd96d966c2c1482e954",
-    "NewProfileId": "68357bd96d966c2c1482fc0c"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357bd96d966c2c1482e954"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357bd96d966c2c1482e954"
-  },
-  {
     "OptionId": "04cbbc86-b188-4bbc-99fb-29911bc6ed03obb",
     "UnitId": "68357bda6d966c2c14831f08",
     "NewProfileId": "68357bd86d966c2c1482c25aob"
@@ -6554,90 +4950,8 @@
     "NewProfileId": "68357bd86d966c2c1482c25aob"
   },
   {
-    "OptionId": "champion_champion",
-    "UnitId": "68357bdd6d966c2c148381a1",
-    "NewProfileId": "68357bde6d966c2c14838801"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357bdd6d966c2c148381a1"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357bdd6d966c2c148381a1"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357bde6d966c2c14839b71"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357bde6d966c2c14839b71"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357bdf6d966c2c1483a815",
-    "NewProfileId": "68357bdf6d966c2c1483ab1a"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357bdf6d966c2c1483addf"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357bdf6d966c2c1483addf"
-  },
-  {
     "OptionId": "804c6106-fd0b-4129-bd26-0690f4b9be15",
     "UnitId": "68357bdc6d966c2c14836998"
-  },
-  {
-    "OptionId": "d21c1fc9-976b-410f-b2d6-634c0beab7b1",
-    "UnitId": "68357bd66d966c2c14825ded"
-  },
-  {
-    "OptionId": "13a0b9de-9000-47c5-9859-2b2bedecb40c",
-    "UnitId": "68357bd66d966c2c14825ded"
-  },
-  {
-    "OptionId": "95f3ea05-ee26-4fb3-8b1f-8bf9f1782a83",
-    "UnitId": "68357bd66d966c2c14825ded"
-  },
-  {
-    "OptionId": "d21c1fc9-976b-410f-b2d6-634c0beab7b1",
-    "UnitId": "68357bcd6d966c2c1480b080"
-  },
-  {
-    "OptionId": "ae8bbb00-1fb2-42d1-aab3-421220accc55",
-    "UnitId": "68357bcd6d966c2c1480b080"
-  },
-  {
-    "OptionId": "4778d3c0-c9b5-4b8d-b03b-79289451ed62",
-    "UnitId": "68357bcd6d966c2c1480b080"
-  },
-  {
-    "OptionId": "13a0b9de-9000-47c5-9859-2b2bedecb40c",
-    "UnitId": "68357bcd6d966c2c1480b080"
-  },
-  {
-    "OptionId": "95f3ea05-ee26-4fb3-8b1f-8bf9f1782a83",
-    "UnitId": "68357bcd6d966c2c1480b080"
-  },
-  {
-    "OptionId": "d21c1fc9-976b-410f-b2d6-634c0beab7b1",
-    "UnitId": "68357bce6d966c2c1480dcd6"
-  },
-  {
-    "OptionId": "4778d3c0-c9b5-4b8d-b03b-79289451ed62",
-    "UnitId": "68357bce6d966c2c1480dcd6"
-  },
-  {
-    "OptionId": "13a0b9de-9000-47c5-9859-2b2bedecb40c",
-    "UnitId": "68357bce6d966c2c1480dcd6"
-  },
-  {
-    "OptionId": "95f3ea05-ee26-4fb3-8b1f-8bf9f1782a83",
-    "UnitId": "68357bce6d966c2c1480dcd6"
   },
   {
     "OptionId": "4778d3c0-c9b5-4b8d-b03b-79289451ed62",
@@ -7264,41 +5578,6 @@
     "UnitId": "68357bd46d966c2c1482044c_orc_boar_chariot"
   },
   {
-    "OptionId": "71d06308-95a6-4050-b0d4-2a3a6c1918a2",
-    "UnitId": "68357be06d966c2c1483ba69",
-    "NewUnitId": "68357be06d966c2c1483ba69_war_boar"
-  },
-  {
-    "OptionId": "9bd6d500-0015-4eb7-8a49-d241b3d16728",
-    "UnitId": "68357be06d966c2c1483ba69",
-    "NewUnitId": "68357be06d966c2c1483ba69_orc_boar_chariot"
-  },
-  {
-    "OptionId": "534f1d85-c617-4902-ab96-80488622755f",
-    "UnitId": "68357be06d966c2c1483ba69",
-    "NewUnitId": "68357be06d966c2c1483ba69_black_orc_chariot"
-  },
-  {
-    "OptionId": "71d06308-95a6-4050-b0d4-2a3a6c1918a2",
-    "UnitId": "68357be16d966c2c1483e2f7",
-    "NewUnitId": "68357be16d966c2c1483e2f7_war_boar"
-  },
-  {
-    "OptionId": "9bd6d500-0015-4eb7-8a49-d241b3d16728",
-    "UnitId": "68357be16d966c2c1483e2f7",
-    "NewUnitId": "68357be16d966c2c1483e2f7_orc_boar_chariot"
-  },
-  {
-    "OptionId": "cc1e5745-af28-4cf3-b7b2-2f0fae7fbdce",
-    "UnitId": "68357be16d966c2c1483e2f7",
-    "NewUnitId": "68357be16d966c2c1483e2f7_wyvern"
-  },
-  {
-    "OptionId": "534f1d85-c617-4902-ab96-80488622755f",
-    "UnitId": "68357be16d966c2c1483e2f7",
-    "NewUnitId": "68357be16d966c2c1483e2f7_black_orc_chariot"
-  },
-  {
     "OptionId": "c051ed8e-fda0-46c6-bf2f-32bc7bb34528",
     "UnitId": "68357be26d966c2c14840dbd",
     "NewUnitId": "68357be26d966c2c14840dbd_goblin_wolf_chariot"
@@ -7394,40 +5673,6 @@
     "NewUnitId": "68357be76d966c2c1484ed58_wyvern"
   },
   {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357be86d966c2c148509b9"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357be86d966c2c14850d88"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357be96d966c2c14851198"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357be96d966c2c14851198"
-  },
-  {
-    "OptionId": "champion_boss",
-    "UnitId": "68357be96d966c2c14851198",
-    "NewProfileId": "68357bd76d966c2c1482a810c"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357be96d966c2c148519c8"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357be96d966c2c148519c8"
-  },
-  {
-    "OptionId": "champion_boss",
-    "UnitId": "68357be96d966c2c148519c8",
-    "NewProfileId": "68357bdb6d966c2c148339c7c"
-  },
-  {
     "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
     "UnitId": "68357bea6d966c2c14853ac4"
   },
@@ -7443,182 +5688,6 @@
   {
     "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
     "UnitId": "68357bea6d966c2c14855f5c"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357beb6d966c2c148564d9",
-    "NewProfileId": "68357beb6d966c2c14856a43"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357beb6d966c2c148564d9"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357beb6d966c2c148564d9"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357bec6d966c2c148578e5"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357bec6d966c2c148578e5"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357bec6d966c2c148581b1",
-    "NewProfileId": "68357bec6d966c2c148583c0"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357bec6d966c2c1485858f"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357bec6d966c2c1485858f"
-  },
-  {
-    "OptionId": "c051ed8e-fda0-46c6-bf2f-32bc7bb34528",
-    "UnitId": "68357bed6d966c2c148591e9",
-    "NewUnitId": "68357bed6d966c2c148591e9_goblin_wolf_chariot"
-  },
-  {
-    "OptionId": "76385589-23e2-4b5d-bc8b-b0d5805cc530",
-    "UnitId": "68357bed6d966c2c148591e9",
-    "NewUnitId": "68357bed6d966c2c148591e9_gigantic_spider"
-  },
-  {
-    "OptionId": "99a595d8-e27a-4081-95de-8c279030410f",
-    "UnitId": "68357bed6d966c2c148591e9",
-    "NewUnitId": "68357bed6d966c2c148591e9_giant_wolf"
-  },
-  {
-    "OptionId": "c051ed8e-fda0-46c6-bf2f-32bc7bb34528",
-    "UnitId": "68357bee6d966c2c1485bc23",
-    "NewUnitId": "68357bee6d966c2c1485bc23_goblin_wolf_chariot"
-  },
-  {
-    "OptionId": "99a595d8-e27a-4081-95de-8c279030410f",
-    "UnitId": "68357bee6d966c2c1485bc23",
-    "NewUnitId": "68357bee6d966c2c1485bc23_giant_wolf"
-  },
-  {
-    "OptionId": "c051ed8e-fda0-46c6-bf2f-32bc7bb34528",
-    "UnitId": "68357bef6d966c2c1485da6f",
-    "NewUnitId": "68357bef6d966c2c1485da6f_goblin_wolf_chariot"
-  },
-  {
-    "OptionId": "b72a0f95-8d84-4822-8278-4373c6f6fe6c",
-    "UnitId": "68357bef6d966c2c1485da6f",
-    "NewUnitId": "68357bef6d966c2c1485da6f_arachnarok_spider"
-  },
-  {
-    "OptionId": "99a595d8-e27a-4081-95de-8c279030410f",
-    "UnitId": "68357bef6d966c2c1485da6f",
-    "NewUnitId": "68357bef6d966c2c1485da6f_giant_wolf"
-  },
-  {
-    "OptionId": "c051ed8e-fda0-46c6-bf2f-32bc7bb34528",
-    "UnitId": "68357bf06d966c2c148603a1",
-    "NewUnitId": "68357bf06d966c2c148603a1_goblin_wolf_chariot"
-  },
-  {
-    "OptionId": "76385589-23e2-4b5d-bc8b-b0d5805cc530",
-    "UnitId": "68357bf06d966c2c148603a1",
-    "NewUnitId": "68357bf06d966c2c148603a1_gigantic_spider"
-  },
-  {
-    "OptionId": "99a595d8-e27a-4081-95de-8c279030410f",
-    "UnitId": "68357bf06d966c2c148603a1",
-    "NewUnitId": "68357bf06d966c2c148603a1_giant_wolf"
-  },
-  {
-    "OptionId": "71d06308-95a6-4050-b0d4-2a3a6c1918a2",
-    "UnitId": "68357bf06d966c2c1486274f",
-    "NewUnitId": "68357bf06d966c2c1486274f_war_boar"
-  },
-  {
-    "OptionId": "9bd6d500-0015-4eb7-8a49-d241b3d16728",
-    "UnitId": "68357bf06d966c2c1486274f",
-    "NewUnitId": "68357bf06d966c2c1486274f_orc_boar_chariot"
-  },
-  {
-    "OptionId": "71d06308-95a6-4050-b0d4-2a3a6c1918a2",
-    "UnitId": "68357bf16d966c2c1486471d",
-    "NewUnitId": "68357bf16d966c2c1486471d_war_boar"
-  },
-  {
-    "OptionId": "cc1e5745-af28-4cf3-b7b2-2f0fae7fbdce",
-    "UnitId": "68357bf16d966c2c1486471d",
-    "NewUnitId": "68357bf16d966c2c1486471d_wyvern"
-  },
-  {
-    "OptionId": "9bd6d500-0015-4eb7-8a49-d241b3d16728",
-    "UnitId": "68357bf16d966c2c1486471d",
-    "NewUnitId": "68357bf16d966c2c1486471d_orc_boar_chariot"
-  },
-  {
-    "OptionId": "71d06308-95a6-4050-b0d4-2a3a6c1918a2",
-    "UnitId": "68357bf26d966c2c14866b52",
-    "NewUnitId": "68357bf26d966c2c14866b52_war_boar"
-  },
-  {
-    "OptionId": "71d06308-95a6-4050-b0d4-2a3a6c1918a2",
-    "UnitId": "68357bf26d966c2c14867f30",
-    "NewUnitId": "68357bf26d966c2c14867f30_war_boar"
-  },
-  {
-    "OptionId": "cc1e5745-af28-4cf3-b7b2-2f0fae7fbdce",
-    "UnitId": "68357bf26d966c2c14867f30",
-    "NewUnitId": "68357bf26d966c2c14867f30_wyvern"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357bf46d966c2c1486a97f"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357bf46d966c2c1486a97f"
-  },
-  {
-    "OptionId": "champion_boss",
-    "UnitId": "68357bf46d966c2c1486a97f",
-    "NewProfileId": "68357bd76d966c2c148290f4c"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357bf46d966c2c1486b38b"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357bf46d966c2c1486b38b"
-  },
-  {
-    "OptionId": "champion_boss",
-    "UnitId": "68357bf46d966c2c1486b38b",
-    "NewProfileId": "68357bd76d966c2c14829c88c"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357bf46d966c2c1486bd8b"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357bf46d966c2c1486bd8b"
-  },
-  {
-    "OptionId": "champion_boss",
-    "UnitId": "68357bf46d966c2c1486bd8b",
-    "NewProfileId": "68357bd76d966c2c1482a810c"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357bf56d966c2c1486c80b"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357bf56d966c2c1486c80b"
   },
   {
     "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
@@ -7638,53 +5707,6 @@
     "NewProfileId": "68357bd86d966c2c1482c25ac"
   },
   {
-    "OptionId": "champion_champion",
-    "UnitId": "68357bf76d966c2c1487240f",
-    "NewProfileId": "68357bf76d966c2c14872a0d"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357bf76d966c2c1487240f"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357bf76d966c2c1487240f"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357bf86d966c2c14873b93"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357bf86d966c2c14873b93"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357bf96d966c2c148746af",
-    "NewProfileId": "68357bf96d966c2c14874952"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357bf96d966c2c14874bb5"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357bf96d966c2c14874bb5"
-  },
-  {
-    "OptionId": "b72a0f95-8d84-4822-8278-4373c6f6fe6c",
-    "UnitId": "68357bee6d966c2c1485bc23"
-  },
-  {
-    "OptionId": "ae8bbb00-1fb2-42d1-aab3-421220accc55",
-    "UnitId": "68357bf06d966c2c1486274f"
-  },
-  {
-    "OptionId": "4126da1c-ab6d-4098-bb01-785a753380af",
-    "UnitId": "68357bf56d966c2c1486c80b",
-    "NewProfileId": "68357bf56d966c2c1486c80e"
-  },
-  {
     "OptionId": "ae8bbb00-1fb2-42d1-aab3-421220accc55",
     "UnitId": "68357bf06d966c2c1486274f_war_boar"
   },
@@ -7693,7 +5715,7 @@
     "UnitId": "68357bf06d966c2c1486274f_orc_boar_chariot"
   },
   {
-    "OptionId": "champion_champion",
+    "OptionId": "4126da1c-ab6d-4098-bb01-785a753380af",
     "UnitId": "unit_1764642151839",
     "NewProfileId": "68357b986d966c2c147536b2"
   },
@@ -7875,18 +5897,6 @@
     "UnitId": "unit_1764624652867"
   },
   {
-    "OptionId": "dabdfef0-b70e-4f20-afbf-b3a6f5e53f70",
-    "UnitId": "68357c0e6d966c2c148a8c33"
-  },
-  {
-    "OptionId": "40ff2f12-82db-4b4c-ba84-b509922f2008",
-    "UnitId": "68357c0e6d966c2c148a8c33"
-  },
-  {
-    "OptionId": "19d94e60-6c2b-48b3-9d22-442c8c0eb449",
-    "UnitId": "68357c0e6d966c2c148a8c33"
-  },
-  {
     "OptionId": "0579fc66-6ce7-4169-8a3c-b33f8f714276",
     "UnitId": "68357b916d966c2c1473e5b4"
   },
@@ -7919,7 +5929,7 @@
     "UnitId": "unit_1764611811013"
   },
   {
-    "OptionId": "616708d6-425d-4b59-8d64-b5168194cc6f",
+    "OptionId": "af4d1bd0-b13b-4881-ad56-edb0639b8e84",
     "UnitId": "unit_1764611811013"
   },
   {
@@ -7939,7 +5949,7 @@
     "UnitId": "unit_1764609204788"
   },
   {
-    "OptionId": "616708d6-425d-4b59-8d64-b5168194cc6f",
+    "OptionId": "af4d1bd0-b13b-4881-ad56-edb0639b8e84",
     "UnitId": "unit_1764609204788"
   },
   {
@@ -7979,10 +5989,6 @@
     "UnitId": "unit_1764614371352"
   },
   {
-    "OptionId": "dd729c21-afcb-4359-80b8-b33e2d5a23dc",
-    "UnitId": "unit_1764614371352"
-  },
-  {
     "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
     "UnitId": "unit_1764634313672_warhorses"
   },
@@ -8091,7 +6097,7 @@
     "UnitId": "unit_1764611811013_barded_warhorse"
   },
   {
-    "OptionId": "616708d6-425d-4b59-8d64-b5168194cc6f",
+    "OptionId": "af4d1bd0-b13b-4881-ad56-edb0639b8e84",
     "UnitId": "unit_1764611811013_barded_warhorse"
   },
   {
@@ -8131,7 +6137,7 @@
     "UnitId": "unit_1764609204788_barded_warhorse"
   },
   {
-    "OptionId": "616708d6-425d-4b59-8d64-b5168194cc6f",
+    "OptionId": "af4d1bd0-b13b-4881-ad56-edb0639b8e84",
     "UnitId": "unit_1764609204788_barded_warhorse"
   },
   {
@@ -8151,7 +6157,7 @@
     "UnitId": "unit_1764609204788_warhorse"
   },
   {
-    "OptionId": "616708d6-425d-4b59-8d64-b5168194cc6f",
+    "OptionId": "af4d1bd0-b13b-4881-ad56-edb0639b8e84",
     "UnitId": "unit_1764609204788_warhorse"
   },
   {
@@ -8170,11 +6176,6 @@
     "OptionId": "d9af2110-6bb4-4a57-a0b9-0357965120be",
     "UnitId": "68357bfa6d966c2c148760e1",
     "NewUnitId": "68357bfa6d966c2c148760e1_screaming_bell"
-  },
-  {
-    "OptionId": "c934d54b-1f18-4f0c-a85a-1e6bf461702b",
-    "UnitId": "68357bfb6d966c2c14877f13",
-    "NewUnitId": "68357bfb6d966c2c14877f13_plague_furnace"
   },
   {
     "OptionId": "c934d54b-1f18-4f0c-a85a-1e6bf461702b",
@@ -8213,40 +6214,6 @@
     "OptionId": "752df0d6-6536-4f6b-90d4-1e2859a4e5femmgr",
     "UnitId": "68357bfe6d966c2c14881842",
     "NewProfileId": "68357bfe6d966c2c148mastermoulder"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357c006d966c2c14883c3e",
-    "NewProfileId": "68357c006d966c2c148842d6"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c006d966c2c14883c3e"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c006d966c2c14883c3e"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c016d966c2c1488575e"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c016d966c2c1488575e"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357c016d966c2c148864e2",
-    "NewProfileId": "68357c016d966c2c1488681f"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c026d966c2c14886b1c"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c026d966c2c14886b1c"
   },
   {
     "OptionId": "champion_fangleader",
@@ -8447,25 +6414,7 @@
   {
     "OptionId": "champion_marksman",
     "UnitId": "68357c0d6d966c2c148a58bf",
-    "NewProfileId": "68357c0d6d966c2c148a5bda"
-  },
-  {
-    "OptionId": "champion_preceptor",
-    "UnitId": "68357c0d6d966c2c148a5edf",
-    "NewProfileId": "68357c0d6d966c2c148a6a49"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c0d6d966c2c148a5edf"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c0d6d966c2c148a5edf"
-  },
-  {
-    "OptionId": "champion_militia_leader",
-    "UnitId": "68357c0e6d966c2c148a8c33",
-    "NewProfileId": "68357c0e6d966c2c148a8f4a"
+    "NewProfileId": "68357b9a6d966c2c1475ac72"
   },
   {
     "OptionId": "champion_sergeant",
@@ -8542,19 +6491,6 @@
     "UnitId": "68357c106d966c2c148b29fb"
   },
   {
-    "OptionId": "champion_inner_circle_preceptor",
-    "UnitId": "68357c116d966c2c148b36db",
-    "NewProfileId": "68357c116d966c2c148b4239"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c116d966c2c148b36db"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c116d966c2c148b36db"
-  },
-  {
     "OptionId": "champion_sharpshooter",
     "UnitId": "68357c126d966c2c148b671f",
     "NewProfileId": "68357c126d966c2c148b6a5a"
@@ -8595,32 +6531,6 @@
     "UnitId": "68357c136d966c2c148b9339"
   },
   {
-    "OptionId": "champion_champion",
-    "UnitId": "68357c146d966c2c148ba26a",
-    "NewProfileId": "68357c146d966c2c148ba91a"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c146d966c2c148ba26a"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c146d966c2c148ba26a"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c156d966c2c148bbe1a"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c156d966c2c148bbe1a"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357c156d966c2c148bcbfe",
-    "NewProfileId": "68357c156d966c2c148bcf53"
-  },
-  {
     "OptionId": "d21c1fc9-976b-410f-b2d6-634c0beab7b1",
     "UnitId": "68357c036d966c2c14887bcd"
   },
@@ -8645,7 +6555,7 @@
     "UnitId": "68357c036d966c2c14887bcd"
   },
   {
-    "OptionId": "17c7be5a-27c6-4fd4-9ed9-89347b23ada8",
+    "OptionId": "035e5221-4a9e-4de8-9824-b1eec474ed6e",
     "UnitId": "68357c036d966c2c14887bcd"
   },
   {
@@ -8701,14 +6611,6 @@
     "UnitId": "68357c056d966c2c1488ecdf"
   },
   {
-    "OptionId": "13a0b9de-9000-47c5-9859-2b2bedecb40c",
-    "UnitId": "68357c0d6d966c2c148a5edf"
-  },
-  {
-    "OptionId": "95f3ea05-ee26-4fb3-8b1f-8bf9f1782a83",
-    "UnitId": "68357c0d6d966c2c148a5edf"
-  },
-  {
     "OptionId": "d21c1fc9-976b-410f-b2d6-634c0beab7b1",
     "UnitId": "68357c056d966c2c14890320"
   },
@@ -8729,7 +6631,7 @@
     "UnitId": "68357c056d966c2c14890320"
   },
   {
-    "OptionId": "17c7be5a-27c6-4fd4-9ed9-89347b23ada8",
+    "OptionId": "035e5221-4a9e-4de8-9824-b1eec474ed6e",
     "UnitId": "68357c056d966c2c14890320"
   },
   {
@@ -8777,14 +6679,6 @@
     "UnitId": "68357c086d966c2c1489778b"
   },
   {
-    "OptionId": "13a0b9de-9000-47c5-9859-2b2bedecb40c",
-    "UnitId": "68357c116d966c2c148b36db"
-  },
-  {
-    "OptionId": "95f3ea05-ee26-4fb3-8b1f-8bf9f1782a83",
-    "UnitId": "68357c116d966c2c148b36db"
-  },
-  {
     "OptionId": "d21c1fc9-976b-410f-b2d6-634c0beab7b1",
     "UnitId": "68357c086d966c2c148993b1"
   },
@@ -8825,7 +6719,7 @@
     "UnitId": "68357c0b6d966c2c1489f573"
   },
   {
-    "OptionId": "17c7be5a-27c6-4fd4-9ed9-89347b23ada8",
+    "OptionId": "035e5221-4a9e-4de8-9824-b1eec474ed6e",
     "UnitId": "68357c0e6d966c2c148a9247"
   },
   {
@@ -8869,7 +6763,7 @@
     "UnitId": "68357c0b6d966c2c148a1193"
   },
   {
-    "OptionId": "17c7be5a-27c6-4fd4-9ed9-89347b23ada8",
+    "OptionId": "035e5221-4a9e-4de8-9824-b1eec474ed6e",
     "UnitId": "68357c0b6d966c2c148a1193"
   },
   {
@@ -8909,7 +6803,7 @@
     "UnitId": "68357c036d966c2c14887bcd_empire_warhorse"
   },
   {
-    "OptionId": "17c7be5a-27c6-4fd4-9ed9-89347b23ada8",
+    "OptionId": "035e5221-4a9e-4de8-9824-b1eec474ed6e",
     "UnitId": "68357c036d966c2c14887bcd_empire_warhorse"
   },
   {
@@ -8953,7 +6847,7 @@
     "UnitId": "68357c036d966c2c14887bcd_barded_warhorse"
   },
   {
-    "OptionId": "17c7be5a-27c6-4fd4-9ed9-89347b23ada8",
+    "OptionId": "035e5221-4a9e-4de8-9824-b1eec474ed6e",
     "UnitId": "68357c036d966c2c14887bcd_barded_warhorse"
   },
   {
@@ -8997,7 +6891,7 @@
     "UnitId": "68357c036d966c2c14887bcd_pegasus"
   },
   {
-    "OptionId": "17c7be5a-27c6-4fd4-9ed9-89347b23ada8",
+    "OptionId": "035e5221-4a9e-4de8-9824-b1eec474ed6e",
     "UnitId": "68357c036d966c2c14887bcd_pegasus"
   },
   {
@@ -9041,7 +6935,7 @@
     "UnitId": "68357c036d966c2c14887bcd_demigryph"
   },
   {
-    "OptionId": "17c7be5a-27c6-4fd4-9ed9-89347b23ada8",
+    "OptionId": "035e5221-4a9e-4de8-9824-b1eec474ed6e",
     "UnitId": "68357c036d966c2c14887bcd_demigryph"
   },
   {
@@ -9085,7 +6979,7 @@
     "UnitId": "68357c036d966c2c14887bcd_griffon"
   },
   {
-    "OptionId": "17c7be5a-27c6-4fd4-9ed9-89347b23ada8",
+    "OptionId": "035e5221-4a9e-4de8-9824-b1eec474ed6e",
     "UnitId": "68357c036d966c2c14887bcd_griffon"
   },
   {
@@ -9181,7 +7075,7 @@
     "UnitId": "68357c056d966c2c14890320_empire_warhorse"
   },
   {
-    "OptionId": "17c7be5a-27c6-4fd4-9ed9-89347b23ada8",
+    "OptionId": "035e5221-4a9e-4de8-9824-b1eec474ed6e",
     "UnitId": "68357c056d966c2c14890320_empire_warhorse"
   },
   {
@@ -9221,7 +7115,7 @@
     "UnitId": "68357c056d966c2c14890320_barded_warhorse"
   },
   {
-    "OptionId": "17c7be5a-27c6-4fd4-9ed9-89347b23ada8",
+    "OptionId": "035e5221-4a9e-4de8-9824-b1eec474ed6e",
     "UnitId": "68357c056d966c2c14890320_barded_warhorse"
   },
   {
@@ -9261,7 +7155,7 @@
     "UnitId": "68357c056d966c2c14890320_pegasus"
   },
   {
-    "OptionId": "17c7be5a-27c6-4fd4-9ed9-89347b23ada8",
+    "OptionId": "035e5221-4a9e-4de8-9824-b1eec474ed6e",
     "UnitId": "68357c056d966c2c14890320_pegasus"
   },
   {
@@ -9301,7 +7195,7 @@
     "UnitId": "68357c056d966c2c14890320_demigryph"
   },
   {
-    "OptionId": "17c7be5a-27c6-4fd4-9ed9-89347b23ada8",
+    "OptionId": "035e5221-4a9e-4de8-9824-b1eec474ed6e",
     "UnitId": "68357c056d966c2c14890320_demigryph"
   },
   {
@@ -9341,7 +7235,7 @@
     "UnitId": "68357c056d966c2c14890320_griffon"
   },
   {
-    "OptionId": "17c7be5a-27c6-4fd4-9ed9-89347b23ada8",
+    "OptionId": "035e5221-4a9e-4de8-9824-b1eec474ed6e",
     "UnitId": "68357c056d966c2c14890320_griffon"
   },
   {
@@ -9381,7 +7275,7 @@
     "UnitId": "68357c056d966c2c14890320_imperial_griffon"
   },
   {
-    "OptionId": "17c7be5a-27c6-4fd4-9ed9-89347b23ada8",
+    "OptionId": "035e5221-4a9e-4de8-9824-b1eec474ed6e",
     "UnitId": "68357c056d966c2c14890320_imperial_griffon"
   },
   {
@@ -9585,7 +7479,7 @@
     "UnitId": "68357c0b6d966c2c148a1193_empire_warhorse"
   },
   {
-    "OptionId": "17c7be5a-27c6-4fd4-9ed9-89347b23ada8",
+    "OptionId": "035e5221-4a9e-4de8-9824-b1eec474ed6e",
     "UnitId": "68357c0b6d966c2c148a1193_empire_warhorse"
   },
   {
@@ -9617,7 +7511,7 @@
     "UnitId": "68357c0b6d966c2c148a1193_pegasus"
   },
   {
-    "OptionId": "17c7be5a-27c6-4fd4-9ed9-89347b23ada8",
+    "OptionId": "035e5221-4a9e-4de8-9824-b1eec474ed6e",
     "UnitId": "68357c0b6d966c2c148a1193_pegasus"
   },
   {
@@ -9631,91 +7525,11 @@
   {
     "OptionId": "95f3ea05-ee26-4fb3-8b1f-8bf9f1782a83",
     "UnitId": "68357c0b6d966c2c148a1193_pegasus"
-  },
-  {
-    "OptionId": "b1cf793a-0481-4923-a157-df29c1468212",
-    "UnitId": "68357c166d966c2c148bdfad",
-    "NewUnitId": "68357c166d966c2c148bdfad_empire_warhorse"
-  },
-  {
-    "OptionId": "f9c538e6-821a-4476-80a1-ef94d660c38b",
-    "UnitId": "68357c166d966c2c148bdfad",
-    "NewUnitId": "68357c166d966c2c148bdfad_barded_warhorse"
-  },
-  {
-    "OptionId": "bb999105-c4a0-4921-8da0-3b8aa6d70af0",
-    "UnitId": "68357c166d966c2c148bdfad",
-    "NewUnitId": "68357c166d966c2c148bdfad_pegasus"
-  },
-  {
-    "OptionId": "de4cfb24-6468-4e1c-9f7d-5a7a2d26315c",
-    "UnitId": "68357c166d966c2c148bdfad",
-    "NewUnitId": "68357c166d966c2c148bdfad_demigryph"
-  },
-  {
-    "OptionId": "ce6d96a2-26e1-4965-8b76-2a9962a15fb9",
-    "UnitId": "68357c166d966c2c148bdfad",
-    "NewUnitId": "68357c166d966c2c148bdfad_griffon"
   },
   {
     "OptionId": "47642922-32ae-40a3-92a0-f5d2bce950a1",
     "UnitId": "68357c186d966c2c148c21e1",
     "NewUnitId": "68357c186d966c2c148c21e1_war_wagon"
-  },
-  {
-    "OptionId": "b1cf793a-0481-4923-a157-df29c1468212",
-    "UnitId": "68357c186d966c2c148c37a2",
-    "NewUnitId": "68357c186d966c2c148c37a2_empire_warhorse"
-  },
-  {
-    "OptionId": "f9c538e6-821a-4476-80a1-ef94d660c38b",
-    "UnitId": "68357c186d966c2c148c37a2",
-    "NewUnitId": "68357c186d966c2c148c37a2_barded_warhorse"
-  },
-  {
-    "OptionId": "bb999105-c4a0-4921-8da0-3b8aa6d70af0",
-    "UnitId": "68357c186d966c2c148c37a2",
-    "NewUnitId": "68357c186d966c2c148c37a2_pegasus"
-  },
-  {
-    "OptionId": "de4cfb24-6468-4e1c-9f7d-5a7a2d26315c",
-    "UnitId": "68357c186d966c2c148c37a2",
-    "NewUnitId": "68357c186d966c2c148c37a2_demigryph"
-  },
-  {
-    "OptionId": "ce6d96a2-26e1-4965-8b76-2a9962a15fb9",
-    "UnitId": "68357c186d966c2c148c37a2",
-    "NewUnitId": "68357c186d966c2c148c37a2_griffon"
-  },
-  {
-    "OptionId": "f74f1c88-3967-47b2-b238-9c1231235aa8",
-    "UnitId": "68357c186d966c2c148c37a2",
-    "NewUnitId": "68357c186d966c2c148c37a2_imperial_griffon"
-  },
-  {
-    "OptionId": "f9c538e6-821a-4476-80a1-ef94d660c38b",
-    "UnitId": "68357c196d966c2c148c7a49",
-    "NewUnitId": "68357c196d966c2c148c7a49_barded_warhorse"
-  },
-  {
-    "OptionId": "b1cf793a-0481-4923-a157-df29c1468212",
-    "UnitId": "68357c196d966c2c148c7a49",
-    "NewUnitId": "68357c196d966c2c148c7a49_empire_warhorse"
-  },
-  {
-    "OptionId": "446511ed-976c-454a-9751-86cefa901df3",
-    "UnitId": "68357c196d966c2c148c7a49",
-    "NewUnitId": "68357c196d966c2c148c7a49_war_altar_of_sigmar"
-  },
-  {
-    "OptionId": "b1cf793a-0481-4923-a157-df29c1468212",
-    "UnitId": "68357c1a6d966c2c148c9f0c",
-    "NewUnitId": "68357c1a6d966c2c148c9f0c_empire_warhorse"
-  },
-  {
-    "OptionId": "bb999105-c4a0-4921-8da0-3b8aa6d70af0",
-    "UnitId": "68357c1a6d966c2c148c9f0c",
-    "NewUnitId": "68357c1a6d966c2c148c9f0c_pegasus"
   },
   {
     "OptionId": "f9c538e6-821a-4476-80a1-ef94d660c38b",
@@ -9726,26 +7540,6 @@
     "OptionId": "b1cf793a-0481-4923-a157-df29c1468212",
     "UnitId": "68357c1b6d966c2c148cbe23",
     "NewUnitId": "68357c1b6d966c2c148cbe23_empire_warhorse"
-  },
-  {
-    "OptionId": "b1cf793a-0481-4923-a157-df29c1468212",
-    "UnitId": "68357c1b6d966c2c148cd983",
-    "NewUnitId": "68357c1b6d966c2c148cd983_empire_warhorse"
-  },
-  {
-    "OptionId": "bb999105-c4a0-4921-8da0-3b8aa6d70af0",
-    "UnitId": "68357c1b6d966c2c148cd983",
-    "NewUnitId": "68357c1b6d966c2c148cd983_pegasus"
-  },
-  {
-    "OptionId": "champion_marksman",
-    "UnitId": "68357c1c6d966c2c148cf513",
-    "NewProfileId": "68357c1c6d966c2c148cf7ee"
-  },
-  {
-    "OptionId": "champion_militia_leader",
-    "UnitId": "68357c1c6d966c2c148cfab3",
-    "NewProfileId": "68357c1c6d966c2c148cfd8a"
   },
   {
     "OptionId": "champion_sargeant",
@@ -9774,120 +7568,23 @@
     "UnitId": "68357c1d6d966c2c148d0bbf"
   },
   {
-    "OptionId": "champion_sharpshooter",
-    "UnitId": "68357c1e6d966c2c148d366f",
-    "NewProfileId": "68357c1e6d966c2c148d3974"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c1e6d966c2c148d366f"
-  },
-  {
-    "OptionId": "champion_counts_champion",
-    "UnitId": "68357c1e6d966c2c148d3f48",
-    "NewProfileId": "68357c1e6d966c2c148d4871"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c1e6d966c2c148d3f48"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c1e6d966c2c148d3f48"
-  },
-  {
-    "OptionId": "champion_preceptor",
-    "UnitId": "68357c1e6d966c2c148d639c",
-    "NewProfileId": "68357c1f6d966c2c148d6ec6"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c1e6d966c2c148d639c"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c1e6d966c2c148d639c"
-  },
-  {
-    "OptionId": "champion_sharpshooter",
-    "UnitId": "68357c206d966c2c148d987e",
-    "NewProfileId": "68357c206d966c2c148d9b79"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c206d966c2c148d987e"
-  },
-  {
-    "OptionId": "champion_veteran",
-    "UnitId": "68357c206d966c2c148da148",
-    "NewProfileId": "68357c206d966c2c148da446"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c206d966c2c148da148"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c206d966c2c148daa20"
-  },
-  {
-    "OptionId": "champion_captain",
-    "UnitId": "68357c206d966c2c148daa20",
-    "NewProfileId": "68357c106d966c2c148b2a03c"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357c216d966c2c148dbb95",
-    "NewProfileId": "68357c226d966c2c148dc205"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c216d966c2c148dbb95"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c216d966c2c148dbb95"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c226d966c2c148dd8d9"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c226d966c2c148dd8d9"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357c236d966c2c148df2a1",
-    "NewProfileId": "68357c236d966c2c148df5b6"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357c246d966c2c148df88b",
-    "NewProfileId": "68357c246d966c2c148dfba0"
-  },
-  {
     "OptionId": "ae8bbb00-1fb2-42d1-aab3-421220accc55",
     "UnitId": "68357c186d966c2c148c21e1"
   },
   {
-    "OptionId": "df7e9145-054b-41db-a85a-d74406473fee",
+    "OptionId": "4985fba1-9b52-4fe3-9403-9f70c07b5d9e",
     "UnitId": "68357c186d966c2c148c21e1"
   },
   {
-    "OptionId": "badfea82-410e-4d2d-a117-66b9e2cf5bb1",
+    "OptionId": "18cea7f9-6ede-4c07-8c40-5c41669d6890",
     "UnitId": "68357c186d966c2c148c21e1"
   },
   {
-    "OptionId": "957e2406-f76c-4a47-add2-f27a291f898a",
+    "OptionId": "d9279b94-5f4a-4c5f-9c41-64d2cfcd51c9",
     "UnitId": "68357c186d966c2c148c21e1"
   },
   {
     "OptionId": "0886a535-9f2e-4953-92cc-6948af2b1a24",
-    "UnitId": "68357c1c6d966c2c148d0047"
-  },
-  {
-    "OptionId": "76bd56e3-a331-413a-85d2-f13c2e3fd60d",
     "UnitId": "68357c1c6d966c2c148d0047"
   },
   {
@@ -9903,101 +7600,16 @@
     "UnitId": "68357c186d966c2c148c21e1_war_wagon"
   },
   {
-    "OptionId": "df7e9145-054b-41db-a85a-d74406473fee",
+    "OptionId": "4985fba1-9b52-4fe3-9403-9f70c07b5d9e",
     "UnitId": "68357c186d966c2c148c21e1_war_wagon"
   },
   {
-    "OptionId": "badfea82-410e-4d2d-a117-66b9e2cf5bb1",
+    "OptionId": "18cea7f9-6ede-4c07-8c40-5c41669d6890",
     "UnitId": "68357c186d966c2c148c21e1_war_wagon"
   },
   {
-    "OptionId": "957e2406-f76c-4a47-add2-f27a291f898a",
+    "OptionId": "d9279b94-5f4a-4c5f-9c41-64d2cfcd51c9",
     "UnitId": "68357c186d966c2c148c21e1_war_wagon"
-  },
-  {
-    "OptionId": "f9c538e6-821a-4476-80a1-ef94d660c38b",
-    "UnitId": "68357c256d966c2c148e2ce0",
-    "NewUnitId": "68357c256d966c2c148e2ce0_barded_warhorse"
-  },
-  {
-    "OptionId": "bb999105-c4a0-4921-8da0-3b8aa6d70af0",
-    "UnitId": "68357c256d966c2c148e2ce0",
-    "NewUnitId": "68357c256d966c2c148e2ce0_pegasus"
-  },
-  {
-    "OptionId": "de4cfb24-6468-4e1c-9f7d-5a7a2d26315c",
-    "UnitId": "68357c256d966c2c148e2ce0",
-    "NewUnitId": "68357c256d966c2c148e2ce0_demigryph"
-  },
-  {
-    "OptionId": "f9c538e6-821a-4476-80a1-ef94d660c38b",
-    "UnitId": "68357c276d966c2c148e9c76",
-    "NewUnitId": "68357c276d966c2c148e9c76_barded_warhorse"
-  },
-  {
-    "OptionId": "bb999105-c4a0-4921-8da0-3b8aa6d70af0",
-    "UnitId": "68357c276d966c2c148e9c76",
-    "NewUnitId": "68357c276d966c2c148e9c76_pegasus"
-  },
-  {
-    "OptionId": "de4cfb24-6468-4e1c-9f7d-5a7a2d26315c",
-    "UnitId": "68357c276d966c2c148e9c76",
-    "NewUnitId": "68357c276d966c2c148e9c76_demigryph"
-  },
-  {
-    "OptionId": "f9c538e6-821a-4476-80a1-ef94d660c38b",
-    "UnitId": "68357c286d966c2c148f1f4b",
-    "NewUnitId": "68357c286d966c2c148f1f4b_barded_warhorse"
-  },
-  {
-    "OptionId": "b1cf793a-0481-4923-a157-df29c1468212",
-    "UnitId": "68357c286d966c2c148f1f4b",
-    "NewUnitId": "68357c286d966c2c148f1f4b_empire_warhorse"
-  },
-  {
-    "OptionId": "f9c538e6-821a-4476-80a1-ef94d660c38b",
-    "UnitId": "68357c296d966c2c148f6d2d",
-    "NewUnitId": "68357c296d966c2c148f6d2d_barded_warhorse"
-  },
-  {
-    "OptionId": "b1cf793a-0481-4923-a157-df29c1468212",
-    "UnitId": "68357c296d966c2c148f6d2d",
-    "NewUnitId": "68357c296d966c2c148f6d2d_empire_warhorse"
-  },
-  {
-    "OptionId": "446511ed-976c-454a-9751-86cefa901df3",
-    "UnitId": "68357c296d966c2c148f6d2d",
-    "NewUnitId": "68357c296d966c2c148f6d2d_war_altar_of_sigmar"
-  },
-  {
-    "OptionId": "b1cf793a-0481-4923-a157-df29c1468212",
-    "UnitId": "68357c2b6d966c2c148fd548",
-    "NewUnitId": "68357c2b6d966c2c148fd548_empire_warhorse"
-  },
-  {
-    "OptionId": "bb999105-c4a0-4921-8da0-3b8aa6d70af0",
-    "UnitId": "68357c2b6d966c2c148fd548",
-    "NewUnitId": "68357c2b6d966c2c148fd548_pegasus"
-  },
-  {
-    "OptionId": "b1cf793a-0481-4923-a157-df29c1468212",
-    "UnitId": "68357c2c6d966c2c149026d2",
-    "NewUnitId": "68357c2c6d966c2c149026d2_empire_warhorse"
-  },
-  {
-    "OptionId": "bb999105-c4a0-4921-8da0-3b8aa6d70af0",
-    "UnitId": "68357c2c6d966c2c149026d2",
-    "NewUnitId": "68357c2c6d966c2c149026d2_pegasus"
-  },
-  {
-    "OptionId": "f9c538e6-821a-4476-80a1-ef94d660c38b",
-    "UnitId": "68357c2d6d966c2c1490785c",
-    "NewUnitId": "68357c2d6d966c2c1490785c_barded_warhorse"
-  },
-  {
-    "OptionId": "b1cf793a-0481-4923-a157-df29c1468212",
-    "UnitId": "68357c2d6d966c2c1490785c",
-    "NewUnitId": "68357c2d6d966c2c1490785c_empire_warhorse"
   },
   {
     "OptionId": "f9c538e6-821a-4476-80a1-ef94d660c38b",
@@ -10008,216 +7620,6 @@
     "OptionId": "b1cf793a-0481-4923-a157-df29c1468212",
     "UnitId": "68357c2e6d966c2c1490c62c",
     "NewUnitId": "68357c2e6d966c2c1490c62c_empire_warhorse"
-  },
-  {
-    "OptionId": "b1cf793a-0481-4923-a157-df29c1468212",
-    "UnitId": "68357c2e6d966c2c149113fc",
-    "NewUnitId": "68357c2e6d966c2c149113fc_empire_warhorse"
-  },
-  {
-    "OptionId": "bb999105-c4a0-4921-8da0-3b8aa6d70af0",
-    "UnitId": "68357c2e6d966c2c149113fc",
-    "NewUnitId": "68357c2e6d966c2c149113fc_pegasus"
-  },
-  {
-    "OptionId": "b1cf793a-0481-4923-a157-df29c1468212",
-    "UnitId": "68357c2f6d966c2c149161f0",
-    "NewUnitId": "68357c2f6d966c2c149161f0_empire_warhorse"
-  },
-  {
-    "OptionId": "bb999105-c4a0-4921-8da0-3b8aa6d70af0",
-    "UnitId": "68357c2f6d966c2c149161f0",
-    "NewUnitId": "68357c2f6d966c2c149161f0_pegasus"
-  },
-  {
-    "OptionId": "f74f1c88-3967-47b2-b238-9c1231235aa8",
-    "UnitId": "68357c2f6d966c2c149161f0",
-    "NewUnitId": "68357c2f6d966c2c149161f0_imperial_griffon"
-  },
-  {
-    "OptionId": "champion_marksman",
-    "UnitId": "68357c316d966c2c1491cefc",
-    "NewProfileId": "68357c316d966c2c1491e2a3"
-  },
-  {
-    "OptionId": "champion_preceptor",
-    "UnitId": "68357c316d966c2c1491f634",
-    "NewProfileId": "68357c326d966c2c14921234"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c316d966c2c1491f634"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c316d966c2c1491f634"
-  },
-  {
-    "OptionId": "champion_militia_leader",
-    "UnitId": "68357c326d966c2c149265cc",
-    "NewProfileId": "68357c336d966c2c14927981"
-  },
-  {
-    "OptionId": "champion_inner_circle_preceptor",
-    "UnitId": "68357c336d966c2c14928d0a",
-    "NewProfileId": "68357c336d966c2c1492a8ec"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c336d966c2c14928d0a"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c336d966c2c14928d0a"
-  },
-  {
-    "OptionId": "champion_demigryph_preceptor",
-    "UnitId": "68357c346d966c2c1492fc5a",
-    "NewProfileId": "68357c356d966c2c14931838"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c346d966c2c1492fc5a"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c346d966c2c1492fc5a"
-  },
-  {
-    "OptionId": "champion_inner_circle_preceptor",
-    "UnitId": "68357c366d966c2c14937f3e",
-    "NewProfileId": "68357c366d966c2c14939b1e"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c366d966c2c14937f3e"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c366d966c2c14937f3e"
-  },
-  {
-    "OptionId": "champion_sergeant",
-    "UnitId": "68357c376d966c2c1494022e",
-    "NewProfileId": "68357c376d966c2c14941622"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c376d966c2c1494022e"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c376d966c2c1494022e"
-  },
-  {
-    "OptionId": "champion_sergeant",
-    "UnitId": "68357c386d966c2c14945196",
-    "NewProfileId": "68357c386d966c2c14946555"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c386d966c2c14945196"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c386d966c2c14945196"
-  },
-  {
-    "OptionId": "champion_first_knight",
-    "UnitId": "68357c396d966c2c1494a04a",
-    "NewProfileId": "68357c396d966c2c1494b59d"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c396d966c2c1494a04a"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c396d966c2c1494a04a"
-  },
-  {
-    "OptionId": "champion_prophet_of_doom",
-    "UnitId": "68357c3a6d966c2c1494f542",
-    "NewProfileId": "68357c3a6d966c2c149508e5"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c3a6d966c2c1494f542"
-  },
-  {
-    "OptionId": "champion_veteran",
-    "UnitId": "68357c3b6d966c2c14953001",
-    "NewProfileId": "68357c3b6d966c2c149543cb"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c3b6d966c2c14953001"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357c3b6d966c2c14956b3d",
-    "NewProfileId": "68357c3c6d966c2c14958279"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c3b6d966c2c14956b3d"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c3b6d966c2c14956b3d"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c3d6d966c2c1495ea35"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c3d6d966c2c1495ea35"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c3e6d966c2c149659a5"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c3e6d966c2c149659a5"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357c3f6d966c2c1496a9b9",
-    "NewProfileId": "68357c3f6d966c2c1496bd9a"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c406d966c2c1496d13b"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c406d966c2c1496d13b"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c416d966c2c1497407b"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c416d966c2c1497407b"
-  },
-  {
-    "OptionId": "d21c1fc9-976b-410f-b2d6-634c0beab7b1",
-    "UnitId": "68357c296d966c2c148f6d2d"
-  },
-  {
-    "OptionId": "4abe0918-c2bd-4b4c-9271-10d973af4434",
-    "UnitId": "68357c296d966c2c148f6d2d"
-  },
-  {
-    "OptionId": "13a0b9de-9000-47c5-9859-2b2bedecb40c",
-    "UnitId": "68357c296d966c2c148f6d2d"
-  },
-  {
-    "OptionId": "95f3ea05-ee26-4fb3-8b1f-8bf9f1782a83",
-    "UnitId": "68357c296d966c2c148f6d2d"
   },
   {
     "OptionId": "d21c1fc9-976b-410f-b2d6-634c0beab7b1",
@@ -10439,56 +7841,9 @@
     "UnitId": "68357c566d966c2c149e88bb"
   },
   {
-    "OptionId": "champion_tomb_captain",
-    "UnitId": "68357c586d966c2c149f43e5",
-    "NewProfileId": "68357c596d966c2c149f6ae1"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c586d966c2c149f43e5"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c586d966c2c149f43e5"
-  },
-  {
     "OptionId": "champion_ancient",
     "UnitId": "68357c5a6d966c2c149ffebe",
     "NewProfileId": "68357c5a6d966c2c14a01dda"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357c5c6d966c2c14a0b91b",
-    "NewProfileId": "68357c5d6d966c2c14a0dbd1"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c5c6d966c2c14a0b91b"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c5c6d966c2c14a0b91b"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c5e6d966c2c14a17cef"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c5e6d966c2c14a17cef"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357c606d966c2c14a1faeb",
-    "NewProfileId": "68357c606d966c2c14a21a46"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c616d966c2c14a23961"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c616d966c2c14a23961"
   },
   {
     "OptionId": "535accd7-f81c-45bd-9ca3-024ba8f6b9c9",
@@ -10539,10 +7894,6 @@
     "UnitId": "68357c526d966c2c149cfa61"
   },
   {
-    "OptionId": "0886a535-9f2e-4953-92cc-6948af2b1a24",
-    "UnitId": "68357c586d966c2c149f43e5"
-  },
-  {
     "OptionId": "d21c1fc9-976b-410f-b2d6-634c0beab7b1",
     "UnitId": "68357c486d966c2c149963a8"
   },
@@ -10589,10 +7940,6 @@
   {
     "OptionId": "95f3ea05-ee26-4fb3-8b1f-8bf9f1782a83",
     "UnitId": "68357c4a6d966c2c149a20c5"
-  },
-  {
-    "OptionId": "8c53e34c-f79c-4268-9b1e-43683f533e73",
-    "UnitId": "68357c5a6d966c2c149ffebe"
   },
   {
     "OptionId": "67ca1319-33ac-4385-9afd-26aeb0564826",
@@ -10875,182 +8222,9 @@
     "UnitId": "68357c4a6d966c2c149a20c5_barded_skeletal_steed"
   },
   {
-    "OptionId": "27694726-0567-4030-9238-36d038348626",
-    "UnitId": "68357c636d966c2c14a2bccd",
-    "NewUnitId": "68357c636d966c2c14a2bccd_skeletal_steed"
-  },
-  {
-    "OptionId": "535accd7-f81c-45bd-9ca3-024ba8f6b9c9",
-    "UnitId": "68357c636d966c2c14a2bccd",
-    "NewUnitId": "68357c636d966c2c14a2bccd_necrolith_bone_dragon"
-  },
-  {
-    "OptionId": "option_1765312207962",
-    "UnitId": "68357c636d966c2c14a2bccd",
-    "NewUnitId": "68357c636d966c2c14a2bccd_barded_skeletal_steed"
-  },
-  {
-    "OptionId": "27694726-0567-4030-9238-36d038348626",
-    "UnitId": "68357c646d966c2c14a3110c",
-    "NewUnitId": "68357c646d966c2c14a3110c_skeletal_steed"
-  },
-  {
-    "OptionId": "option_1765312207962",
-    "UnitId": "68357c646d966c2c14a3110c",
-    "NewUnitId": "68357c646d966c2c14a3110c_barded_skeletal_steed"
-  },
-  {
-    "OptionId": "27694726-0567-4030-9238-36d038348626",
-    "UnitId": "68357c656d966c2c14a36702",
-    "NewUnitId": "68357c656d966c2c14a36702_skeletal_steed"
-  },
-  {
-    "OptionId": "f96346e8-da1c-4a82-ba7a-e8629f2560ef",
-    "UnitId": "68357c656d966c2c14a36702",
-    "NewUnitId": "68357c656d966c2c14a36702_skeleton_chariot"
-  },
-  {
-    "OptionId": "option_1765312207962",
-    "UnitId": "68357c656d966c2c14a36702",
-    "NewUnitId": "68357c656d966c2c14a36702_barded_skeletal_steed"
-  },
-  {
-    "OptionId": "champion_master_of_arrows",
-    "UnitId": "68357c676d966c2c14a3cc64",
-    "NewProfileId": "68357c676d966c2c14a3e0fc"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c676d966c2c14a3cc64"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c676d966c2c14a3cc64"
-  },
-  {
-    "OptionId": "champion_master_of_horse",
-    "UnitId": "68357c686d966c2c14a41e90",
-    "NewProfileId": "68357c686d966c2c14a43337"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c686d966c2c14a41e90"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c686d966c2c14a41e90"
-  },
-  {
-    "OptionId": "champion_master_of_horse",
-    "UnitId": "68357c696d966c2c14a47100",
-    "NewProfileId": "68357c696d966c2c14a48beb"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c696d966c2c14a47100"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c696d966c2c14a47100"
-  },
-  {
-    "OptionId": "champion_master_of_arms",
-    "UnitId": "68357c6a6d966c2c14a4f101",
-    "NewProfileId": "68357c6b6d966c2c14a50bd2"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c6a6d966c2c14a4f101"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c6a6d966c2c14a4f101"
-  },
-  {
-    "OptionId": "champion_ancient",
-    "UnitId": "68357c6c6d966c2c14a57092",
-    "NewProfileId": "68357c6c6d966c2c14a58522"
-  },
-  {
-    "OptionId": "champion_master_charioteer",
-    "UnitId": "68357c6e6d966c2c14a60005",
-    "NewProfileId": "68357c6e6d966c2c14a61c8a"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c6e6d966c2c14a60005"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c6e6d966c2c14a60005"
-  },
-  {
-    "OptionId": "champion_ancient",
-    "UnitId": "68357c706d966c2c14a69ae0",
-    "NewProfileId": "68357c706d966c2c14a6af6e"
-  },
-  {
     "OptionId": "champion_venerable_ancient",
     "UnitId": "68357c716d966c2c14a6c3e8",
     "NewProfileId": "68357c716d966c2c14a6d87a"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357c726d966c2c14a73ef7",
-    "NewProfileId": "68357c736d966c2c14a7571f"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c726d966c2c14a73ef7"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c726d966c2c14a73ef7"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c746d966c2c14a7c377"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c746d966c2c14a7c377"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357c756d966c2c14a8173b",
-    "NewProfileId": "68357c756d966c2c14a82c08"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c766d966c2c14a84095"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c766d966c2c14a84095"
-  },
-  {
-    "OptionId": "0579fc66-6ce7-4169-8a3c-b33f8f714276",
-    "UnitId": "68357c646d966c2c14a3110c"
-  },
-  {
-    "OptionId": "d21c1fc9-976b-410f-b2d6-634c0beab7b1",
-    "UnitId": "68357c656d966c2c14a36702"
-  },
-  {
-    "OptionId": "e4ba8de4-c0b4-4cc6-a567-c1220337a3a0",
-    "UnitId": "68357c656d966c2c14a36702"
-  },
-  {
-    "OptionId": "13a0b9de-9000-47c5-9859-2b2bedecb40c",
-    "UnitId": "68357c656d966c2c14a36702"
-  },
-  {
-    "OptionId": "0886a535-9f2e-4953-92cc-6948af2b1a24",
-    "UnitId": "68357c656d966c2c14a36702"
-  },
-  {
-    "OptionId": "95f3ea05-ee26-4fb3-8b1f-8bf9f1782a83",
-    "UnitId": "68357c656d966c2c14a36702"
   },
   {
     "OptionId": "0579fc66-6ce7-4169-8a3c-b33f8f714276",
@@ -11121,84 +8295,6 @@
     "UnitId": "68357c656d966c2c14a36702_barded_skeletal_steed"
   },
   {
-    "OptionId": "27694726-0567-4030-9238-36d038348626",
-    "UnitId": "68357c786d966c2c14a8b7f1",
-    "NewUnitId": "68357c786d966c2c14a8b7f1_skeletal_steed"
-  },
-  {
-    "OptionId": "option_1765312207962",
-    "UnitId": "68357c786d966c2c14a8b7f1",
-    "NewUnitId": "68357c786d966c2c14a8b7f1_barded_skeletal_steed"
-  },
-  {
-    "OptionId": "27694726-0567-4030-9238-36d038348626",
-    "UnitId": "68357c796d966c2c14a8e8cc",
-    "NewUnitId": "68357c796d966c2c14a8e8cc_skeletal_steed"
-  },
-  {
-    "OptionId": "f96346e8-da1c-4a82-ba7a-e8629f2560ef",
-    "UnitId": "68357c796d966c2c14a8e8cc",
-    "NewUnitId": "68357c796d966c2c14a8e8cc_skeleton_chariot"
-  },
-  {
-    "OptionId": "option_1765312207962",
-    "UnitId": "68357c796d966c2c14a8e8cc",
-    "NewUnitId": "68357c796d966c2c14a8e8cc_barded_skeletal_steed"
-  },
-  {
-    "OptionId": "27694726-0567-4030-9238-36d038348626",
-    "UnitId": "68357c7a6d966c2c14a92ebd",
-    "NewUnitId": "68357c7a6d966c2c14a92ebd_skeletal_steed"
-  },
-  {
-    "OptionId": "f96346e8-da1c-4a82-ba7a-e8629f2560ef",
-    "UnitId": "68357c7a6d966c2c14a92ebd",
-    "NewUnitId": "68357c7a6d966c2c14a92ebd_skeleton_chariot"
-  },
-  {
-    "OptionId": "535accd7-f81c-45bd-9ca3-024ba8f6b9c9",
-    "UnitId": "68357c7a6d966c2c14a92ebd",
-    "NewUnitId": "68357c7a6d966c2c14a92ebd_necrolith_bone_dragon"
-  },
-  {
-    "OptionId": "2cadd509-e671-4e65-8ec0-348f75db0558",
-    "UnitId": "68357c7a6d966c2c14a92ebd",
-    "NewUnitId": "68357c7a6d966c2c14a92ebd_khemrian_warsphinx"
-  },
-  {
-    "OptionId": "option_1765312207962",
-    "UnitId": "68357c7a6d966c2c14a92ebd",
-    "NewUnitId": "68357c7a6d966c2c14a92ebd_barded_skeletal_steed"
-  },
-  {
-    "OptionId": "27694726-0567-4030-9238-36d038348626",
-    "UnitId": "68357c7b6d966c2c14a99ce3",
-    "NewUnitId": "68357c7b6d966c2c14a99ce3_skeletal_steed"
-  },
-  {
-    "OptionId": "f96346e8-da1c-4a82-ba7a-e8629f2560ef",
-    "UnitId": "68357c7b6d966c2c14a99ce3",
-    "NewUnitId": "68357c7b6d966c2c14a99ce3_skeleton_chariot"
-  },
-  {
-    "OptionId": "option_1765312207962",
-    "UnitId": "68357c7b6d966c2c14a99ce3",
-    "NewUnitId": "68357c7b6d966c2c14a99ce3_barded_skeletal_steed"
-  },
-  {
-    "OptionId": "champion_master_of_arrows",
-    "UnitId": "68357c7c6d966c2c14a9de24",
-    "NewProfileId": "68357c7d6d966c2c14a9ed86"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c7c6d966c2c14a9de24"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c7c6d966c2c14a9de24"
-  },
-  {
     "OptionId": "champion_master_of_horse",
     "UnitId": "68357c7d6d966c2c14aa1b78",
     "NewProfileId": "68357c7d6d966c2c14aa1b98c"
@@ -11210,19 +8306,6 @@
   {
     "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
     "UnitId": "68357c7d6d966c2c14aa1b78"
-  },
-  {
-    "OptionId": "champion_master_charioteer",
-    "UnitId": "68357c7e6d966c2c14aa5a32",
-    "NewProfileId": "68357c7e6d966c2c14aa7183"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c7e6d966c2c14aa5a32"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c7e6d966c2c14aa5a32"
   },
   {
     "OptionId": "champion_master_of_arms",
@@ -11240,128 +8323,16 @@
   },
   {
     "OptionId": "champion_tomb_captain",
-    "UnitId": "68357c806d966c2c14aaf59a",
-    "NewProfileId": "68357c806d966c2c14ab0cd6"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c806d966c2c14aaf59a"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c806d966c2c14aaf59a"
-  },
-  {
-    "OptionId": "champion_tomb_captain",
-    "UnitId": "68357c816d966c2c14ab5256",
+    "UnitId": "68357c866d966c2c14acc537",
     "NewProfileId": "68357c826d966c2c14ab6997"
   },
   {
     "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c816d966c2c14ab5256"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c816d966c2c14ab5256"
-  },
-  {
-    "OptionId": "champion_necropolis_captain",
-    "UnitId": "68357c836d966c2c14abbe98",
-    "NewProfileId": "68357c836d966c2c14abd5ef"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c836d966c2c14abbe98"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c836d966c2c14abbe98"
-  },
-  {
-    "OptionId": "champion_master_of_horse",
-    "UnitId": "68357c846d966c2c14ac1b98",
-    "NewProfileId": "68357c846d966c2c14ac2b09"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c846d966c2c14ac1b98"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c846d966c2c14ac1b98"
-  },
-  {
-    "OptionId": "champion_tomb_captain",
-    "UnitId": "68357c856d966c2c14ac6883",
-    "NewProfileId": "68357c856d966c2c14ac7fbb"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c856d966c2c14ac6883"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c856d966c2c14ac6883"
-  },
-  {
-    "OptionId": "champion_tomb_captain",
-    "UnitId": "68357c866d966c2c14acc537",
-    "NewProfileId": "68357c866d966c2c14acdc74"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
     "UnitId": "68357c866d966c2c14acc537"
   },
   {
     "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
     "UnitId": "68357c866d966c2c14acc537"
-  },
-  {
-    "OptionId": "champion_ancient",
-    "UnitId": "68357c876d966c2c14ad3154",
-    "NewProfileId": "68357c886d966c2c14ad40ac"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357c886d966c2c14ad5f42",
-    "NewProfileId": "68357c886d966c2c14ad7234"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c886d966c2c14ad5f42"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c886d966c2c14ad5f42"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c8a6d966c2c14adc47e"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c8a6d966c2c14adc47e"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357c8b6d966c2c14ae036a",
-    "NewProfileId": "68357c8b6d966c2c14ae1301"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c8b6d966c2c14ae2258"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c8b6d966c2c14ae2258"
-  },
-  {
-    "OptionId": "0579fc66-6ce7-4169-8a3c-b33f8f714276",
-    "UnitId": "68357c786d966c2c14a8b7f1"
-  },
-  {
-    "OptionId": "95f3ea05-ee26-4fb3-8b1f-8bf9f1782a83",
-    "UnitId": "68357c7b6d966c2c14a99ce3"
   },
   {
     "OptionId": "0579fc66-6ce7-4169-8a3c-b33f8f714276",
@@ -11449,19 +8420,6 @@
     "NewUnitId": "68357c986d966c2c14b0341a_skeletal_steed"
   },
   {
-    "OptionId": "champion_hell_knight",
-    "UnitId": "68357c9a6d966c2c14b0904c",
-    "NewProfileId": "68357c9a6d966c2c14b09abc"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c9a6d966c2c14b0904c"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c9a6d966c2c14b0904c"
-  },
-  {
     "OptionId": "champion_crypt_ghast",
     "UnitId": "68357c9a6d966c2c14b0b9c8",
     "NewProfileId": "68357c9a6d966c2c14b0bc30"
@@ -11470,19 +8428,6 @@
     "OptionId": "champion_doom_wolf",
     "UnitId": "68357c9b6d966c2c14b0be86",
     "NewProfileId": "68357c9b6d966c2c14b0c0f0"
-  },
-  {
-    "OptionId": "champion_seneschal",
-    "UnitId": "68357c9b6d966c2c14b0c346",
-    "NewProfileId": "68357c9b6d966c2c14b0cda3"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357c9b6d966c2c14b0c346"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357c9b6d966c2c14b0c346"
   },
   {
     "OptionId": "champion_skeleton_champion",
@@ -11508,7 +8453,7 @@
   {
     "OptionId": "champion_hell_knight",
     "UnitId": "68357c9c6d966c2c14b0fdaf",
-    "NewProfileId": "68357c9c6d966c2c14b1081f"
+    "NewProfileId": "68357c9a6d966c2c14b09abc"
   },
   {
     "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
@@ -11538,11 +8483,6 @@
     "NewUnitId": ""
   },
   {
-    "OptionId": "champion_vargoyle",
-    "UnitId": "68357c9f6d966c2c14b15ef9",
-    "NewProfileId": "68357c9f6d966c2c14b1616b"
-  },
-  {
     "OptionId": "champion_kastellan",
     "UnitId": "68357c9f6d966c2c14b16630",
     "NewProfileId": "68357c9f6d966c2c14b170cb"
@@ -11563,73 +8503,7 @@
   {
     "OptionId": "champion_vargoyle",
     "UnitId": "68357ca06d966c2c14b19798",
-    "NewProfileId": "68357ca06d966c2c14b19a08"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357ca16d966c2c14b19ec8",
-    "NewProfileId": "68357ca16d966c2c14b1a4da"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357ca16d966c2c14b19ec8"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357ca16d966c2c14b19ec8"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357ca26d966c2c14b1b6c4"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357ca26d966c2c14b1b6c4"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357ca26d966c2c14b1c230",
-    "NewProfileId": "68357ca26d966c2c14b1c4e7"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357ca36d966c2c14b1c75e"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357ca36d966c2c14b1c75e"
-  },
-  {
-    "OptionId": "f5035e15-90a6-457b-9504-083596662c84",
-    "UnitId": "68357c9a6d966c2c14b0904c"
-  },
-  {
-    "OptionId": "ccfd53b6-70e2-4f32-b222-4665d04a0535",
-    "UnitId": "68357c9f6d966c2c14b16630"
-  },
-  {
-    "OptionId": "b6b4af18-c825-4028-85a7-dd99f1a05936",
-    "UnitId": "68357c9a6d966c2c14b0b9c8"
-  },
-  {
-    "OptionId": "0daaada3-a95e-43bb-a2c6-27bc6bc2af3f",
-    "UnitId": "68357c9d6d966c2c14b129c6"
-  },
-  {
-    "OptionId": "f6d593d4-c172-453b-bcb2-eedae8551644",
-    "UnitId": "68357c9b6d966c2c14b0be86"
-  },
-  {
-    "OptionId": "e23d4df3-30e9-4e44-b330-89571fe54ac9",
-    "UnitId": "68357ca06d966c2c14b19044"
-  },
-  {
-    "OptionId": "b05e56ba-228c-424e-99c0-da30813bcadd",
-    "UnitId": "68357c9c6d966c2c14b0ec7e"
-  },
-  {
-    "OptionId": "7fc9401b-2faf-4f2c-b4ef-cbbacfafff82",
-    "UnitId": "68357c9f6d966c2c14b15ef9"
+    "NewProfileId": "68357c9f6d966c2c14b1616b"
   },
   {
     "OptionId": "1ab47282-6d3f-4c7a-a02b-76f0c8159cab",
@@ -11762,7 +8636,7 @@
     "NewUnitId": "68357ca96d966c2c14b2c4b9_chaos_dragon"
   },
   {
-    "OptionId": "champion_champion",
+    "OptionId": "4126da1c-ab6d-4098-bb01-785a753380af",
     "UnitId": "68357cab6d966c2c14b30129",
     "NewProfileId": "68357cab6d966c2c14b30b2e"
   },
@@ -11788,12 +8662,7 @@
     "UnitId": "68357cab6d966c2c14b328ed"
   },
   {
-    "OptionId": "56e8abe4-005c-429f-b75a-houndhandler",
-    "UnitId": "68357cac6d966c2c14b33189",
-    "NewProfileId": "68357cab6d966c2c14b328fhandler"
-  },
-  {
-    "OptionId": "champion_champion",
+    "OptionId": "4126da1c-ab6d-4098-bb01-785a753380af",
     "UnitId": "68357cac6d966c2c14b3338d",
     "NewProfileId": "68357cac6d966c2c14b33d73"
   },
@@ -11819,20 +8688,7 @@
     "UnitId": "68357cad6d966c2c14b35cf0"
   },
   {
-    "OptionId": "champion_champion",
-    "UnitId": "68357cad6d966c2c14b367dd",
-    "NewProfileId": "68357cad6d966c2c14b369f2"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357cad6d966c2c14b367dd"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357cad6d966c2c14b367dd"
-  },
-  {
-    "OptionId": "champion_champion",
+    "OptionId": "4126da1c-ab6d-4098-bb01-785a753380af",
     "UnitId": "68357cae6d966c2c14b375ee",
     "NewProfileId": "68357cae6d966c2c14b37ffc"
   },
@@ -11845,7 +8701,7 @@
     "UnitId": "68357cae6d966c2c14b375ee"
   },
   {
-    "OptionId": "champion_champion",
+    "OptionId": "4126da1c-ab6d-4098-bb01-785a753380af",
     "UnitId": "68357caf6d966c2c14b39dd6",
     "NewProfileId": "68357caf6d966c2c14b3a7c5"
   },
@@ -11856,24 +8712,6 @@
   {
     "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
     "UnitId": "68357caf6d966c2c14b39dd6"
-  },
-  {
-    "OptionId": "champion_shartak",
-    "UnitId": "68357cb06d966c2c14b3c56a",
-    "NewProfileId": "68357cb06d966c2c14b3cdc8"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357cb16d966c2c14b3e84a",
-    "NewProfileId": "68357cb16d966c2c14b3ede4"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357cb16d966c2c14b3e84a"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357cb16d966c2c14b3e84a"
   },
   {
     "OptionId": "d21c1fc9-976b-410f-b2d6-634c0beab7b1",
@@ -11945,22 +8783,6 @@
   },
   {
     "OptionId": "d21c1fc9-976b-410f-b2d6-634c0beab7b1",
-    "UnitId": "68357cad6d966c2c14b367dd"
-  },
-  {
-    "OptionId": "13a0b9de-9000-47c5-9859-2b2bedecb40c",
-    "UnitId": "68357cad6d966c2c14b367dd"
-  },
-  {
-    "OptionId": "d21c1fc9-976b-410f-b2d6-634c0beab7b1",
-    "UnitId": "68357cae6d966c2c14b371f8"
-  },
-  {
-    "OptionId": "13a0b9de-9000-47c5-9859-2b2bedecb40c",
-    "UnitId": "68357cae6d966c2c14b371f8"
-  },
-  {
-    "OptionId": "d21c1fc9-976b-410f-b2d6-634c0beab7b1",
     "UnitId": "68357cac6d966c2c14b3338d"
   },
   {
@@ -11994,18 +8816,6 @@
   {
     "OptionId": "95f3ea05-ee26-4fb3-8b1f-8bf9f1782a83",
     "UnitId": "68357caf6d966c2c14b39dd6"
-  },
-  {
-    "OptionId": "d21c1fc9-976b-410f-b2d6-634c0beab7b1",
-    "UnitId": "68357cb06d966c2c14b3c56a"
-  },
-  {
-    "OptionId": "13a0b9de-9000-47c5-9859-2b2bedecb40c",
-    "UnitId": "68357cb06d966c2c14b3c56a"
-  },
-  {
-    "OptionId": "0886a535-9f2e-4953-92cc-6948af2b1a24",
-    "UnitId": "68357cb06d966c2c14b3c56a"
   },
   {
     "OptionId": "d21c1fc9-976b-410f-b2d6-634c0beab7b1",
@@ -12044,7 +8854,7 @@
     "UnitId": "68357cad6d966c2c14b35cf0"
   },
   {
-    "OptionId": "64090588-2fe1-4ae0-b0cd-23542be77b40",
+    "OptionId": "9998620a-7ff2-4bd6-9b7e-15aa598fb685",
     "UnitId": "68357cad6d966c2c14b35cf0"
   },
   {
@@ -12537,26 +9347,6 @@
   },
   {
     "OptionId": "1ab47282-6d3f-4c7a-a02b-76f0c8159cab",
-    "UnitId": "68357cb46d966c2c14b416b0",
-    "NewUnitId": "68357cb46d966c2c14b416b0_chaos_chariot"
-  },
-  {
-    "OptionId": "99283ab8-ced5-4dd0-9048-f896bfffca68",
-    "UnitId": "68357cb46d966c2c14b416b0",
-    "NewUnitId": "68357cb46d966c2c14b416b0_chaos_steed"
-  },
-  {
-    "OptionId": "62cb1aa8-d55d-481f-a8ca-57396cc0910f",
-    "UnitId": "68357cb46d966c2c14b416b0",
-    "NewUnitId": "68357cb46d966c2c14b416b0_gorebeast_chariot"
-  },
-  {
-    "OptionId": "c8d5b619-d94f-457b-b591-534101014bce",
-    "UnitId": "68357cb46d966c2c14b416b0",
-    "NewUnitId": "68357cb46d966c2c14b416b0_chosen_chaos_chariot"
-  },
-  {
-    "OptionId": "1ab47282-6d3f-4c7a-a02b-76f0c8159cab",
     "UnitId": "68357cb56d966c2c14b4519f",
     "NewUnitId": "68357cb56d966c2c14b4519f_chaos_chariot"
   },
@@ -12589,41 +9379,6 @@
     "OptionId": "c8d5b619-d94f-457b-b591-534101014bce",
     "UnitId": "68357cb56d966c2c14b4519f",
     "NewUnitId": "68357cb56d966c2c14b4519f_chosen_chaos_chariot"
-  },
-  {
-    "OptionId": "1ab47282-6d3f-4c7a-a02b-76f0c8159cab",
-    "UnitId": "68357cb76d966c2c14b4ad4a",
-    "NewUnitId": "68357cb76d966c2c14b4ad4a_chaos_chariot"
-  },
-  {
-    "OptionId": "99283ab8-ced5-4dd0-9048-f896bfffca68",
-    "UnitId": "68357cb76d966c2c14b4ad4a",
-    "NewUnitId": "68357cb76d966c2c14b4ad4a_chaos_steed"
-  },
-  {
-    "OptionId": "321f047a-4e49-4408-8a38-ba4b5ac434dd",
-    "UnitId": "68357cb76d966c2c14b4ad4a",
-    "NewUnitId": "68357cb76d966c2c14b4ad4a_daemonic_mount"
-  },
-  {
-    "OptionId": "62cb1aa8-d55d-481f-a8ca-57396cc0910f",
-    "UnitId": "68357cb76d966c2c14b4ad4a",
-    "NewUnitId": "68357cb76d966c2c14b4ad4a_gorebeast_chariot"
-  },
-  {
-    "OptionId": "c8d5b619-d94f-457b-b591-534101014bce",
-    "UnitId": "68357cb76d966c2c14b4ad4a",
-    "NewUnitId": "68357cb76d966c2c14b4ad4a_chosen_chaos_chariot"
-  },
-  {
-    "OptionId": "918e46d2-d0f7-4a15-acf6-4ee7f3e319eb",
-    "UnitId": "68357cb76d966c2c14b4ad4a",
-    "NewUnitId": "68357cb76d966c2c14b4ad4a_manticore"
-  },
-  {
-    "OptionId": "0759559f-8ced-4a7c-a407-42bdf5460dab",
-    "UnitId": "68357cb76d966c2c14b4ad4a",
-    "NewUnitId": "68357cb76d966c2c14b4ad4a_chaos_dragon"
   },
   {
     "OptionId": "1ab47282-6d3f-4c7a-a02b-76f0c8159cab",
@@ -12666,7 +9421,7 @@
     "NewUnitId": "68357cba6d966c2c14b51fa6_chaos_dragon"
   },
   {
-    "OptionId": "champion_champion",
+    "OptionId": "4126da1c-ab6d-4098-bb01-785a753380af",
     "UnitId": "68357cbb6d966c2c14b5651f",
     "NewProfileId": "68357cbc6d966c2c14b5702a"
   },
@@ -12679,25 +9434,7 @@
     "UnitId": "68357cbb6d966c2c14b5651f"
   },
   {
-    "OptionId": "56e8abe4-005c-429f-b75a-houndhandler",
-    "UnitId": "68357cbc6d966c2c14b590e7",
-    "NewProfileId": "68357cab6d966c2c14b328fhandler"
-  },
-  {
-    "OptionId": "champion_marauder_horsemaster",
-    "UnitId": "68357cbc6d966c2c14b593e7",
-    "NewProfileId": "68357cbd6d966c2c14b59736"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357cbc6d966c2c14b593e7"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357cbc6d966c2c14b593e7"
-  },
-  {
-    "OptionId": "champion_champion",
+    "OptionId": "4126da1c-ab6d-4098-bb01-785a753380af",
     "UnitId": "68357cbe6d966c2c14b5acc2",
     "NewProfileId": "68357cbe6d966c2c14b5b7d4"
   },
@@ -12710,207 +9447,14 @@
     "UnitId": "68357cbe6d966c2c14b5acc2"
   },
   {
-    "OptionId": "champion_shartak",
-    "UnitId": "68357cbe6d966c2c14b5d8aa",
-    "NewProfileId": "68357cbe6d966c2c14b5e204"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357cc06d966c2c14b60081",
-    "NewProfileId": "68357cc06d966c2c14b60717"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357cc06d966c2c14b60081"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357cc06d966c2c14b60081"
-  },
-  {
-    "OptionId": "champion_gorehoof",
-    "UnitId": "68357cc16d966c2c14b621c3",
-    "NewProfileId": "68357cc16d966c2c14b62b20"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357cc16d966c2c14b621c3"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357cc16d966c2c14b621c3"
-  },
-  {
     "UnitId": "units_1791480631666",
     "OptionId": "4126da1c-ab6d-4098-bb01-785a753380af",
-    "NewUnitId": "christophcarstensen/ToW-WDS",
     "NewProfileId": "muztjjqju8yj2"
-  },
-  {
-    "OptionId": "1ab47282-6d3f-4c7a-a02b-76f0c8159cab",
-    "UnitId": "68357cc46d966c2c14b66b0e",
-    "NewUnitId": "68357cc46d966c2c14b66b0e_chaos_chariot"
-  },
-  {
-    "OptionId": "99283ab8-ced5-4dd0-9048-f896bfffca68",
-    "UnitId": "68357cc46d966c2c14b66b0e",
-    "NewUnitId": "68357cc46d966c2c14b66b0e_chaos_steed"
-  },
-  {
-    "OptionId": "62cb1aa8-d55d-481f-a8ca-57396cc0910f",
-    "UnitId": "68357cc46d966c2c14b66b0e",
-    "NewUnitId": "68357cc46d966c2c14b66b0e_gorebeast_chariot"
-  },
-  {
-    "OptionId": "c8d5b619-d94f-457b-b591-534101014bce",
-    "UnitId": "68357cc46d966c2c14b66b0e",
-    "NewUnitId": "68357cc46d966c2c14b66b0e_chosen_chaos_chariot"
-  },
-  {
-    "OptionId": "1ab47282-6d3f-4c7a-a02b-76f0c8159cab",
-    "UnitId": "68357cc56d966c2c14b6a07a",
-    "NewUnitId": "68357cc56d966c2c14b6a07a_chaos_chariot"
-  },
-  {
-    "OptionId": "99283ab8-ced5-4dd0-9048-f896bfffca68",
-    "UnitId": "68357cc56d966c2c14b6a07a",
-    "NewUnitId": "68357cc56d966c2c14b6a07a_chaos_steed"
-  },
-  {
-    "OptionId": "918e46d2-d0f7-4a15-acf6-4ee7f3e319eb",
-    "UnitId": "68357cc56d966c2c14b6a07a",
-    "NewUnitId": "68357cc56d966c2c14b6a07a_manticore"
-  },
-  {
-    "OptionId": "321f047a-4e49-4408-8a38-ba4b5ac434dd",
-    "UnitId": "68357cc56d966c2c14b6a07a",
-    "NewUnitId": "68357cc56d966c2c14b6a07a_daemonic_mount"
-  },
-  {
-    "OptionId": "62cb1aa8-d55d-481f-a8ca-57396cc0910f",
-    "UnitId": "68357cc56d966c2c14b6a07a",
-    "NewUnitId": "68357cc56d966c2c14b6a07a_gorebeast_chariot"
-  },
-  {
-    "OptionId": "0759559f-8ced-4a7c-a407-42bdf5460dab",
-    "UnitId": "68357cc56d966c2c14b6a07a",
-    "NewUnitId": "68357cc56d966c2c14b6a07a_chaos_dragon"
-  },
-  {
-    "OptionId": "c8d5b619-d94f-457b-b591-534101014bce",
-    "UnitId": "68357cc56d966c2c14b6a07a",
-    "NewUnitId": "68357cc56d966c2c14b6a07a_chosen_chaos_chariot"
-  },
-  {
-    "OptionId": "1ab47282-6d3f-4c7a-a02b-76f0c8159cab",
-    "UnitId": "68357cc76d966c2c14b6f23a",
-    "NewUnitId": "68357cc76d966c2c14b6f23a_chaos_chariot"
-  },
-  {
-    "OptionId": "99283ab8-ced5-4dd0-9048-f896bfffca68",
-    "UnitId": "68357cc76d966c2c14b6f23a",
-    "NewUnitId": "68357cc76d966c2c14b6f23a_chaos_steed"
-  },
-  {
-    "OptionId": "321f047a-4e49-4408-8a38-ba4b5ac434dd",
-    "UnitId": "68357cc76d966c2c14b6f23a",
-    "NewUnitId": "68357cc76d966c2c14b6f23a_daemonic_mount"
-  },
-  {
-    "OptionId": "62cb1aa8-d55d-481f-a8ca-57396cc0910f",
-    "UnitId": "68357cc76d966c2c14b6f23a",
-    "NewUnitId": "68357cc76d966c2c14b6f23a_gorebeast_chariot"
-  },
-  {
-    "OptionId": "c8d5b619-d94f-457b-b591-534101014bce",
-    "UnitId": "68357cc76d966c2c14b6f23a",
-    "NewUnitId": "68357cc76d966c2c14b6f23a_chosen_chaos_chariot"
-  },
-  {
-    "OptionId": "918e46d2-d0f7-4a15-acf6-4ee7f3e319eb",
-    "UnitId": "68357cc76d966c2c14b6f23a",
-    "NewUnitId": "68357cc76d966c2c14b6f23a_manticore"
-  },
-  {
-    "OptionId": "0759559f-8ced-4a7c-a407-42bdf5460dab",
-    "UnitId": "68357cc76d966c2c14b6f23a",
-    "NewUnitId": "68357cc76d966c2c14b6f23a_chaos_dragon"
-  },
-  {
-    "OptionId": "1ab47282-6d3f-4c7a-a02b-76f0c8159cab",
-    "UnitId": "68357cc86d966c2c14b73248",
-    "NewUnitId": "68357cc86d966c2c14b73248_chaos_chariot"
-  },
-  {
-    "OptionId": "99283ab8-ced5-4dd0-9048-f896bfffca68",
-    "UnitId": "68357cc86d966c2c14b73248",
-    "NewUnitId": "68357cc86d966c2c14b73248_chaos_steed"
-  },
-  {
-    "OptionId": "321f047a-4e49-4408-8a38-ba4b5ac434dd",
-    "UnitId": "68357cc86d966c2c14b73248",
-    "NewUnitId": "68357cc86d966c2c14b73248_daemonic_mount"
   },
   {
     "OptionId": "cdc8a310-1e18-4032-93bd-fdba1d26becd",
     "UnitId": "68357cc96d966c2c14b759a8",
     "NewUnitId": "68357cc96d966c2c14b759a8_warhorse"
-  },
-  {
-    "OptionId": "1ab47282-6d3f-4c7a-a02b-76f0c8159cab",
-    "UnitId": "68357cc96d966c2c14b76d74",
-    "NewUnitId": "68357cc96d966c2c14b76d74_chaos_chariot"
-  },
-  {
-    "OptionId": "99283ab8-ced5-4dd0-9048-f896bfffca68",
-    "UnitId": "68357cc96d966c2c14b76d74",
-    "NewUnitId": "68357cc96d966c2c14b76d74_chaos_steed"
-  },
-  {
-    "OptionId": "918e46d2-d0f7-4a15-acf6-4ee7f3e319eb",
-    "UnitId": "68357cc96d966c2c14b76d74",
-    "NewUnitId": "68357cc96d966c2c14b76d74_manticore"
-  },
-  {
-    "OptionId": "321f047a-4e49-4408-8a38-ba4b5ac434dd",
-    "UnitId": "68357cc96d966c2c14b76d74",
-    "NewUnitId": "68357cc96d966c2c14b76d74_daemonic_mount"
-  },
-  {
-    "OptionId": "0759559f-8ced-4a7c-a407-42bdf5460dab",
-    "UnitId": "68357cc96d966c2c14b76d74",
-    "NewUnitId": "68357cc96d966c2c14b76d74_chaos_dragon"
-  },
-  {
-    "OptionId": "champion_marauder_chieftain",
-    "UnitId": "68357ccb6d966c2c14b7a930",
-    "NewProfileId": "68357ccb6d966c2c14b7ab46"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357ccb6d966c2c14b7a930"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357ccb6d966c2c14b7a930"
-  },
-  {
-    "OptionId": "56e8abe4-005c-429f-b75a-houndhandler",
-    "UnitId": "68357ccb6d966c2c14b7b164",
-    "NewProfileId": "68357cab6d966c2c14b328fhandler"
-  },
-  {
-    "OptionId": "champion_marauder_horsemaster",
-    "UnitId": "68357ccb6d966c2c14b7b34e",
-    "NewProfileId": "68357ccb6d966c2c14b7b57f"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357ccb6d966c2c14b7b34e"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357ccb6d966c2c14b7b34e"
   },
   {
     "OptionId": "champion_headtaker",
@@ -12924,19 +9468,6 @@
   {
     "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
     "UnitId": "68357ccc6d966c2c14b7bbc6"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357ccc6d966c2c14b7c746",
-    "NewProfileId": "68357ccd6d966c2c14b7d112"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357ccc6d966c2c14b7c746"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357ccc6d966c2c14b7c746"
   },
   {
     "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
@@ -12957,37 +9488,6 @@
     "NewProfileId": "68357cce6d966c2c14b815fdc"
   },
   {
-    "OptionId": "champion_champion",
-    "UnitId": "68357cce6d966c2c14b81b6d",
-    "NewProfileId": "68357ccf6d966c2c14b81d68"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357cce6d966c2c14b81b6d"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357cce6d966c2c14b81b6d"
-  },
-  {
-    "OptionId": "champion_shartak",
-    "UnitId": "68357ccf6d966c2c14b82d47",
-    "NewProfileId": "68357ccf6d966c2c14b8358b"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357cd06d966c2c14b83f9e",
-    "NewProfileId": "68357cd06d966c2c14b8451e"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357cd06d966c2c14b83f9e"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357cd06d966c2c14b83f9e"
-  },
-  {
     "OptionId": "champion_truehorn",
     "UnitId": "68357cd16d966c2c14b8542e",
     "NewProfileId": "68357cd16d966c2c14b85c66"
@@ -12999,19 +9499,6 @@
   {
     "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
     "UnitId": "68357cd16d966c2c14b8542e"
-  },
-  {
-    "OptionId": "champion_halfhorn",
-    "UnitId": "68357cd26d966c2c14b88938",
-    "NewProfileId": "68357cd36d966c2c14b88b32"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357cd26d966c2c14b88938"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357cd26d966c2c14b88938"
   },
   {
     "OptionId": "ae8bbb00-1fb2-42d1-aab3-421220accc55",
@@ -13164,19 +9651,6 @@
     "UnitId": "68357cdb6d966c2c14b9fa89"
   },
   {
-    "OptionId": "champion_lords_bowman",
-    "UnitId": "68357cdc6d966c2c14ba1e55",
-    "NewProfileId": "68357cdc6d966c2c14ba2711"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357cdc6d966c2c14ba1e55"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357cdc6d966c2c14ba1e55"
-  },
-  {
     "OptionId": "champion_handmaiden_of_the_thorn",
     "UnitId": "68357cdc6d966c2c14ba411d",
     "NewProfileId": "68357cdd6d966c2c14ba4b74"
@@ -13195,7 +9669,7 @@
     "NewProfileId": "68357cdd6d966c2c14ba6cea"
   },
   {
-    "OptionId": "champion_champion",
+    "OptionId": "4126da1c-ab6d-4098-bb01-785a753380af",
     "UnitId": "68357cdd6d966c2c14ba6f71",
     "NewProfileId": "68357cde6d966c2c14ba81b0"
   },
@@ -13242,40 +9716,6 @@
     "OptionId": "champion_sentinel",
     "UnitId": "68357ce16d966c2c14bb09ec",
     "NewProfileId": "68357ce16d966c2c14bb12b7"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357ce16d966c2c14bb1e14",
-    "NewProfileId": "68357ce16d966c2c14bb242c"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357ce16d966c2c14bb1e14"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357ce16d966c2c14bb1e14"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357ce26d966c2c14bb3634"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357ce26d966c2c14bb3634"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357ce36d966c2c14bb41b8",
-    "NewProfileId": "68357ce36d966c2c14bb4475"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357ce36d966c2c14bb46f2"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357ce36d966c2c14bb46f2"
   },
   {
     "OptionId": "95f3ea05-ee26-4fb3-8b1f-8bf9f1782a83",
@@ -13655,19 +10095,6 @@
     "NewUnitId": "68357ce86d966c2c14bc0108_unicorn"
   },
   {
-    "OptionId": "champion_lords_bowman",
-    "UnitId": "68357cea6d966c2c14bc3b27",
-    "NewProfileId": "68357cea6d966c2c14bc43bd"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357cea6d966c2c14bc3b27"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357cea6d966c2c14bc3b27"
-  },
-  {
     "OptionId": "champion_nymph",
     "UnitId": "68357cea6d966c2c14bc5d53",
     "NewProfileId": "68357ceb6d966c2c14bc5fc6"
@@ -13701,7 +10128,7 @@
   {
     "OptionId": "champion_lords_bowman",
     "UnitId": "68357cec6d966c2c14bcad81",
-    "NewProfileId": "68357cec6d966c2c14bcb615"
+    "NewProfileId": "68357cea6d966c2c14bc43bd"
   },
   {
     "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
@@ -13756,7 +10183,7 @@
     "UnitId": "68357cee6d966c2c14bd2585"
   },
   {
-    "OptionId": "champion_champion",
+    "OptionId": "4126da1c-ab6d-4098-bb01-785a753380af",
     "UnitId": "68357cef6d966c2c14bd52b7",
     "NewProfileId": "68357cf06d966c2c14bd64ce"
   },
@@ -13769,242 +10196,8 @@
     "UnitId": "68357cef6d966c2c14bd52b7"
   },
   {
-    "OptionId": "champion_champion",
-    "UnitId": "68357cf06d966c2c14bd8374",
-    "NewProfileId": "68357cf06d966c2c14bd8964"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357cf06d966c2c14bd8374"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357cf06d966c2c14bd8374"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357cf16d966c2c14bd9aa4"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357cf16d966c2c14bd9aa4"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357cf26d966c2c14bda588",
-    "NewProfileId": "68357cf26d966c2c14bda81d"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357cf26d966c2c14bdaa72"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357cf26d966c2c14bdaa72"
-  },
-  {
     "OptionId": "ae8bbb00-1fb2-42d1-aab3-421220accc55",
     "UnitId": "68357cea6d966c2c14bc3737"
-  },
-  {
-    "OptionId": "93e278ba-44ed-4a71-8d8b-1c2373d65fd6",
-    "UnitId": "68357cf36d966c2c14bdb5fc",
-    "NewUnitId": "68357cf36d966c2c14bdb5fc_elven_steed"
-  },
-  {
-    "OptionId": "f8bbfe21-7464-4597-8429-aaa3acc34e1d",
-    "UnitId": "68357cf36d966c2c14bdb5fc",
-    "NewUnitId": "68357cf36d966c2c14bdb5fc_great_stag"
-  },
-  {
-    "OptionId": "f13beb8e-3260-4b4d-b936-04a53aff48fc",
-    "UnitId": "68357cf36d966c2c14bdb5fc",
-    "NewUnitId": "68357cf36d966c2c14bdb5fc_warhawk"
-  },
-  {
-    "OptionId": "cd058bd7-5f27-462e-b673-6a05530d3929",
-    "UnitId": "68357cf36d966c2c14bdb5fc",
-    "NewUnitId": "68357cf36d966c2c14bdb5fc_great_eagle"
-  },
-  {
-    "OptionId": "93e278ba-44ed-4a71-8d8b-1c2373d65fd6",
-    "UnitId": "68357cf46d966c2c14bde97f",
-    "NewUnitId": "68357cf46d966c2c14bde97f_elven_steed"
-  },
-  {
-    "OptionId": "f8bbfe21-7464-4597-8429-aaa3acc34e1d",
-    "UnitId": "68357cf46d966c2c14bde97f",
-    "NewUnitId": "68357cf46d966c2c14bde97f_great_stag"
-  },
-  {
-    "OptionId": "f13beb8e-3260-4b4d-b936-04a53aff48fc",
-    "UnitId": "68357cf46d966c2c14bde97f",
-    "NewUnitId": "68357cf46d966c2c14bde97f_warhawk"
-  },
-  {
-    "OptionId": "108a1a85-e164-4607-a601-a104d720c61a",
-    "UnitId": "68357cf46d966c2c14bde97f",
-    "NewUnitId": "68357cf46d966c2c14bde97f_forest_dragon"
-  },
-  {
-    "OptionId": "cd058bd7-5f27-462e-b673-6a05530d3929",
-    "UnitId": "68357cf46d966c2c14bde97f",
-    "NewUnitId": "68357cf46d966c2c14bde97f_great_eagle"
-  },
-  {
-    "OptionId": "93e278ba-44ed-4a71-8d8b-1c2373d65fd6",
-    "UnitId": "68357cf66d966c2c14be264e",
-    "NewUnitId": "68357cf66d966c2c14be264e_elven_steed"
-  },
-  {
-    "OptionId": "f13beb8e-3260-4b4d-b936-04a53aff48fc",
-    "UnitId": "68357cf66d966c2c14be264e",
-    "NewUnitId": "68357cf66d966c2c14be264e_warhawk"
-  },
-  {
-    "OptionId": "cd058bd7-5f27-462e-b673-6a05530d3929",
-    "UnitId": "68357cf66d966c2c14be264e",
-    "NewUnitId": "68357cf66d966c2c14be264e_great_eagle"
-  },
-  {
-    "OptionId": "d02ce3b2-d6c9-491a-a2fe-fd7dd00d2c62",
-    "UnitId": "68357cf66d966c2c14be264e",
-    "NewUnitId": "68357cf66d966c2c14be264e_unicorn"
-  },
-  {
-    "OptionId": "champion_glade_knight",
-    "UnitId": "68357cf76d966c2c14be5f7f",
-    "NewProfileId": "68357cf76d966c2c14be67da"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357cf76d966c2c14be5f7f"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357cf76d966c2c14be5f7f"
-  },
-  {
-    "OptionId": "champion_wild_hunter",
-    "UnitId": "68357cf86d966c2c14be8093",
-    "NewProfileId": "68357cf86d966c2c14be8a51"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357cf86d966c2c14be8093"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357cf86d966c2c14be8093"
-  },
-  {
-    "OptionId": "champion_handmaiden_of_the_thorn",
-    "UnitId": "68357cf96d966c2c14bea73f",
-    "NewProfileId": "68357cf96d966c2c14beb0f2"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357cf96d966c2c14bea73f"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357cf96d966c2c14bea73f"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357cf96d966c2c14becdc3",
-    "NewProfileId": "68357cfa6d966c2c14bedf54"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357cf96d966c2c14becdc3"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357cf96d966c2c14becdc3"
-  },
-  {
-    "OptionId": "champion_wind_rider",
-    "UnitId": "68357cfa6d966c2c14befc68",
-    "NewProfileId": "68357cfa6d966c2c14bf04a6"
-  },
-  {
-    "OptionId": "champion_wild_hunter",
-    "UnitId": "68357cfa6d966c2c14bf0cb8",
-    "NewProfileId": "68357cfb6d966c2c14bf166c"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357cfa6d966c2c14bf0cb8"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357cfa6d966c2c14bf0cb8"
-  },
-  {
-    "OptionId": "champion_lords_bowman",
-    "UnitId": "68357cfc6d966c2c14bf354c",
-    "NewProfileId": "68357cfc6d966c2c14bf3d5a"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357cfc6d966c2c14bf354c"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357cfc6d966c2c14bf354c"
-  },
-  {
-    "OptionId": "champion_sentinel",
-    "UnitId": "68357cfc6d966c2c14bf571e",
-    "NewProfileId": "68357cfc6d966c2c14bf5f3b"
-  },
-  {
-    "OptionId": "champion_wildwood_warden",
-    "UnitId": "68357cfd6d966c2c14bf6740",
-    "NewProfileId": "68357cfd6d966c2c14bf70e5"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357cfd6d966c2c14bf6740"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357cfd6d966c2c14bf6740"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357cfd6d966c2c14bf8da8",
-    "NewProfileId": "68357cfd6d966c2c14bf9312"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357cfd6d966c2c14bf8da8"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357cfd6d966c2c14bf8da8"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357cfe6d966c2c14bfa1b4"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357cfe6d966c2c14bfa1b4"
-  },
-  {
-    "OptionId": "champion_champion",
-    "UnitId": "68357cff6d966c2c14bfaa80",
-    "NewProfileId": "68357cff6d966c2c14bfac8f"
-  },
-  {
-    "OptionId": "d07f99e3-7807-4ca9-9315-62a468831d09",
-    "UnitId": "68357cff6d966c2c14bfae5e"
-  },
-  {
-    "OptionId": "6b3cc59f-1952-49b1-a1e4-212d65db83c6",
-    "UnitId": "68357cff6d966c2c14bfae5e"
   },
   {
     "UnitId": "68357bc56d966c2c147fb051",

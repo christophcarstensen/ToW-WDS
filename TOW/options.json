@@ -556,11 +556,6 @@
     "Type": 5
   },
   {
-    "Id": "champion_champion",
-    "Name": "Champion",
-    "Type": 5
-  },
-  {
     "Id": "champion_counts_champion",
     "Name": "Count's Champion",
     "Type": 5
@@ -2357,11 +2352,6 @@
     "Type": 5
   },
   {
-    "Id": "options_1779471192897",
-    "Name": "Marksman",
-    "Type": 5
-  },
-  {
     "Id": "options_1779471748585",
     "Name": "Gunpower Bombs",
     "Type": 1,
@@ -2435,16 +2425,6 @@
     "Id": "champion_keeper_of_the_flame",
     "Name": "Keeper of the Flame",
     "Type": 5
-  },
-  {
-    "Id": "bed025bf-e9ea-406b-8007-c8321f777943",
-    "Name": "Eagle-Eye Bolt Thrower",
-    "Type": 1,
-    "ItemsToAdd": [
-      {
-        "Id": "6ff2-57b7-2d12-a850"
-      }
-    ]
   },
   {
     "Id": "champion_chracian_captain",
@@ -2722,16 +2702,6 @@
     "Type": 1
   },
   {
-    "Id": "616708d6-425d-4b59-8d64-b5168194cc6f",
-    "Name": "Morning Star",
-    "Type": 1,
-    "ItemsToAdd": [
-      {
-        "Id": "caad-2fc0-e82a-18fd"
-      }
-    ]
-  },
-  {
     "Id": "8d748ae9-93e6-4c6e-9f93-09411bbc3f02",
     "Name": "Mortar",
     "Type": 1,
@@ -2789,11 +2759,6 @@
   {
     "Id": "c556f4d6-2f5c-4782-ae0f-4ee880e37f1e",
     "Name": "Thrusting spears",
-    "Type": 1
-  },
-  {
-    "Id": "19d94e60-6c2b-48b3-9d22-442c8c0eb449",
-    "Name": "Two Hand Weapons",
     "Type": 1
   },
   {
@@ -2927,16 +2892,6 @@
     ]
   },
   {
-    "Id": "17c7be5a-27c6-4fd4-9ed9-89347b23ada8",
-    "Name": "Handgun",
-    "Type": 1,
-    "ItemsToAdd": [
-      {
-        "Id": "4035-287b-e117-6b9b"
-      }
-    ]
-  },
-  {
     "Id": "70761c5e-f010-4132-8095-7cfdcdb4c11b",
     "Name": "Handgun90",
     "Type": 1
@@ -2977,48 +2932,18 @@
     "Type": 1
   },
   {
-    "Id": "df7e9145-054b-41db-a85a-d74406473fee",
-    "Name": "Grenade Launching Blunderbuss",
-    "Type": 1,
-    "ItemsToAdd": [
-      {
-        "Id": "b8f7-c4e5-2793-bc18"
-      }
-    ]
-  },
-  {
-    "Id": "badfea82-410e-4d2d-a117-66b9e2cf5bb1",
-    "Name": "Hochland Long Rifle",
-    "Type": 1,
-    "ItemsToAdd": [
-      {
-        "Id": "ec0a-ce53-127c-7c0d"
-      }
-    ]
-  },
-  {
-    "Id": "957e2406-f76c-4a47-add2-f27a291f898a",
-    "Name": "Repeater Handgun",
-    "Type": 1,
-    "ItemsToAdd": [
-      {
-        "Id": "7f58-91d4-ee6c-3cb7"
-      }
-    ]
-  },
-  {
     "Id": "76bd56e3-a331-413a-85d2-f13c2e3fd60d",
     "Name": "Sergeant",
     "Type": 1
   },
   {
     "Id": "champion_sargeant",
-    "Name": "Sargeant",
+    "Name": "Sergeant",
     "Type": 5
   },
   {
     "Id": "champion_veteran_sargeant",
-    "Name": "Veteran Sargeant",
+    "Name": "Veteran Sergeant",
     "Type": 5
   },
   {
@@ -3165,16 +3090,6 @@
     "Id": "champion_vargoyle",
     "Name": "Vargoyle",
     "Type": 5
-  },
-  {
-    "Id": "64090588-2fe1-4ae0-b0cd-23542be77b40",
-    "Name": "Javelin",
-    "Type": 1,
-    "ItemsToAdd": [
-      {
-        "Id": "f3f8-7476-d165-1a5d"
-      }
-    ]
   },
   {
     "Id": "8a00f332-b04f-4a3f-8e16-fd25fc614346",

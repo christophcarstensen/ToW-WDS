@@ -12,12 +12,6 @@
     "Description": "Whilst within Ghorros Warhoof's Command range, friendly Centigor Herds may re-roll the D6 when rolling on the Drunken table."
   },
   {
-    "Id": "e85-bc3d-e4db-88b",
-    "Name": "Gaze of the Gods",
-    "Type": "Rule",
-    "Description": "Description: During the Command sub-phase of their turn, a character with this special rule may choose to roll on the Gaze of the Gods table:\n- 1: Damned by Chaos: The Champion is beset with visions of the Reals of Chaos. This model becomes subject to the Stupidity special rule for the reminder of the game. If they already have this special rule, they suffer a -1 modifier to their Leadership (to a maximum of 2).\n- 2: Unnatural Quickness: To the Champion, time itself seems to slow around them. Until your next Start of Turn sub-phase, this model gains +1 modifier to their Initiative characteristic (to a maximum of 10).\n- 3: Iron Skin: Beneath their baroque armour, the Champion's skin becomes like iron.\nUntil your next Start of Turn sub-phase, this model gains +1 modifier to their Toughness characteristic (to a maximum of 10).\n- 4: Murderous Mutations: Long tentacles whip from beneath this Champion's armour to grasp at their enemies. For the reminder of the game, this model gains +1 modifier to their Weapon Skill characteristic (to a maximum of 10).\n- 5: Dark Fury: A terrible rage grips the Champion. For the reminder of the game, this model gains +1 modifier to their Attacks characteristic (to a maximum of 10).\n- 6: Apotheosis: The Champion is blessed with Daemonic vitality. For the reminder of the game, this model gains +1 modifier to both their Strength and Leadership chracteristics (to a maximum of 10).\n"
-  },
-  {
     "Id": "595-bbd0-34c7-e601",
     "Name": "Mark of Chaos Undivided",
     "Type": "Rule",
@@ -196,12 +190,6 @@
     "Name": "Skirmishers",
     "Type": "Rule",
     "Description": "Description: A unit consisting of models with this special rule may adopt a Skirmish formation.\n"
-  },
-  {
-    "Id": "fcf3-41f3-60c8-7deb",
-    "Name": "Mark of Chaos Undivided",
-    "Type": "Rule",
-    "Description": "Description: Models with the Mark of Chaos Undivided can re-roll any failed Fear, Panic or Terror tests.\n"
   },
   {
     "Id": "6359-4018-5cd4-3720",
@@ -954,12 +942,6 @@
     "Description": "Description: A Wizard with the ‘Lore of Naggaroth’ special rule may discard one of their randomly generated spells as normal. When they do so, they may select instead either the signature spell of their chosen Lore of Magic, or one of the spells listed below:\n• Cursing Word \n• Black Horror\n"
   },
   {
-    "Id": "6133-9bd8-8780-23ed",
-    "Name": "Martial Prowess",
-    "Type": "Rule",
-    "Description": "Description: During the first round of combat, a unit with this special rule gains a +1 modifier to its Weapon Skill characteristic. In addition, a unit with this special rule can make supporting attacks to its flank or rear, as well as to its front.\n"
-  },
-  {
     "Id": "5bc1-9e5a-d313-7f26",
     "Name": "Abyssal Howl",
     "Type": "Rule",
@@ -970,12 +952,6 @@
     "Name": "Extra Attacks",
     "Type": "Rule",
     "Description": "Description: A model with this special rule has a modifier to its Attacks characteristic, as shown in the brackets after the name of this special rule (+X). If this modifier is determined by the roll of a dice, roll when the model's combat is chosen during any Choose & Fight sub phase.\n"
-  },
-  {
-    "Id": "b8ee-3d5f-7896-c7d8",
-    "Name": "Stony Stare",
-    "Type": "Rule",
-    "Description": "Description: At the start of each Combat phase, enemy models in base contact with this model must make an Initiative test. If this test is failed, they suffer D3 Strength 2 hits, with no armour save permitted (Ward and Regeneration saves can be attempted as normal).\n"
   },
   {
     "Id": "de9b-915c-95a0-803e",
@@ -1252,12 +1228,6 @@
     "Name": "Valour of Ages",
     "Type": "Rule",
     "Description": "Description: A unit with this special rule may re-roll any failed Panic test caused by taking heavy casualties or by being fled through by a friendly unit.\n"
-  },
-  {
-    "Id": "f18f-50f-3108-1486",
-    "Name": "Elven Reflexes",
-    "Type": "Rule",
-    "Description": "Description: A model with this special rule (but not its mount) has a +1 modifier to its Initiative characteristic (to a maximum of 10) during the first round of any combat.\n"
   },
   {
     "Id": "5165-a2ab-10c6-fc68",
@@ -2370,12 +2340,6 @@
     "Description": "Description: A unit with this special rule can Volley Fire during a turn in which it moved, or whilst performing a Stand & Shoot charge reaction.\n"
   },
   {
-    "Id": "78b6-d212-caa2-cef1",
-    "Name": "Indomitable",
-    "Type": "Rule",
-    "Description": "Description: A unit with this special rule reduces the number of wounds suffered due to the Unstable special rule by the number shown in brackets (shown here as ‘X’).\nNote that this special rule is not cumulative. If two or more models in a unit have this special rule, use the highest value for the entire unit. For example, if a character with Indomitable (2) joins a unit with Indomitable (1), the whole unit uses the character’s Indomitable (2) special rule.\n"
-  },
-  {
     "Id": "a6ee-a62b-1579-2c37",
     "Name": "Necromantic Undead",
     "Type": "Rule",
@@ -2622,18 +2586,6 @@
     "Description": "Description: A model with this special rule has a 6+ Ward save against any wounds suffered that were caused by a non-magical enemy attack.\n"
   },
   {
-    "Id": "2d66-1e83-7509-8f8f",
-    "Name": "Blood Rage",
-    "Type": "Rule",
-    "Description": "Description: If, when testing to see if it becomes subject to Primal Fury (see page 116), this unit passes its Leadership test with any roll of a natural double, it will also become Frenzied. A unit with this special rule may become Frenzied in this way even if it has lost Frenzy earlier in the game.\n"
-  },
-  {
-    "Id": "d76e-0026-4ccf-3a80",
-    "Name": "Primal Fury",
-    "Type": "Rule",
-    "Description": "Description: When this unit’s combat is chosen during Step 1.1 of any Choose & Fight Combat sub-phase, it must make a Leadership test. If this test is passed, the unit becomes subject to ‘Primal Fury’ until the end of this Combat phase. A unit subject to Primal Fury may re-roll any rolls To Hit of a natural 1.\n"
-  },
-  {
     "Id": "5651-f304-f59f-abe4",
     "Name": "Warped Form",
     "Type": "Rule",
@@ -2700,12 +2652,6 @@
     "Description": "Description: A Shadowdancer that joins a unit of Wardancers is considered to have the Dances of Loec special rule for as long as they remain with the unit (see page 131).\n"
   },
   {
-    "Id": "a8c1-1eef-eaba-d157",
-    "Name": "Elven Reflexes",
-    "Type": "Rule",
-    "Description": "Description: A model with this special rule (but not its mount) has a +1 modifier to its Initiative characteristic (to a maximum of 10) during the first round of any combat.\n"
-  },
-  {
     "Id": "a71and Ambush4-9173-806f-c32d",
     "Name": "Beguiling Aura",
     "Type": "Rule",
@@ -2722,12 +2668,6 @@
     "Name": "Hawk-eyed Archer",
     "Type": "Rule",
     "Description": "Description: A model with this special rule can target any enemy character it can draw a line of sight to, regardless of the usual rules for targeting Lone characters. In addition, a model with this special rule can target a specific model within its target unit, such as a champion or a character.\n"
-  },
-  {
-    "Id": "47b4-6109-4960-9f42",
-    "Name": "Martial Prowess",
-    "Type": "Rule",
-    "Description": "Description: During the first round of combat, a unit with this special rule gains a +1 modifier to its Weapon Skill characteristic. In addition, a unit with this special rule can make supporting attacks to its flank or rear, as well as to its front."
   },
   {
     "Id": "2eab-a965-2f01-1b5b",
@@ -2799,7 +2739,7 @@
     "Id": "22e5-b4b3-55c3-7ebd",
     "Name": "Sorcerous Exhalation",
     "Type": "Rule",
-    "Description": "R: N/A\nS: 4\nAP: -2\nSpecial Rules: Breath Weapon, Magical Attacks\nNotes: undefined"
+    "Description": "R: N/A\nS: 4\nAP: -2\nSpecial Rules: Breath Weapon, Magical Attacks\nNotes: -"
   },
   {
     "Id": "3a0e-2e9a-6d2d-12a2",
@@ -2931,13 +2871,13 @@
     "Id": "8e1c-bbae-db5c-e2f2",
     "Name": "Great axe",
     "Type": "Rule",
-    "Description": "R: Combat\nS: S+2\nAP: -3\nSpecial Rules: Armour Bane (2), Monster Slayer, Requires Two Hands, Strike Last\nNotes: undefined"
+    "Description": "R: Combat\nS: S+2\nAP: -3\nSpecial Rules: Armour Bane (2), Monster Slayer, Requires Two Hands, Strike Last\nNotes: -"
   },
   {
     "Id": "119-a4f5-8d13-229d",
     "Name": "Lash of Khorne",
     "Type": "Rule",
-    "Description": "R: Combat\nS: S\nAP: -2\nSpecial Rules: Armour Bane (1), Strike First\nNotes: undefined"
+    "Description": "R: Combat\nS: S\nAP: -2\nSpecial Rules: Armour Bane (1), Strike First\nNotes: -"
   },
   {
     "Id": "9fa4-92b3-958-474e",
@@ -2961,7 +2901,7 @@
     "Id": "c6da-2372-a9cc-3892",
     "Name": "Tzeentchian Wand",
     "Type": "Rule",
-    "Description": "R: 18\"\nS: 4\nAP: -1\nSpecial Rules: Flaming Attacks, Multiple Shots (D3+1), Quick Shot\nNotes: undefined"
+    "Description": "R: 18\"\nS: 4\nAP: -1\nSpecial Rules: Flaming Attacks, Multiple Shots (D3+1), Quick Shot\nNotes: -"
   },
   {
     "Id": "646d-e46f-c2bc-b525",
@@ -2973,31 +2913,7 @@
     "Id": "7eec-4795-28e2-5b1",
     "Name": "Warp gaze",
     "Type": "Rule",
-    "Description": "R: 48\"\nS: 6\nAP: -3\nSpecial Rules: Cumbersome, Multiple Wounds (2),Through & Through\nNotes: undefined"
-  },
-  {
-    "Id": "ccc2-6336-41a8-b316",
-    "Name": "Daemons of Khorne",
-    "Type": "Rule",
-    "Description": "Description: Daemons of Khorne have the Hatred (Daemons of Slaanesh) special rule.\nIn addition, during a turn in which it made a charge move, a Daemon of Khorne (but not its mount) gains a +1 modifier to its Strength characteristic."
-  },
-  {
-    "Id": "83ff-2a36-cab-7727",
-    "Name": "Daemons of Nurgle",
-    "Type": "Rule",
-    "Description": "Description: Daemons of Nurgle have the Hatred (Daemons of Tzeentch) special rule.\nIn addition, any enemy model that directs its attacks against a Daemon of Nurgle during the Combat phase must re-roll any rolls To Hit of a natural 6"
-  },
-  {
-    "Id": "224c-a7d5-8dd1-3905",
-    "Name": "Daemons of Tzeentch",
-    "Type": "Rule",
-    "Description": "Description: Daemons of Tzeentch have the Hatred (Daemons of Nurgle) special rule.\nIn addition, a Daemon of Tzeentch that is also a Wizard may apply a +1 modifier to any Casting roll they make.\n*Note that this is a modifier to the result of a roll- it does not negate a roll of a natural double 1.*"
-  },
-  {
-    "Id": "cace-2fee-f7e3-fc9",
-    "Name": "Daemons of Slaanesh",
-    "Type": "Rule",
-    "Description": "Description: Daemons of Slaanesh have the Hatred (Daemons of Khorne) special rule.\nIn addition, Daemons of Slaanesh increase their maximum possible charge range by 1\" and have a +1 modifier to the result of any Charge or Pursuit roll they make"
+    "Description": "R: 48\"\nS: 6\nAP: -3\nSpecial Rules: Cumbersome, Multiple Wounds (2),Through & Through\nNotes: -"
   },
   {
     "Id": "e1dc-fbc8-be3-e1b0",
@@ -3022,12 +2938,6 @@
     "Name": "forbidden poisons:",
     "Type": "Rule",
     "Description": "Description: • Dark Venom: This character has the Killing Blow special rule.\n\n• Manbane: When this character makes a roll To Wound, a roll of 4+ is always a success, regardless of the target’s Toughness."
-  },
-  {
-    "Id": "6665-c4b7-4499-5bb5",
-    "Name": "Cleaving Blow",
-    "Type": "Rule",
-    "Description": "Description: If a model with this special rule rolls a natural 6 when making a roll To Wound for an attack made in combat, it has struck a ‘Cleaving Blow’. Enemy models whose troop type is ‘regular infantry’, ‘heavy infantry’, ‘light cavalry’, ‘heavy cavalry’ or ‘war beasts’ are not permitted an armour or Regeneration save against a Cleaving Blow (Ward saves can be attempted as normal).\n\nNote that if an attack wounds automatically, this special rule cannot be used."
   },
   {
     "Id": "6b98-351a-70d3-5a64",
@@ -3114,12 +3024,6 @@
     "Description": "R: 24\"\nS: 8\nAP: -3\nSpecial Rules: Dwarf Crafted, Flaming Attacks, Multiple Wounds (D3)\nNotes: -"
   },
   {
-    "Id": "3251-1b1d-cdeb-8d3e",
-    "Name": "Fight Me!",
-    "Type": "Rule",
-    "Description": "Description: Any model with this special rule can issue and accept challenges in the same manner as a character."
-  },
-  {
     "Id": "1dce-dc9f-ee49-42d3",
     "Name": "Brace of Drakefire Pistols (Ranged)",
     "Type": "Rule",
@@ -3141,7 +3045,7 @@
     "Id": "054c-a5e2-8864-50ad",
     "Name": "Gromril Great Axe",
     "Type": "Rule",
-    "Description": "R: Combat\nS: S+2\nAP: -3\nSpecial Rules: Requires Two Hands, Strike Last\nNotes: undefined"
+    "Description": "R: Combat\nS: S+2\nAP: -3\nSpecial Rules: Requires Two Hands, Strike Last\nNotes: -"
   },
   {
     "Id": "ae8c-387c-e48f-d03d",
@@ -3381,13 +3285,13 @@
     "Id": "5a5f-34a0-6f26-4b16",
     "Name": "Fireleech bolas",
     "Type": "Rule",
-    "Description": "R: 6\"\nS: S+1\nAP: -\nSpecial Rules: Flaming Attacks, Move & Shoot, Quick Shot\nNotes: undefined"
+    "Description": "R: 6\"\nS: S+1\nAP: -\nSpecial Rules: Flaming Attacks, Move & Shoot, Quick Shot\nNotes: -"
   },
   {
     "Id": "8e9a-1cb1-a61e-668c",
     "Name": "Giant blowpipes",
     "Type": "Rule",
-    "Description": "R: 18\"\nS: 3\nAP: -\nSpecial Rules: Cumbersome, Multiple Shots (2D6), Poisoned Attacks\nNotes: undefined"
+    "Description": "R: 18\"\nS: 3\nAP: -\nSpecial Rules: Cumbersome, Multiple Shots (2D6), Poisoned Attacks\nNotes: -"
   },
   {
     "Id": "ff84-8ce1-5535-f31a",
@@ -4563,7 +4467,7 @@
     "Id": "36bb-383b-a9ad-dc12",
     "Name": "Weeping Blade",
     "Type": "Rule",
-    "Description": "R: Combat\nS: S\nAP: -2\nSpecial Rules: Magical Attacks, Multiple Wounds (D3), Poisoned Attacks\nNotes: undefined"
+    "Description": "R: Combat\nS: S\nAP: -2\nSpecial Rules: Magical Attacks, Multiple Wounds (D3), Poisoned Attacks\nNotes: -"
   },
   {
     "Id": "b203-5e22-c2e7-e95c",
@@ -5058,12 +4962,6 @@
     "Description": "Description: The Crusader’s Tapestry may only be taken by a model in an Errantry Crusade Army of Infamy. A unit carrying the Crusader’s Tapestry gains the Frenzy special rule."
   },
   {
-    "Id": "893-929f-9b7a-92c0",
-    "Name": "Banner Of The Zealous Knight",
-    "Type": "Rule",
-    "Description": "Description: The Banner of the Zealous Knight may only be taken by a model in a Bretonnian Exiles Army of Infamy. A unit carrying the Banner of the Zealous Knight gains the Vanguard special rule."
-  },
-  {
     "Id": "d267f71-bcb7f447",
     "Name": "Banner Of Honourable Warfare",
     "Type": "Rule",
@@ -5187,43 +5085,43 @@
     "Id": "eacf-3aa6-5e0a-8f59",
     "Name": "Duellist’s Blades",
     "Type": "Rule",
-    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Extra Attacks (+2), Magical Attacks, Requires Two Hands\nNote: undefined"
+    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Extra Attacks (+2), Magical Attacks, Requires Two Hands\nNote: -"
   },
   {
     "Id": "7e18-9bc6-5da5-5a53",
     "Name": "Dragon Slaying Sword",
     "Type": "Rule",
-    "Description": "R: Combat\nS: S\nAP: -\nSpecial Rules: Magical Attacks, Monster Slayer\nNote: undefined"
+    "Description": "R: Combat\nS: S\nAP: -\nSpecial Rules: Magical Attacks, Monster Slayer\nNote: -"
   },
   {
     "Id": "3f21-4a58-34b4-2827",
     "Name": "Headsman's Axe",
     "Type": "Rule",
-    "Description": "R: Combat\nS: S+1\nAP: -1\nSpecial Rules: Killing Blow, Magical Attacks, Requires Two Hands\nNote: undefined"
+    "Description": "R: Combat\nS: S+1\nAP: -1\nSpecial Rules: Killing Blow, Magical Attacks, Requires Two Hands\nNote: -"
   },
   {
     "Id": "fe33-36b-dbd5-8d6f",
     "Name": "Sword Of Swiftness",
     "Type": "Rule",
-    "Description": "R: Combat\nS: S\nAP: -\nSpecial Rules: Magical Attacks, Strike First\nNote: undefined"
+    "Description": "R: Combat\nS: S\nAP: -\nSpecial Rules: Magical Attacks, Strike First\nNote: -"
   },
   {
     "Id": "c72b-cdb2-9ed9-2bc",
     "Name": "Burning Blade",
     "Type": "Rule",
-    "Description": "R: Combat\nS: S\nAP: -\nSpecial Rules: Flaming Attacks, Magical Attacks\nNote: undefined"
+    "Description": "R: Combat\nS: S\nAP: -\nSpecial Rules: Flaming Attacks, Magical Attacks\nNote: -"
   },
   {
     "Id": "3d06-c3d0-e4bd-7561",
     "Name": "Sword Of Might",
     "Type": "Rule",
-    "Description": "R: Combat\nS: S+1\nAP: -1\nSpecial Rules: Magical Attacks\nNote: undefined"
+    "Description": "R: Combat\nS: S+1\nAP: -1\nSpecial Rules: Magical Attacks\nNote: -"
   },
   {
     "Id": "d57f-2b2-25c2-8863",
     "Name": "Demonsword",
     "Type": "Rule",
-    "Description": "R: undefined\nS: S+D3\nAP: -2\nSpecial Rules: Extra Attacks (+D3), [Magical Attacks, Strike First\nNote: Every roll of a natural 1 made when rolling To Hit with this weapon results in a hit which must be resolved against the unit they wielder has joined, either than the enemy. If the wielder has not joined a unit, that hit must be resolved against the wielder."
+    "Description": "R: -\nS: S+D3\nAP: -2\nSpecial Rules: Extra Attacks (+D3), [Magical Attacks, Strike First\nNote: Every roll of a natural 1 made when rolling To Hit with this weapon results in a hit which must be resolved against the unit they wielder has joined, either than the enemy. If the wielder has not joined a unit, that hit must be resolved against the wielder."
   },
   {
     "Id": "8c93-2b98-4d78-1f2d",
@@ -5277,13 +5175,13 @@
     "Id": "a783-88a3-2265-a8ea",
     "Name": "Ogre Blade",
     "Type": "Rule",
-    "Description": "R: Combat\nS: S+2\nAP: -2\nSpecial Rules: Armour Bane (1), Magical Attacks, Multiple Wounds (D3)\nNote: undefined"
+    "Description": "R: Combat\nS: S+2\nAP: -2\nSpecial Rules: Armour Bane (1), Magical Attacks, Multiple Wounds (D3)\nNote: -"
   },
   {
     "Id": "9fc4-5744-6b56-46b4",
     "Name": "Spelleater Axe",
     "Type": "Rule",
-    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Magical Attacks, Magic Resistance (-2)\nNote: undefined"
+    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Magical Attacks, Magic Resistance (-2)\nNote: -"
   },
   {
     "Id": "1bfb-2e2c-4c1b-3e9",
@@ -5301,13 +5199,13 @@
     "Id": "2002-3cb5-b083-4f5d",
     "Name": "Biting Blade",
     "Type": "Rule",
-    "Description": "R: Combat\nS: S\nAP: -2\nSpecial Rules: Armour Bane (1), Magical Attacks\nNote: undefined"
+    "Description": "R: Combat\nS: S\nAP: -2\nSpecial Rules: Armour Bane (1), Magical Attacks\nNote: -"
   },
   {
     "Id": "cab4-d84c-4bdb-45a",
     "Name": "Spellthieving Sword",
     "Type": "Rule",
-    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Magical Attacks\nNote: undefined"
+    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Magical Attacks\nNote: -"
   },
   {
     "Id": "545-a33a-698d-3cb1",
@@ -5355,13 +5253,13 @@
     "Id": "9662-aa26-323c-f50b",
     "Name": "The Blade Of Leaping Gold",
     "Type": "Rule",
-    "Description": "R: Combat\nS: S\nAP: -\nSpecial Rules: Armour Bane (2), Extra Attacks (+D3), Magical Attacks\nNote: undefined"
+    "Description": "R: Combat\nS: S\nAP: -\nSpecial Rules: Armour Bane (2), Extra Attacks (+D3), Magical Attacks\nNote: -"
   },
   {
     "Id": "9da-5fb7-c0bc-db24",
     "Name": "Battleaxe of the Last Big Waaagh!",
     "Type": "Rule",
-    "Description": "R: Combat\nS: S+2\nAP: -2\nSpecial Rules: Extra Attacks (+D6), Magical Attacks,Requires Two Hands, Strike Last\nNote: undefined"
+    "Description": "R: Combat\nS: S+2\nAP: -2\nSpecial Rules: Extra Attacks (+D6), Magical Attacks,Requires Two Hands, Strike Last\nNote: -"
   },
   {
     "Id": "745-7a08-97f7-3ae3",
@@ -5379,7 +5277,7 @@
     "Id": "9bbc-5365-b4b1-fb92",
     "Name": "Mace Of Helsturm (Single-Handed)",
     "Type": "Rule",
-    "Description": "R: Combat\nS: S\nAP: -\nSpecial Rules: Magical Attacks\nNote: undefined"
+    "Description": "R: Combat\nS: S\nAP: -\nSpecial Rules: Magical Attacks\nNote: -"
   },
   {
     "Id": "e6ee-8151-4b87-9fad",
@@ -5391,19 +5289,19 @@
     "Id": "337e-bc83-742-fcb4",
     "Name": "Da Choppiest Choppa",
     "Type": "Rule",
-    "Description": "R: Combat\nS: S+1\nAP: -3\nSpecial Rules: Magical Attacks\nNote: undefined"
+    "Description": "R: Combat\nS: S+1\nAP: -3\nSpecial Rules: Magical Attacks\nNote: -"
   },
   {
     "Id": "c038-aab8-3dbe-6a81",
     "Name": "Sword Of The Quest (Two-Handed)",
     "Type": "Rule",
-    "Description": "R: Combat\nS: S+2\nAP: -2\nSpecial Rules: Magical Attacks, Multiple Wounds (2), Requires Two Hands, Strike Last\nNote: undefined"
+    "Description": "R: Combat\nS: S+2\nAP: -2\nSpecial Rules: Magical Attacks, Multiple Wounds (2), Requires Two Hands, Strike Last\nNote: -"
   },
   {
     "Id": "1f84-87dd-f65-be20",
     "Name": "Heartwood Lance",
     "Type": "Rule",
-    "Description": "R: Combat\nS: S+3\nAP: -3\nSpecial Rules: Magical Attacks\nNote: undefined"
+    "Description": "R: Combat\nS: S+3\nAP: -3\nSpecial Rules: Magical Attacks\nNote: -"
   },
   {
     "Id": "1a57-64e0-bfc7-1f45",
@@ -5415,7 +5313,7 @@
     "Id": "7605-f5b9-f6e6-40e0",
     "Name": "Crook & Flail of Radiance",
     "Type": "Rule",
-    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Extra Attacks (+D3), Magical Attacks,Requires Two Hands, Strike First\nNote: undefined"
+    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Extra Attacks (+D3), Magical Attacks,Requires Two Hands, Strike First\nNote: -"
   },
   {
     "Id": "e0a3-a833-cbcf-6c8",
@@ -5457,7 +5355,7 @@
     "Id": "1c96-85cc-8c16-848e",
     "Name": "Sword Of The Quest (Single-Handed)",
     "Type": "Rule",
-    "Description": "R: Combat\nS: S+1\nAP: -1\nSpecial Rules: Magical Attacks, Strike First\nNote: undefined"
+    "Description": "R: Combat\nS: S+1\nAP: -1\nSpecial Rules: Magical Attacks, Strike First\nNote: -"
   },
   {
     "Id": "d8fa-206d-3f93-dc27",
@@ -5793,7 +5691,7 @@
     "Id": "5d4b-5d29-bc2a-c9a0",
     "Name": "Ogre Pistol",
     "Type": "Rule",
-    "Description": "R: 24\"\nS: 4\nAP: -1\nSpecial Rules: Armour Bane (1), Quick Shot\nNotes: undefined"
+    "Description": "R: 24\"\nS: 4\nAP: -1\nSpecial Rules: Armour Bane (1), Quick Shot\nNotes: -"
   },
   {
     "Id": "c84b-67d8-2e30-6552",
@@ -5823,37 +5721,25 @@
     "Id": "2614-4049-2b6e-79a8",
     "Name": "Blood vulture",
     "Type": "Rule",
-    "Description": "R: 36\"\nS: 4\nAP: -1\nSpecial Rules: Ignores Cover, Move & Shoot, Quick Shot\nNotes: undefined"
+    "Description": "R: 36\"\nS: 4\nAP: -1\nSpecial Rules: Ignores Cover, Move & Shoot, Quick Shot\nNotes: -"
   },
   {
     "Id": "467b-cfe0-59ca-8367",
     "Name": "Horns of stone",
     "Type": "Rule",
-    "Description": "R: Combat\nS: S\nAP: -2\nSpecial Rules: -\nNotes: undefined"
-  },
-  {
-    "Id": "5d8b-9d25-98f6-a175",
-    "Name": "Ogre Pistol",
-    "Type": "Rule",
-    "Description": "R: 24\"\nS: 4\nAP: -1\nSpecial Rules: Armour Bane (1), Quick Shot\nNotes: undefined"
+    "Description": "R: Combat\nS: S\nAP: -2\nSpecial Rules: -\nNotes: -"
   },
   {
     "Id": "521d-1a5e-5256-f5ac",
     "Name": "Brace Of Ogre Pistols (Combat)",
     "Type": "Rule",
-    "Description": "R: Combat\nS: S\nAP: -\nSpecial Rules: Extra Attacks (1), Requires Two Hands\nNotes: undefined"
+    "Description": "R: Combat\nS: S\nAP: -\nSpecial Rules: Extra Attacks (1), Requires Two Hands\nNotes: -"
   },
   {
     "Id": "d7d5-522a-4af4-203",
     "Name": "Brace Of Ogre Pistols (Ranged)",
     "Type": "Rule",
-    "Description": "R: 24\"\nS: 4\nAP: -1\nSpecial Rules: Armour Bane (1), Multiple Shots (2), Quick Shot\nNotes: undefined"
-  },
-  {
-    "Id": "e47f-fade-8eda-f02b",
-    "Name": "Butcher's Cauldron",
-    "Type": "Rule",
-    "Description": "Description: This character replaces the Impact Hits (2) special rule with the Impact Hits (D3+1) special rule. In addition, during the Command sub-phase of their turn, if they are not engaged in combat, a character with a Butcher’s Cauldron may attempt to make an offering to the Great Maw by making a Leadership test (using their own Leadership). If this test is passed, until your next Start of Turn sub-phase this character and any unit they have joined gains the Regeneration (5+) special rule. However, if this test is failed, this character immediately loses a single Wound."
+    "Description": "R: 24\"\nS: 4\nAP: -1\nSpecial Rules: Armour Bane (1), Multiple Shots (2), Quick Shot\nNotes: -"
   },
   {
     "Id": "956e-905b-9dda-7175",
@@ -6429,7 +6315,7 @@
     "Id": "b7c5-e4f2-8b27-6328",
     "Name": "Things-catcher",
     "Type": "Rule",
-    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Fight in Extra Rank, Killing Blow,Requires Two Hands\nNotes: undefined"
+    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Fight in Extra Rank, Killing Blow,Requires Two Hands\nNotes: -"
   },
   {
     "Id": "19f9-3342-75a0-7cbe",
@@ -6681,7 +6567,7 @@
     "Id": "d97-b113-5dfe-873",
     "Name": "Filth-encrusted",
     "Type": "Rule",
-    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Armour Bane (1), Poisoned Attacks\nNotes: undefined"
+    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Armour Bane (1), Poisoned Attacks\nNotes: -"
   },
   {
     "Id": "6430-1967-baa9-e388",
@@ -6844,12 +6730,6 @@
     "Name": "Wizard Level 4",
     "Type": "Rule",
     "Description": "Description: ???"
-  },
-  {
-    "Id": "a527-88cc-ddd6-1ea0",
-    "Name": "Nehekharan Phalanx",
-    "Type": "Rule",
-    "Description": "Description: A unit with this special rule that is arrayed in a Close Order formation, and that is equipped with and chooses to use shields, may choose not to Give Ground Should it lose a round in combat. However, if the winning side significantly outnumbers the losing side, it will overwhelm the loser. If the Unit Strength of the winning side is more than twice that of the losing side, the unit cannot use this special rule and must Give Ground as normal."
   },
   {
     "Id": "da9a-f205-577f-debb",
@@ -9294,12 +9174,6 @@
     "Description": "Description: Settra must always accept a  challenge  unless Nekaph, Emissary of Settra is engaged in the same combat. In which case, Nekaph must accept the challenge on Settra's behalf."
   },
   {
-    "Id": "aeb3-ffb2-7e5d-6385",
-    "Name": "Settra's Champion",
-    "Type": "Rule",
-    "Description": "Description: Nekaph must always issue and accept  challenges  (if possible). However, challenges issued by Nekaph cannot be refused. In addition, whilst engaged in a challenge, Nekaph strikes a  Killing Blow  if he rolls a natural 5 or 6 when making a roll To Wound, rather than the usual 6."
-  },
-  {
     "Id": "50fd-790f-22c4-1305",
     "Name": "Slaughterer's Call",
     "Type": "Rule",
@@ -11446,12 +11320,6 @@
     "Name": "Trophies of War (Warhammer Battles)",
     "Type": "Rule",
     "Description": "Description: You win a bonus of 50  Victory Points  for every  enemy standard  claimed as a trophy. Additionally, if the enemy Battle Standard Bearer is slain, has fled off the battlefield or is fleeing when the game ends, you win another bonus of 50 Victory Points."
-  },
-  {
-    "Id": "cec5-df89-75b3-1220",
-    "Name": "Victory Points",
-    "Type": "Rule",
-    "Description": "Description: Most scenarios use 'Victory Points' to determine the winner. In order to win, one player must score at least 100 Victory Points more than their opponent – if one player scores twice as many Victory Points as their opponent, that player has achieved a crushing victory! Any other result is a draw. Victory Points are won in several ways:\n - Dead or Fled\n - The King is Dead\n - Trophies of War\n - Scenario Objectives\n - Special Features\n\n \n\n\nRelated: Trophies of War (Warhammer Battles), Special Features (Warhammer Battles)"
   },
   {
     "Id": "65c2-4a20-5840-574",
