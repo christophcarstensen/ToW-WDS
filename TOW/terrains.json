@@ -21,8 +21,8 @@
     "Id": "2764",
     "Name": "Monument of Glory",
     "Type": "Terrain",
-    "Width": 9.01,
-    "Length": 9.01,
+    "Width": 9.02,
+    "Length": 9.02,
     "Height": 10.01,
     "Shape": 0
   },
@@ -39,8 +39,8 @@
     "Id": "2766",
     "Name": "Wall",
     "Type": "Terrain",
-    "Width": 24.01,
-    "Length": 8.01,
+    "Width": 24,
+    "Length": 8,
     "Height": 10.01,
     "Shape": 0
   },
@@ -48,8 +48,8 @@
     "Id": "2767",
     "Name": "Broken Wall",
     "Type": "Terrain",
-    "Width": 30.01,
-    "Length": 8.01,
+    "Width": 30,
+    "Length": 8,
     "Height": 10.01,
     "Shape": 0
   },
@@ -57,8 +57,8 @@
     "Id": "2768",
     "Name": "Door",
     "Type": "Terrain",
-    "Width": 24.01,
-    "Length": 8.01,
+    "Width": 24,
+    "Length": 8,
     "Height": 10.01,
     "Shape": 0
   },
@@ -138,7 +138,7 @@
     "Id": "4592",
     "Name": "Baggage Trains",
     "Type": "Terrain",
-    "Width": 6.01,
+    "Width": 6.02,
     "Length": 10.01,
     "Height": 1.01,
     "Shape": 0

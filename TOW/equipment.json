@@ -85,7 +85,7 @@
   },
   {
     "Id": "c649-d890-fef4-c553",
-    "Name": "Clearver-Limbs",
+    "Name": "Cleaver-Limbs",
     "Type": "Equipment",
     "Description": "R: Combat\nS: S\nAP: -2\nSpecial Rules: Killing Blow, Monster Slayer\nNotes: -\n"
   },
@@ -123,7 +123,7 @@
     "Id": "7f20-fd7f-4556-c756",
     "Name": "Slashing talons",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: -\nNotes: undefined\n"
+    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: -\nNotes: -\n"
   },
   {
     "Id": "d3a2-c528-1da0-e731",
@@ -195,7 +195,7 @@
     "Id": "9dd9-6632-bc76-803d",
     "Name": "Trampling hooves",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Flaming Attacks\nNotes: undefined\n"
+    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Flaming Attacks\nNotes: -\n"
   },
   {
     "Id": "eee5-db12-1271-f2c5",
@@ -261,7 +261,7 @@
     "Id": "525f-ed7f-9ed6-b396",
     "Name": "Ensorcelled weapon",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: -\nNotes: undefined\n"
+    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: -\nNotes: -\n"
   },
   {
     "Id": "3c27-d55d-e778-cb89",
@@ -279,13 +279,13 @@
     "Id": "a2d4-a8c-aaf6-c326",
     "Name": "Brass bound hooves",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S\nAP: -2\nSpecial Rules: -\nNotes: undefined\n"
+    "Description": "R: Combat\nS: S\nAP: -2\nSpecial Rules: -\nNotes: -\n"
   },
   {
     "Id": "8016-ac95-6de-d431",
     "Name": "Hellblade",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Cleaving Blow\nNotes: undefined\n"
+    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Cleaving Blow\nNotes: -\n"
   },
   {
     "Id": "30ee-6b4e-90f8-8e8d",
@@ -309,7 +309,7 @@
     "Id": "57c6-6df1-cb73-c9fb",
     "Name": "Warpflame",
     "Type": "Equipment",
-    "Description": "R: 18\"\nS: 4\nAP: -1\nSpecial Rules: Flaming Attacks, Move & Shoot, Multiple Shots (D3), Quick Shot\nNotes: undefined\n"
+    "Description": "R: 18\"\nS: 4\nAP: -1\nSpecial Rules: Flaming Attacks, Move & Shoot, Multiple Shots (D3), Quick Shot\nNotes: -\n"
   },
   {
     "Id": "f2f0-ceb6-ef2d-ee82",
@@ -321,37 +321,31 @@
     "Id": "b5de-11a2-d4dc-8530",
     "Name": "Impaling claws",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S\nAP: -2\nSpecial Rules: Killing Blow, Strike First\nNotes: undefined\n"
+    "Description": "R: Combat\nS: S\nAP: -2\nSpecial Rules: Killing Blow, Strike First\nNotes: -\n"
   },
   {
     "Id": "7046-2e99-b93-c148",
     "Name": "Daemonic talons",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: -\nNotes: undefined\n"
+    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: -\nNotes: -\n"
   },
   {
     "Id": "6468-50c6-9b68-c662",
     "Name": "Writhing tentacles",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Armour Bane (1)\nNotes: undefined\n"
-  },
-  {
-    "Id": "c2dd-e3b2-645e-f01b",
-    "Name": "Venomous tail",
-    "Type": "Equipment",
-    "Description": "R: Combat\nS: S\nAP: -\nSpecial Rules: Poisoned Attacks, Strike First\nNotes: In combat, this model must make one of its attacks each turn with this weapon\n"
+    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Armour Bane (1)\nNotes: -\n"
   },
   {
     "Id": "c9e2-68ca-3b19-c513",
     "Name": "Death’s Heads",
     "Type": "Equipment",
-    "Description": "R: 12\"\nS: S+1\nAP: -1\nSpecial Rules: Move & Shoot, Multiple Wounds (D3)\nNotes: undefined\n"
+    "Description": "R: 12\"\nS: S+1\nAP: -1\nSpecial Rules: Move & Shoot, Multiple Wounds (D3)\nNotes: -\n"
   },
   {
     "Id": "7cd6-d329-ea50-6d9a",
     "Name": "Cannon of Khorne -  Scatter shot",
     "Type": "Equipment",
-    "Description": "R: N/A\nS: 4\nAP: -1\nSpecial Rules: Breath Weapon\nNotes: undefined\n"
+    "Description": "R: N/A\nS: 4\nAP: -1\nSpecial Rules: Breath Weapon\nNotes: -\n"
   },
   {
     "Id": "f0f4-6d93-2765-627c",
@@ -369,7 +363,7 @@
     "Id": "acee-e9b9-7db8-e2df",
     "Name": "Iron claw",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S\nAP: -3\nSpecial Rules: Killing Blow\nNotes: undefined\n"
+    "Description": "R: Combat\nS: S\nAP: -3\nSpecial Rules: Killing Blow\nNotes: -\n"
   },
   {
     "Id": "79bb-357e-c31e-d97d",
@@ -382,12 +376,6 @@
     "Name": "Serrated Maw",
     "Type": "Equipment",
     "Description": "R: Combat\nS: S\nAP: -\nSpecial Rules: Armour Bane (2), Multiple Wounds (2)\nNotes: In combat, this model must make one of its attacks each turn with this weapon.\n"
-  },
-  {
-    "Id": "3189-7068-61dc-17ed",
-    "Name": "Wicked Claws",
-    "Type": "Equipment",
-    "Description": "R: Combat\nS: S\nAP: -2\nSpecial Rules: -\nNotes: undefined\n"
   },
   {
     "Id": "bb96-1acf-9e5d-a071",
@@ -429,7 +417,7 @@
     "Id": "fc34-9ebc-9285-b708",
     "Name": "Har Ganeth greatsword",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S+2\nAP: -1\nSpecial Rules: Cleaving Blow, Requires Two Hands\nNotes: undefined\n"
+    "Description": "R: Combat\nS: S+2\nAP: -1\nSpecial Rules: Cleaving Blow, Requires Two Hands\nNotes: -\n"
   },
   {
     "Id": "e4c0-a478-fa11-724e",
@@ -441,7 +429,7 @@
     "Id": "96ef-bc9-1848-f08e",
     "Name": "Writhing Tentacles",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S\nAP: -2\nSpecial Rules: Poisoned Attacks\nNotes: undefined\n"
+    "Description": "R: Combat\nS: S\nAP: -2\nSpecial Rules: Poisoned Attacks\nNotes: -\n"
   },
   {
     "Id": "c2c3-72ce-e66e-b9bc",
@@ -456,12 +444,6 @@
     "Description": "R: Combat\nS: S\nAP: -\nSpecial Rules: Armour Bane (1), Multiple Wounds (2)\nNotes: In combat, this model must make each attack granted by the Extra Attacks (+remaining Wounds) special rule with this weapon.\n"
   },
   {
-    "Id": "fca5-fa1d-aff2-e333",
-    "Name": "Petrifying gaze",
-    "Type": "Equipment",
-    "Description": "R: 18\"\nS: 2\nAP: N/A\nSpecial Rules: Magical Attacks, Multiple Wounds (D3)\nNotes: When making a roll To Wound for an attack made with this weapon, substitute the target’s Toughness with its Initiative. No armour save is permitted against wounds caused by this weapon (Ward and Regeneration saves can be attempted as normal).\n"
-  },
-  {
     "Id": "3646-bdc6-7ed0-5119",
     "Name": "Rapid Fire",
     "Type": "Equipment",
@@ -471,7 +453,7 @@
     "Id": "3f5c-8185-3494-86c1",
     "Name": "Repeater Bolt Thrower",
     "Type": "Equipment",
-    "Description": "R: 48\"\nS: 6\nAP: -3\nSpecial Rules: Cumbersome, Move or Shoot, Multiple Wounds (2), Rapid Fire, Through & Through\nNotes: undefined\n"
+    "Description": "R: 48\"\nS: 6\nAP: -3\nSpecial Rules: Cumbersome, Move or Shoot, Multiple Wounds (2), Rapid Fire, Through & Through\nNotes: -\n"
   },
   {
     "Id": "c4d7-c77b-7113-3ae8",
@@ -519,7 +501,7 @@
     "Id": "1c85-693f-e00f-9a3d",
     "Name": "The Axe of Dargo",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S+2\nAP: -3\nSpecial Rules: Magical Attacks, Monster Slayer\nNotes: undefined\n"
+    "Description": "R: Combat\nS: S+2\nAP: -3\nSpecial Rules: Magical Attacks, Monster Slayer\nNotes: -\n"
   },
   {
     "Id": "1dff-4744-d20c-13be",
@@ -561,7 +543,7 @@
     "Id": "cdc6-1b83-7af0-2ab",
     "Name": "Great Hammer",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: +2\nAP: -2\nSpecial Rules: Armour Bane(2), Magical Attacks, Requires Two Hands\nNotes: undefined\n"
+    "Description": "R: Combat\nS: +2\nAP: -2\nSpecial Rules: Armour Bane(2), Magical Attacks, Requires Two Hands\nNotes: -\n"
   },
   {
     "Id": "1263-dddc-ef66-5efc",
@@ -669,7 +651,7 @@
     "Id": "3b15-3989-ad69-315d",
     "Name": "Lashing Talons",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Armour Bane (1)\nNotes: undefined\n"
+    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Armour Bane (1)\nNotes: -\n"
   },
   {
     "Id": "9a66-2da0-b8b3-4f46",
@@ -693,7 +675,7 @@
     "Id": "7d0a-428d-8f17-c07e",
     "Name": "Sorrow’s End",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S+1\nAP: -1\nSpecial Rules: Magical Attacks, Monster Slayer, Multiple Wounds (2)\nNotes: undefined\n"
+    "Description": "R: Combat\nS: S+1\nAP: -1\nSpecial Rules: Magical Attacks, Monster Slayer, Multiple Wounds (2)\nNotes: -\n"
   },
   {
     "Id": "b783-ab7e-dbf9-5b11",
@@ -747,13 +729,13 @@
     "Id": "c2ef-844b-196f-89ed",
     "Name": "Giant bow",
     "Type": "Equipment",
-    "Description": "R: 36\"\nS: 5\nAP: -2\nSpecial Rules: Multiple Wounds (D3), Poisoned Attacks\nNotes: undefined\n"
+    "Description": "R: 36\"\nS: 5\nAP: -2\nSpecial Rules: Multiple Wounds (D3), Poisoned Attacks\nNotes: -\n"
   },
   {
     "Id": "8715-7ee1-b1e8-730",
     "Name": "Great horns",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S\nAP: -3\nSpecial Rules: -\nNotes: undefined\n"
+    "Description": "R: Combat\nS: S\nAP: -3\nSpecial Rules: -\nNotes: -\n"
   },
   {
     "Id": "f3f8-7476-d165-1a5d",
@@ -765,31 +747,25 @@
     "Id": "6ed4-8a23-db9e-139a",
     "Name": "Thunderous bludgeon",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S\nAP: -3\nSpecial Rules: Strike Last\nNotes: undefined\n"
+    "Description": "R: Combat\nS: S\nAP: -3\nSpecial Rules: Strike Last\nNotes: -\n"
   },
   {
     "Id": "d03f-1fcf-1246-19ef",
     "Name": "Blowpipe",
     "Type": "Equipment",
-    "Description": "R: 12\"\nS: 3\nAP: -\nSpecial Rules: Multiple Shots (2), Poisoned Attacks\nNotes: undefined\n"
+    "Description": "R: 12\"\nS: 3\nAP: -\nSpecial Rules: Multiple Shots (2), Poisoned Attacks\nNotes: -\n"
   },
   {
     "Id": "2637-b726-c17-321",
     "Name": "Razor barbs",
     "Type": "Equipment",
-    "Description": "R: 18\"\nS: 4\nAP: -1\nSpecial Rules: Move & Shoot, Multiple Shots (D3), Quick Shot\nNotes: undefined\n"
-  },
-  {
-    "Id": "d487-e11-1cc5-1560",
-    "Name": "Wicked claws",
-    "Type": "Equipment",
-    "Description": "R: Combat\nS: S\nAP: -2\nSpecial Rules: -\nNotes: undefined\n"
+    "Description": "R: 18\"\nS: 4\nAP: -1\nSpecial Rules: Move & Shoot, Multiple Shots (D3), Quick Shot\nNotes: -\n"
   },
   {
     "Id": "62a4-535f-c619-df64",
     "Name": "Fiery breath",
     "Type": "Equipment",
-    "Description": "R: N/A\nS: 4\nAP: -1\nSpecial Rules: Breath Weapon, Flaming Attacks\nNotes: undefined\n"
+    "Description": "R: N/A\nS: 4\nAP: -1\nSpecial Rules: Breath Weapon, Flaming Attacks\nNotes: -\n"
   },
   {
     "Id": "ae10-c5ba-fbb6-3377",
@@ -807,37 +783,37 @@
     "Id": "12f3-1f28-7a10-775c",
     "Name": "Venomous talons",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S\nAP: -2\nSpecial Rules: Poisoned Attacks\nNotes: undefined\n"
+    "Description": "R: Combat\nS: S\nAP: -2\nSpecial Rules: Poisoned Attacks\nNotes: -\n"
   },
   {
     "Id": "ffc0-7bb2-eff1-c590",
     "Name": "Horns of stone",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S\nAP: -2\nSpecial Rules: -\nNotes: undefined\n"
+    "Description": "R: Combat\nS: S\nAP: -2\nSpecial Rules: -\nNotes: -\n"
   },
   {
     "Id": "a93c-c5f7-b30c-d970",
     "Name": "Chill breath",
     "Type": "Equipment",
-    "Description": "R: N/A\nS: 2\nAP: -1\nSpecial Rules: Breath Weapon, Multiple Wounds (D3)\nNotes: undefined\n"
+    "Description": "R: N/A\nS: 2\nAP: -1\nSpecial Rules: Breath Weapon, Multiple Wounds (D3)\nNotes: -\n"
   },
   {
     "Id": "2813-ef5c-9da9-6c6f",
     "Name": "Great tusks",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Armour Bane (2)\nNotes: undefined\n"
+    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Armour Bane (2)\nNotes: -\n"
   },
   {
     "Id": "49f4-a3bb-871d-64df",
     "Name": "Flaming Breath",
     "Type": "Equipment",
-    "Description": "R: N/A\nS: 4\nAP: -\nSpecial Rules: Breath Weapon, Flaming Attacks\nNotes: undefined\n"
+    "Description": "R: N/A\nS: 4\nAP: -\nSpecial Rules: Breath Weapon, Flaming Attacks\nNotes: -\n"
   },
   {
     "Id": "4202-5762-aa8a-99a",
     "Name": "Great throwing spears",
     "Type": "Equipment",
-    "Description": "R: 12\"\nS: S+1\nAP: -1\nSpecial Rules: Move & Shoot, Quick Shot\nNotes: undefined\n"
+    "Description": "R: 12\"\nS: S+1\nAP: -1\nSpecial Rules: Move & Shoot, Quick Shot\nNotes: -\n"
   },
   {
     "Id": "2228-5b2-4acc-968f",
@@ -855,7 +831,7 @@
     "Id": "81c1-1345-8219-c9ca",
     "Name": "Cannon of the Sky-Titans -  Solid shot",
     "Type": "Equipment",
-    "Description": "R: 36\"\nS: 10\nAP: -3\nSpecial Rules: Armour Bane (2), Cannon Fire, Cumbersome, Multiple Wounds (D3+1)\nNotes: undefined\n"
+    "Description": "R: 36\"\nS: 10\nAP: -3\nSpecial Rules: Armour Bane (2), Cannon Fire, Cumbersome, Multiple Wounds (D3+1)\nNotes: -\n"
   },
   {
     "Id": "92c9-78d2-aa39-a8b9",
@@ -873,13 +849,13 @@
     "Id": "59ec-ad95-6df2-3fd2",
     "Name": "Monstrous tusks",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Armour Bane (1)\nNotes: undefined\n"
+    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Armour Bane (1)\nNotes: -\n"
   },
   {
     "Id": "b704-ed9c-11c8-4bc1",
     "Name": "Grimfrost weapon",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Armour Bane (1), Magical Attacks\nNotes: undefined\n"
+    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Armour Bane (1), Magical Attacks\nNotes: -\n"
   },
   {
     "Id": "ffcf-1146-1a3c-6e54",
@@ -888,22 +864,16 @@
     "Description": "R: Combat\nS: S\nAP: -\nSpecial Rules: Killing Blow\nNotes: In combat, this model must make one of its attacks each turn with this weapon.\n"
   },
   {
-    "Id": "ac13-f154-621f-497b",
-    "Name": "Wicked claws",
-    "Type": "Equipment",
-    "Description": "R: Combat\nS: S\nAP: -2\nSpecial Rules: -\nNotes: undefined\n"
-  },
-  {
     "Id": "14dd-3e4f-ea48-e352",
     "Name": "Chaintrap",
     "Type": "Equipment",
-    "Description": "R: 12\"\nS: S+1\nAP: -\nSpecial Rules: Killing Blow\nNotes: undefined\n"
+    "Description": "R: 12\"\nS: S+1\nAP: -\nSpecial Rules: Killing Blow\nNotes: -\n"
   },
   {
     "Id": "3e77-7a6c-f2e1-cc53",
     "Name": "Harpoon Launcher",
     "Type": "Equipment",
-    "Description": "R: 36\"\nS: 6\nAP: -2\nSpecial Rules: Multiple Wounds (D3), Ponderous\nNotes: undefined\n"
+    "Description": "R: 36\"\nS: 6\nAP: -2\nSpecial Rules: Multiple Wounds (D3), Ponderous\nNotes: -\n"
   },
   {
     "Id": "bdfa-7454-de80-7d73",
@@ -1017,7 +987,7 @@
     "Id": "94c5-6099-4ee3-6c55",
     "Name": "Warpstone claws",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Armour Bane (1), Magical Attacks\nNotes: undefined\n"
+    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Armour Bane (1), Magical Attacks\nNotes: -\n"
   },
   {
     "Id": "e2b4-f4a-df96-4d9e",
@@ -1041,7 +1011,7 @@
     "Id": "6cb9-0a90-86a9-6bf2",
     "Name": "Judgement",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S+2\nAP: -2\nSpecial Rules: Magical Attacks, Multiple Wounds (2), Requires Two Hands\nNotes: undefined\n"
+    "Description": "R: Combat\nS: S+2\nAP: -2\nSpecial Rules: Magical Attacks, Multiple Wounds (2), Requires Two Hands\nNotes: -\n"
   },
   {
     "Id": "721c-e17e-347e-7301",
@@ -1053,7 +1023,7 @@
     "Id": "a666-9d03-0560-404d",
     "Name": "Ball & chain",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S+3\nAP: -2\nSpecial Rules: Armour Bane (1), Requires Two Hands, Strikes Last\nNotes: undefined\n"
+    "Description": "R: Combat\nS: S+3\nAP: -2\nSpecial Rules: Armour Bane (1), Requires Two Hands, Strikes Last\nNotes: -\n"
   },
   {
     "Id": "6a58-c350-5546-c86b",
@@ -1065,7 +1035,7 @@
     "Id": "95bd-0a99-0892-bce0",
     "Name": "Hooked Halberd",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S+1\nAP: -2\nSpecial Rules: Armour Bane (2), Requires Two Hands\nNotes: undefined\n"
+    "Description": "R: Combat\nS: S+1\nAP: -2\nSpecial Rules: Armour Bane (2), Requires Two Hands\nNotes: -\n"
   },
   {
     "Id": "4fc6-b772-8224-6f96",
@@ -1077,13 +1047,13 @@
     "Id": "6aed-0e26-e8df-13a4",
     "Name": "Man-catcher",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Killing Blow, Requires Two Hands\nNotes: undefined\n"
+    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Killing Blow, Requires Two Hands\nNotes: -\n"
   },
   {
     "Id": "2160-7185-6246-c91a",
     "Name": "Repeating rifle",
     "Type": "Equipment",
-    "Description": "R: 24\"\nS: 4\nAP: -1\nSpecial Rules: Armour Bane (1), Multiple Shots (3)\nNotes: undefined\n"
+    "Description": "R: 24\"\nS: 4\nAP: -1\nSpecial Rules: Armour Bane (1), Multiple Shots (3)\nNotes: -\n"
   },
   {
     "Id": "ae36-d4c3-eaf5-198b",
@@ -1260,22 +1230,16 @@
     "Description": "R: Combat\nS: S\nAP: -\nSpecial Rules: Poisoned Attacks, Strike First\nNotes: In combat, this model may make one of its attacks each turn with this weapon\n"
   },
   {
-    "Id": "a952-5825-e8b9-bd43",
-    "Name": "Wicked Claws",
-    "Type": "Equipment",
-    "Description": "R: Combat\nS: S\nAP: -2\nSpecial Rules: -\nNotes: undefined\n"
-  },
-  {
     "Id": "b25b-7a46-6c0-f432",
     "Name": "Pestilential Breath",
     "Type": "Equipment",
-    "Description": "R: N/A\nS: 2\nAP: -3\nSpecial Rules: Breath Weapon\nNotes: undefined\n"
+    "Description": "R: N/A\nS: 2\nAP: -3\nSpecial Rules: Breath Weapon\nNotes: -\n"
   },
   {
     "Id": "e93a-8c45-a0c0-f81e",
     "Name": "Filth-encrusted Talons",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Armour Bane (1), Poisoned Attacks\nNotes: undefined\n"
+    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Armour Bane (1), Poisoned Attacks\nNotes: -\n"
   },
   {
     "Id": "9988-6c6d-15ba-ca4a",
@@ -1287,7 +1251,7 @@
     "Id": "a570-53-8c8b-96a",
     "Name": "Filth-encrusted Claws",
     "Type": "Equipment",
-    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Poisoned Attacks\nNotes: undefined\n"
+    "Description": "R: Combat\nS: S\nAP: -1\nSpecial Rules: Poisoned Attacks\nNotes: -\n"
   },
   {
     "Id": "e977-f337-569a-f59a",
