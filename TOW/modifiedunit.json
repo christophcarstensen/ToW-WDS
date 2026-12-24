@@ -1883,12 +1883,14 @@
   {
     "OptionId": "option_1765544162987",
     "UnitId": "6866ef0af0f4ee4feb035535",
-    "NewUnitId": "6866ef0af0f4ee4feb035535_miao_ying,_human_form"
+    "NewUnitId": "6866ef0af0f4ee4feb035535_miao_ying,_human_form",
+    "NewProfileId": "6866ef0af0f4ee4feb03553e"
   },
   {
     "OptionId": "option_1765544192045",
     "UnitId": "6866ef0af0f4ee4feb035535",
-    "NewUnitId": "6866ef0af0f4ee4feb035535_miao_ying,_dragon_form"
+    "NewUnitId": "6866ef0af0f4ee4feb035535_miao_ying,_dragon_form",
+    "NewProfileId": "6866ef0af0f4ee4feb03553f"
   },
   {
     "OptionId": "a1e61223-e7ca-480c-9715-c5bd1b334c89",
@@ -1953,18 +1955,6 @@
   {
     "OptionId": "f499c396-0e61-4b43-86a9-8635005b788e",
     "UnitId": "6866ef0ef0f4ee4feb042789"
-  },
-  {
-    "OptionId": "9e1e268d-b88e-4d9e-9854-99440747b1bc",
-    "UnitId": "6866ef0af0f4ee4feb035535"
-  },
-  {
-    "OptionId": "9e1e268d-b88e-4d9e-9854-99440747b1bc",
-    "UnitId": "6866ef0af0f4ee4feb035535_miao_ying,_human_form"
-  },
-  {
-    "OptionId": "9e1e268d-b88e-4d9e-9854-99440747b1bc",
-    "UnitId": "6866ef0af0f4ee4feb035535_miao_ying,_dragon_form"
   },
   {
     "OptionId": "ae8bbb00-1fb2-42d1-aab3-421220accc55",
