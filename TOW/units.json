@@ -4070,7 +4070,8 @@
       "type": "Heavy Infantry"
     },
     "BasicProfileIds": [
-      "6866ef0af0f4ee4feb03553e"
+      "6866ef0af0f4ee4feb03553e",
+      "6866ef0af0f4ee4feb03553f"
     ],
     "DefaultFront": 1,
     "Formation": 0
