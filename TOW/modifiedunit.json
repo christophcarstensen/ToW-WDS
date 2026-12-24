@@ -1881,18 +1881,6 @@
     "UnitId": "unit_1764969775401"
   },
   {
-    "OptionId": "option_1765544162987",
-    "UnitId": "6866ef0af0f4ee4feb035535",
-    "NewUnitId": "6866ef0af0f4ee4feb035535_miao_ying,_human_form",
-    "NewProfileId": "6866ef0af0f4ee4feb03553e"
-  },
-  {
-    "OptionId": "option_1765544192045",
-    "UnitId": "6866ef0af0f4ee4feb035535",
-    "NewUnitId": "6866ef0af0f4ee4feb035535_miao_ying,_dragon_form",
-    "NewProfileId": "6866ef0af0f4ee4feb03553f"
-  },
-  {
     "OptionId": "a1e61223-e7ca-480c-9715-c5bd1b334c89",
     "UnitId": "6866ef0bf0f4ee4feb035736",
     "NewUnitId": "6866ef0bf0f4ee4feb035736_cathayan_warhorse"
